@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - Rwanda Housing AI</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.plot.ly/plotly-2.29.1.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="brand">&#x1F3E0; Rwanda Housing AI</a>
+  <div id="navLinks" class="nav-links"></div>
+  <div id="userMenu"></div>
+</nav>
+<div class="container">
+  <h3 style="color:#f0f6fc;margin-bottom:16px;">&#x1F6E1;&#xFE0F; Admin Analytics</h3>
+  <div class="row" id="adminStats"></div>
+  <div class="row" style="margin-top:16px;">
+    <div class="col-6">
+      <div class="card">
+        <div class="card-header">&#x1F465; Registered Users</div>
+        <div style="max-height:300px;overflow-y:auto;">
+          <table><thead><tr><th>ID</th><th>Username</th><th>Email</th><th>Role</th><th>Joined</th></tr></thead><tbody id="usersBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+    <div class="col-6">
+      <div class="card">
+        <div class="card-header">&#x1F4CA; District Price Distribution</div>
+        <div id="districtPie" style="height:300px;"></div>
+      </div>
+    </div>
+    <div class="col-12" style="margin-top:16px;">
+      <div class="card">
+        <div class="card-header">&#x1F4CB; All Estimates</div>
+        <div style="max-height:400px;overflow-y:auto;">
+          <table><thead><tr><th>District</th><th>Type</th><th>Bedrooms</th><th>Area</th><th>Road Access</th><th>Solar</th><th>Parking</th><th>Price</th><th>Date</th></tr></thead><tbody id="allEstsBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="footer">Rwanda Housing Price Estimator &copy; 2026</div>
+<script src="js/app.js"></script>
+<script>
+if (!APP.requireAdmin()) {}
+document.addEventListener('DOMContentLoaded', () => {
+  const users = APP.getUsers();
+  const ests = APP.getEstimates();
+  const avgP = ests.length > 0 ? Math.round(ests.reduce((s,e)=>s+e.price,0)/ests.length) : 0;
+  const maxP = ests.length > 0 ? Math.max(...ests.map(e=>e.price)) : 0;
+  const minP = ests.length > 0 ? Math.min(...ests.map(e=>e.price)) : 0;
+  document.getElementById('adminStats').innerHTML = `
+    <div class="col-3"><div class="card stat-card" style="border-color:#3fb950;"><div class="value" style="color:#3fb950;">${users.length}</div><div class="label">Users</div></div></div>
+    <div class="col-3"><div class="card stat-card" style="border-color:#3fb950;"><div class="value" style="color:#3fb950;">${ests.length}</div><div class="label">Estimates</div></div></div>
+    <div class="col-3"><div class="card stat-card" style="border-color:#58a6ff;"><div class="value" style="color:#58a6ff;font-size:1.2rem;">${APP.formatPrice(avgP)}</div><div class="label">Avg Price</div></div></div>
+    <div class="col-3"><div class="card stat-card" style="border-color:#d29922;"><div class="value" style="color:#d29922;font-size:1.2rem;">${APP.formatPrice(maxP)}</div><div class="label">Max Price</div></div></div>
+  `;
+  document.getElementById('usersBody').innerHTML = users.map(u => `
+    <tr><td><small>${u.id.slice(0,8)}</small></td><td><small>${u.username}</small></td><td><small>${u.email}</small></td><td><span class="badge ${u.role==='admin'?'badge-warning':'badge-info'}">${u.role}</span></td><td><small>${u.created_at?u.created_at.slice(0,10):'N/A'}</small></td></tr>
+  `).join('');
+  document.getElementById('allEstsBody').innerHTML = ests.slice(-50).reverse().map(e => `
+    <tr><td><small>${e.district}</small></td><td><small>${e.property_type}</small></td><td><small>${e.bedrooms}</small></td><td><small>${e.area_sqm} sqm</small></td><td><small>${e.road_access}</small></td><td><small>${e.solar==='1'||e.solar===1?'Yes':'No'}</small></td><td><small>${e.parking==='1'||e.parking===1?'Yes':'No'}</small></td><td><strong style="color:#3fb950;">${APP.formatPrice(e.price)}</strong></td><td><small>${APP.formatDate(e.date)}</small></td></tr>
+  `).join('') || '<tr><td colspan="9" style="text-align:center;color:#8b949e;">No estimates yet</td></tr>';
+  const distCount = {};
+  ests.forEach(e => { distCount[e.district] = (distCount[e.district]||0) + 1; });
+  const distLabels = Object.keys(distCount);
+  const distVals = Object.values(distCount);
+  if (distLabels.length > 0) {
+    Plotly.newPlot('districtPie', [{ type:'pie', labels:distLabels, values:distVals, marker:{colors:['#3fb950','#58a6ff','#d29922','#f78166','#f85149','#8b949e','#6f42c1','#e83e8c','#17a2b8','#6610f2']}, textinfo:'label+percent', textfont:{color:'#e1e4e8',size:12} }], {
+      paper_bgcolor:'#161b22', plot_bgcolor:'#161b22', font:{color:'#8b949e'},
+      title:{text:'Estimates by District',font:{color:'#f0f6fc',size:15}},
+      showlegend:false
+    }, {responsive:true});
+  } else {
+    document.getElementById('districtPie').innerHTML = '<div style="text-align:center;padding:40px;color:#8b949e;">No data yet</div>';
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History - Rwanda Housing AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="brand">&#x1F3E0; Rwanda Housing AI</a>
+  <div id="navLinks" class="nav-links"></div>
+  <div id="userMenu"></div>
+</nav>
+<div class="container">
+  <h3 style="color:#f0f6fc;margin-bottom:16px;">&#x1F4CB; Estimate History</h3>
+  <div class="row" style="margin-bottom:12px;">
+    <div class="col-4">
+      <input type="text" id="searchInput" class="form-control" placeholder="&#x1F50D; Search by district or type..." oninput="renderTable()">
+    </div>
+    <div class="col-3">
+      <select id="filterSelect" class="form-select" onchange="renderTable()">
+        <option value="all">All Properties</option>
+        <option value="Apartment">Apartments</option>
+        <option value="House">Houses</option>
+        <option value="Villa">Villas</option>
+      </select>
+    </div>
+    <div class="col-3">
+      <button onclick="exportCSV()" class="btn btn-outline btn-sm">&#x1F4E5; Export CSV</button>
+      <button onclick="if(confirm('Clear all estimates?')){APP.setEstimates([]);renderTable();}" class="btn btn-outline btn-sm">&#x1F5D1;&#xFE0F; Clear</button>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header" style="justify-content:space-between;">
+      <span>&#x1F4CB; All Estimates</span>
+      <span id="countBadge" class="badge badge-info"></span>
+    </div>
+    <div style="max-height:500px;overflow-y:auto;">
+      <table><thead><tr><th>District</th><th>Type</th><th>Beds</th><th>Area</th><th>Road</th><th>Solar</th><th>Estimate</th><th>Date</th></tr></thead><tbody id="tableBody"></tbody></table>
+    </div>
+  </div>
+</div>
+<div class="footer">Rwanda Housing Price Estimator &copy; 2026</div>
+<script src="js/app.js"></script>
+<script>
+if (!APP.requireAuth()) {}
+function renderTable() {
+  const ests = APP.getEstimates();
+  const search = (document.getElementById('searchInput').value||'').toLowerCase();
+  const filter = document.getElementById('filterSelect').value;
+  let f = ests.filter(e => {
+    if (filter !== 'all' && e.property_type !== filter) return false;
+    if (search && !e.district.toLowerCase().includes(search) && !e.property_type.toLowerCase().includes(search)) return false;
+    return true;
+  }).reverse();
+  document.getElementById('countBadge').textContent = f.length + ' of ' + ests.length;
+  if (f.length === 0) { document.getElementById('tableBody').innerHTML = '<tr><td colspan="8" style="text-align:center;color:#8b949e;padding:30px;">No estimates found</td></tr>'; return; }
+  document.getElementById('tableBody').innerHTML = f.map(e => `
+    <tr><td><small>${e.district}</small></td><td><small>${e.property_type}</small></td><td><small>${e.bedrooms}</small></td><td><small>${e.area_sqm} sqm</small></td><td><small>${e.road_access}</small></td><td><small>${e.solar==='1'||e.solar===1?'Yes':'No'}</small></td><td><strong style="color:#3fb950;">${APP.formatPrice(e.price)}</strong></td><td><small>${APP.formatDate(e.date)}</small></td></tr>
+  `).join('');
+}
+function exportCSV() {
+  const ests = APP.getEstimates();
+  if (ests.length === 0) { alert('No data to export'); return; }
+  let csv = 'District,PropertyType,Bedrooms,Bathrooms,AreaSqm,Floors,YearBuilt,RoadAccess,Parking,Solar,Internet,Proximity,Furnished,Price,Date\n';
+  ests.forEach(e => { csv += `${e.district},${e.property_type},${e.bedrooms},${e.bathrooms},${e.area_sqm},${e.floors},${e.year_built},${e.road_access},${e.parking},${e.solar},${e.internet},${e.proximity},${e.furnished},${e.price},${e.date}\n`; });
+  const blob = new Blob([csv], {type:'text/csv'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'rwanda-housing-estimates.csv'; a.click();
+}
+document.addEventListener('DOMContentLoaded', renderTable);
+</script>
+</body>
+</html>

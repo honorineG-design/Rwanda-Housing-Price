@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rwanda Housing Price Estimator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="brand">&#x1F3E0; Rwanda Housing AI</a>
+  <div id="userMenu"></div>
+</nav>
+<div class="container">
+  <div class="hero">
+    <h1>Rwanda Housing Price Estimator</h1>
+    <p>AI-powered property valuation for Kigali and beyond. Estimate prices instantly based on district, size, amenities, and location features.</p>
+    <div style="margin-top:20px;">
+      <a href="login.html" class="btn btn-success" style="padding:12px 32px;font-size:1.1rem;">&#x1F510; Get Started</a>
+      <a href="login.html" onclick="localStorage.setItem('rh_guest','1');" class="btn btn-outline" style="padding:12px 32px;font-size:1.1rem;margin-left:8px;">&#x1F50D; View Demo</a>
+    </div>
+  </div>
+  <div class="feature-grid">
+    <div class="feature-card" style="border-color:#3fb950;">
+      <div class="icon" style="color:#3fb950;">&#x1F3E0;</div>
+      <h3>Instant Valuation</h3>
+      <p>Enter property details and get AI-powered price estimates in seconds.</p>
+    </div>
+    <div class="feature-card" style="border-color:#58a6ff;">
+      <div class="icon" style="color:#58a6ff;">&#x1F4CA;</div>
+      <h3>District Analytics</h3>
+      <p>Compare prices across Gasabo, Nyarugenge, Kicukiro and 7 other districts.</p>
+    </div>
+    <div class="feature-card" style="border-color:#d29922;">
+      <div class="icon" style="color:#d29922;">&#x2699;&#xFE0F;</div>
+      <h3>Feature Impact</h3>
+      <p>Understand how bedrooms, solar, parking, and road access affect pricing.</p>
+    </div>
+  </div>
+</div>
+<div class="footer">Rwanda Housing Price Estimator &copy; 2026 | Linear Regression Model</div>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (localStorage.getItem('rh_guest') === '1') {
+    localStorage.removeItem('rh_guest');
+    if (APP.getUsers().length === 0) {
+      APP.setUsers([
+        { id: 'admin', username: 'admin', email: 'admin@rwanda-housing.com', password: 'admin123', role: 'admin', created_at: new Date().toISOString() },
+        { id: 'demo', username: 'demo', email: 'demo@rwanda-housing.com', password: 'demo123', role: 'user', created_at: new Date().toISOString() }
+      ]);
+    }
+  }
+});
+</script>
+</body>
+</html>

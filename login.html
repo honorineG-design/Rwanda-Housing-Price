@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Rwanda Housing AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="brand">&#x1F3E0; Rwanda Housing AI</a>
+  <div id="userMenu"></div>
+</nav>
+<div class="container">
+  <div class="form-card">
+    <div class="card">
+      <div style="text-align:center;margin-bottom:20px;">
+        <div style="font-size:2.5rem;">&#x1F510;</div>
+        <h2 style="color:#f0f6fc;">Welcome Back</h2>
+      </div>
+      <div id="loginForm">
+        <div class="form-group">
+          <label>&#x1F464; Username</label>
+          <input type="text" id="loginUser" class="form-control" placeholder="Enter username">
+        </div>
+        <div class="form-group">
+          <label>&#x1F512; Password</label>
+          <input type="password" id="loginPass" class="form-control" placeholder="Enter password">
+        </div>
+        <button onclick="handleLogin()" class="btn btn-success" style="width:100%;justify-content:center;padding:10px;">&#x1F510; Login</button>
+        <div class="form-footer">
+          Don't have an account? <a href="#" onclick="showRegister();return false;">Register here</a><br>
+          <small style="color:#484f58;">Demo: admin / admin123</small>
+        </div>
+      </div>
+      <div id="registerForm" style="display:none;">
+        <div class="form-group">
+          <label>&#x1F464; Username</label>
+          <input type="text" id="regUser" class="form-control" placeholder="Choose username">
+        </div>
+        <div class="form-group">
+          <label>&#x2709;&#xFE0F; Email</label>
+          <input type="email" id="regEmail" class="form-control" placeholder="Enter email">
+        </div>
+        <div class="form-group">
+          <label>&#x1F512; Password</label>
+          <input type="password" id="regPass" class="form-control" placeholder="Create password" minlength="6">
+        </div>
+        <button onclick="handleRegister()" class="btn btn-primary" style="width:100%;justify-content:center;padding:10px;">&#x1F464; Register</button>
+        <div class="form-footer">
+          Already registered? <a href="#" onclick="showLogin();return false;">Login here</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+<script>
+function showRegister() { document.getElementById('loginForm').style.display='none'; document.getElementById('registerForm').style.display='block'; }
+function showLogin() { document.getElementById('registerForm').style.display='none'; document.getElementById('loginForm').style.display='block'; }
+function handleLogin() {
+  const u=document.getElementById('loginUser').value.trim(), p=document.getElementById('loginPass').value.trim();
+  if (!u||!p) { alert('Please fill all fields'); return; }
+  const found=APP.getUsers().find(x=>x.username===u&&x.password===p);
+  if (!found) { alert('Invalid credentials'); return; }
+  APP.setCurrent(found); window.location.href='dashboard.html';
+}
+function handleRegister() {
+  const u=document.getElementById('regUser').value.trim(), e=document.getElementById('regEmail').value.trim(), p=document.getElementById('regPass').value.trim();
+  if (!u||!e||!p) { alert('Please fill all fields'); return; }
+  if (p.length<6) { alert('Password must be at least 6 characters'); return; }
+  let users=APP.getUsers();
+  if (users.find(x=>x.username===u)) { alert('Username already exists'); return; }
+  const nu={id:APP.generateId(),username:u,email:e,password:p,role:users.length===0?'admin':'user',created_at:new Date().toISOString()};
+  users.push(nu); APP.setUsers(users); APP.setCurrent(nu);
+  alert('Registration successful!'); window.location.href='dashboard.html';
+}
+!function(){if(APP.getUsers().length===0)APP.setUsers([{id:'admin',username:'admin',email:'admin@rwanda-housing.com',password:'admin123',role:'admin',created_at:new Date().toISOString()},{id:'demo',username:'demo',email:'demo@rwanda-housing.com',password:'demo123',role:'user',created_at:new Date().toISOString()}]);}();
+if(APP.isLoggedIn())window.location.href='dashboard.html';
+</script>
+</body>
+</html>

@@ -1,0 +1,2001 @@
+district,property_type,bedrooms,bathrooms,area_sqm,road_access,parking,solar_power,internet,proximity,floors,year_built,furnished,price
+Nyarugenge,Apartment,6,5,155,Paved,0,0,None,Rural,3,1995,1,616895
+Gasabo,Apartment,1,1,149,Unpaved,0,0,None,Rural,3,2024,1,332958
+Rubavu,House,5,5,66,Paved,1,1,DSL,City Center,1,2011,0,978461
+Nyarugenge,House,1,2,412,Unpaved,1,0,None,Suburb,3,1997,1,683827
+Nyarugenge,Villa,3,5,890,Unpaved,0,0,Fiber,Rural,1,2004,1,1077231
+Nyarugenge,Apartment,1,2,172,Gravel,1,0,DSL,Suburb,1,2007,0,492144
+Nyagatare,Villa,2,4,651,Paved,1,1,DSL,Rural,1,2004,1,1116640
+Gasabo,Apartment,1,2,235,Gravel,0,0,None,Rural,2,2003,1,432795
+Muhanga,Villa,4,4,692,Paved,0,1,None,Rural,1,2017,1,1215491
+Huye,Apartment,2,4,282,Paved,0,0,Fiber,Rural,1,2017,0,508755
+Muhanga,House,5,5,601,Gravel,0,0,None,Rural,2,2011,0,725465
+Musanze,House,2,3,63,Unpaved,1,0,None,City Center,3,2009,0,409214
+Kicukiro,House,2,4,603,Paved,1,1,Fiber,City Center,2,2009,0,1721679
+Gasabo,Apartment,5,5,73,Unpaved,1,0,None,City Center,1,2020,0,591904
+Musanze,Villa,5,5,583,Unpaved,0,1,DSL,Rural,1,2013,1,821629
+Rusizi,House,1,1,290,Paved,1,0,None,Rural,1,2004,0,334773
+Nyarugenge,Villa,6,5,618,Paved,0,1,Fiber,Rural,1,2005,1,1581806
+Nyamagabe,Apartment,5,5,400,Unpaved,1,0,DSL,Suburb,1,1996,0,574980
+Muhanga,House,4,5,538,Unpaved,0,0,Fiber,Suburb,3,2011,0,714579
+Rubavu,Apartment,2,4,259,Paved,1,0,DSL,Suburb,1,1994,1,507154
+Rusizi,Apartment,1,3,306,Paved,0,0,Fiber,Suburb,2,2020,0,572936
+Muhanga,Apartment,2,3,31,Gravel,1,1,DSL,Suburb,3,2021,0,378951
+Rubavu,House,2,2,653,Unpaved,0,1,Fiber,City Center,3,2020,0,1183430
+Gasabo,Villa,1,1,290,Unpaved,0,0,DSL,City Center,1,2005,0,660741
+Nyagatare,Apartment,4,5,328,Unpaved,1,1,Fiber,Rural,3,2010,0,548927
+Musanze,House,2,4,720,Gravel,1,1,Fiber,City Center,2,1996,0,1248566
+Rusizi,Apartment,5,5,97,Gravel,0,0,DSL,Suburb,1,2018,1,449561
+Nyagatare,Villa,5,5,763,Unpaved,0,0,DSL,City Center,1,1996,0,1058161
+Musanze,House,5,5,794,Gravel,0,1,None,Suburb,2,1993,0,1109416
+Muhanga,House,1,1,401,Paved,1,0,None,Suburb,3,2017,0,622694
+Nyarugenge,Apartment,6,5,309,Paved,1,0,DSL,City Center,1,2009,1,1402636
+Gasabo,House,2,4,315,Unpaved,0,1,None,Suburb,3,1999,0,657509
+Kicukiro,Apartment,4,4,121,Unpaved,1,1,None,Rural,1,2007,0,454681
+Nyarugenge,House,1,2,287,Paved,1,1,DSL,City Center,1,1991,0,848751
+Muhanga,House,3,3,345,Gravel,1,1,Fiber,City Center,2,2001,1,1166897
+Gasabo,Apartment,5,5,206,Unpaved,1,1,None,Rural,1,2014,0,533441
+Musanze,Apartment,6,5,30,Unpaved,0,1,DSL,City Center,3,2011,1,650594
+Nyarugenge,Villa,3,5,783,Unpaved,1,1,DSL,Rural,1,2008,0,996701
+Rubavu,House,6,5,753,Unpaved,0,1,DSL,Rural,1,2009,1,991722
+Rubavu,House,5,5,730,Gravel,1,1,DSL,Rural,1,2022,1,1436146
+Kicukiro,Villa,1,2,836,Paved,0,1,Fiber,City Center,1,1999,0,1573091
+Gasabo,Apartment,4,5,465,Paved,1,1,None,Rural,1,2014,1,1093177
+Muhanga,Apartment,2,4,382,Paved,0,1,Fiber,City Center,3,2023,1,1134808
+Gasabo,Villa,2,2,1084,Paved,1,1,DSL,Rural,1,2022,1,1841805
+Rusizi,House,2,4,546,Gravel,1,0,None,Suburb,3,2021,0,687046
+Musanze,House,1,3,352,Paved,1,1,DSL,Rural,1,1998,0,467649
+Rubavu,House,6,5,783,Paved,0,1,DSL,Suburb,3,2019,1,2066685
+Gasabo,Apartment,4,5,493,Unpaved,0,1,DSL,City Center,2,2009,1,1388807
+Muhanga,Villa,6,5,601,Gravel,0,1,DSL,Suburb,1,1991,1,1223661
+Huye,Villa,6,5,488,Gravel,0,0,DSL,Rural,1,1991,0,585514
+Muhanga,Apartment,4,4,55,Gravel,1,1,Fiber,Suburb,2,2011,1,566756
+Musanze,House,3,3,541,Paved,0,1,Fiber,Rural,1,1992,0,688034
+Rubavu,Apartment,1,3,108,Paved,0,1,None,City Center,3,2003,1,579344
+Musanze,House,2,4,681,Unpaved,0,0,DSL,City Center,3,1991,1,876768
+Nyagatare,Villa,4,5,556,Paved,0,0,None,Suburb,1,1997,0,858054
+Huye,Villa,4,5,908,Paved,1,0,DSL,Suburb,1,1996,1,1585471
+Huye,Villa,4,5,463,Gravel,0,1,None,Rural,1,2020,1,878718
+Muhanga,Villa,5,5,810,Paved,0,1,DSL,City Center,1,2019,1,2397805
+Huye,Apartment,4,5,123,Gravel,0,1,DSL,Suburb,2,2007,0,557872
+Rusizi,Apartment,1,1,398,Gravel,1,0,None,Suburb,3,2021,1,584213
+Gasabo,Apartment,3,3,237,Unpaved,0,1,None,Rural,2,2020,1,553544
+Muhanga,Villa,5,5,870,Unpaved,1,1,DSL,Suburb,1,2004,0,1436189
+Rubavu,House,1,3,608,Unpaved,0,0,Fiber,Rural,2,2007,1,511196
+Nyarugenge,Apartment,3,3,214,Paved,1,0,None,Rural,1,2007,0,520276
+Gasabo,Villa,3,5,408,Unpaved,1,0,Fiber,Rural,1,2008,1,899757
+Nyamagabe,House,3,3,112,Gravel,1,0,Fiber,Suburb,2,1994,0,372030
+Kicukiro,Apartment,5,5,73,Paved,0,1,None,Rural,3,2004,1,617961
+Nyamagabe,House,3,5,499,Gravel,0,0,Fiber,Rural,1,2006,0,585462
+Kicukiro,Apartment,2,4,68,Paved,0,1,DSL,Rural,3,2020,1,562591
+Gasabo,Apartment,3,5,174,Unpaved,1,0,None,City Center,2,2002,1,713573
+Nyarugenge,Villa,2,4,455,Gravel,0,0,Fiber,City Center,1,2009,1,1396989
+Nyamagabe,Apartment,4,5,185,Unpaved,1,1,None,Rural,2,2018,0,502891
+Nyagatare,Apartment,4,5,195,Unpaved,1,0,Fiber,City Center,3,1991,1,566471
+Nyagatare,Apartment,2,3,295,Unpaved,1,1,Fiber,Rural,2,2021,0,508894
+Nyamagabe,House,4,5,388,Unpaved,0,0,DSL,Suburb,3,2021,1,547195
+Muhanga,Villa,1,2,330,Gravel,1,1,Fiber,Suburb,1,2022,0,803851
+Rusizi,House,4,4,252,Unpaved,1,1,None,Suburb,1,2003,1,642356
+Rusizi,Apartment,3,4,480,Unpaved,1,0,Fiber,Rural,3,2005,0,523823
+Musanze,Villa,1,3,985,Paved,0,0,DSL,City Center,1,1999,1,1295952
+Musanze,Villa,6,5,1000,Gravel,1,0,DSL,Rural,1,1999,1,1083452
+Rubavu,Villa,5,5,429,Paved,1,1,DSL,Rural,1,2007,0,1119732
+Musanze,Villa,3,5,1152,Paved,1,1,DSL,Suburb,1,2024,1,2514231
+Nyamagabe,House,2,4,304,Unpaved,1,0,DSL,City Center,2,2020,1,754735
+Muhanga,Villa,6,5,1164,Paved,0,1,Fiber,Suburb,1,1996,1,2101206
+Gasabo,Villa,2,3,466,Paved,1,1,DSL,Rural,1,2015,0,998643
+Huye,Villa,5,5,798,Unpaved,1,0,None,City Center,1,2005,1,1545612
+Rubavu,Villa,1,2,351,Unpaved,0,1,Fiber,Rural,1,2009,0,560954
+Gasabo,House,1,2,427,Gravel,1,0,Fiber,Rural,2,2001,0,628445
+Kicukiro,Apartment,5,5,347,Unpaved,0,1,None,City Center,1,2019,1,1116432
+Nyamagabe,House,6,5,536,Gravel,0,0,DSL,Suburb,3,2009,1,1062978
+Musanze,House,3,3,453,Gravel,0,0,DSL,Rural,2,2008,1,620755
+Gasabo,Villa,4,5,166,Unpaved,0,1,DSL,City Center,1,2012,0,1096425
+Rubavu,Villa,3,5,430,Unpaved,0,0,DSL,Suburb,1,1992,1,633669
+Kicukiro,Apartment,3,4,412,Gravel,0,0,Fiber,Rural,2,2023,1,716059
+Kicukiro,House,4,5,406,Paved,1,0,Fiber,City Center,3,2015,1,1524972
+Nyarugenge,House,1,2,609,Paved,1,1,None,Rural,3,2006,1,922766
+Huye,Apartment,6,5,271,Paved,1,0,None,City Center,3,2019,1,1341350
+Muhanga,Apartment,2,2,49,Gravel,1,0,Fiber,City Center,3,1998,1,367243
+Nyamagabe,House,6,5,773,Unpaved,1,0,DSL,Rural,1,2021,1,1072093
+Musanze,Apartment,6,5,141,Gravel,1,0,DSL,City Center,3,2013,1,855008
+Gasabo,House,3,3,185,Gravel,0,0,None,Rural,3,1991,0,352603
+Huye,Apartment,2,4,135,Paved,0,0,Fiber,Suburb,1,1990,1,391757
+Kicukiro,Apartment,5,5,438,Paved,0,0,Fiber,City Center,2,2005,1,1437383
+Gasabo,Apartment,3,3,94,Unpaved,1,0,None,City Center,2,2018,1,643865
+Rusizi,Villa,1,2,1181,Paved,0,1,DSL,Rural,1,1991,0,879993
+Nyamagabe,House,4,5,170,Gravel,1,0,Fiber,Suburb,3,1999,0,470749
+Kicukiro,House,5,5,659,Unpaved,1,1,None,Rural,2,2019,1,1454458
+Nyarugenge,Villa,1,3,590,Gravel,1,0,DSL,Suburb,1,2019,1,1296744
+Muhanga,Villa,1,2,1024,Gravel,1,1,Fiber,Rural,1,2020,0,1131840
+Nyarugenge,Apartment,1,2,79,Unpaved,1,0,None,City Center,3,2011,0,489694
+Muhanga,House,6,5,798,Paved,1,1,DSL,City Center,3,2022,0,2225091
+Kicukiro,Villa,4,4,371,Gravel,1,0,DSL,Rural,1,2004,1,889649
+Rusizi,Villa,5,5,203,Unpaved,1,0,Fiber,Suburb,1,2009,1,683213
+Huye,Apartment,2,2,319,Unpaved,1,0,Fiber,Rural,3,1991,0,400796
+Rusizi,Apartment,4,5,262,Gravel,0,1,DSL,Rural,2,1995,0,427083
+Kicukiro,Apartment,5,5,375,Paved,1,1,None,Suburb,2,2018,1,1517760
+Musanze,Apartment,5,5,206,Gravel,0,1,None,Rural,3,2021,1,652310
+Gasabo,Apartment,4,5,58,Paved,0,1,Fiber,City Center,2,2008,1,906406
+Nyarugenge,Apartment,4,5,250,Paved,0,1,None,Rural,1,2022,1,946222
+Nyarugenge,House,6,5,506,Paved,1,0,DSL,Rural,2,2015,1,1373472
+Musanze,Apartment,4,4,196,Paved,1,1,Fiber,Suburb,1,2005,1,922901
+Nyagatare,House,5,5,465,Gravel,1,0,DSL,City Center,1,2022,0,1086187
+Rusizi,Villa,2,3,869,Unpaved,0,0,Fiber,City Center,1,2006,0,1144977
+Kicukiro,Villa,2,4,304,Paved,1,1,None,Rural,1,2018,1,946533
+Huye,Apartment,4,4,270,Gravel,1,1,None,City Center,2,2022,0,1061546
+Musanze,House,4,4,118,Gravel,1,0,None,City Center,3,2022,1,938084
+Nyamagabe,Villa,5,5,234,Gravel,0,1,None,Suburb,1,2022,0,684338
+Gasabo,House,1,2,791,Paved,0,0,Fiber,Rural,2,2018,0,891591
+Huye,House,3,4,478,Gravel,0,1,Fiber,Suburb,1,2014,1,944911
+Musanze,Villa,6,5,457,Gravel,0,0,DSL,Suburb,1,2015,0,949823
+Nyagatare,Villa,1,2,921,Unpaved,1,0,None,Rural,1,2023,0,584371
+Muhanga,Villa,3,3,892,Gravel,0,0,DSL,Suburb,1,2002,0,1050231
+Kicukiro,Apartment,1,2,462,Paved,0,1,None,City Center,3,2014,0,901158
+Kicukiro,Apartment,6,5,444,Paved,1,0,DSL,Suburb,3,2005,1,1415578
+Nyagatare,House,6,5,299,Unpaved,0,1,DSL,City Center,2,2018,1,1004016
+Musanze,House,5,5,488,Paved,0,0,DSL,City Center,3,2020,1,1757476
+Rusizi,Apartment,6,5,465,Paved,1,0,Fiber,Suburb,2,2022,0,1190776
+Muhanga,Apartment,2,3,482,Gravel,0,1,Fiber,Suburb,3,2013,0,708034
+Muhanga,Apartment,3,3,44,Gravel,0,1,Fiber,City Center,1,2008,1,527353
+Kicukiro,Villa,4,5,160,Paved,0,1,Fiber,City Center,1,2023,1,1439238
+Nyarugenge,House,2,3,184,Paved,0,1,None,Rural,2,1994,0,544997
+Nyamagabe,Villa,5,5,645,Unpaved,0,1,DSL,City Center,1,2012,0,1391832
+Nyagatare,House,2,4,744,Paved,1,0,None,Rural,3,2022,0,747765
+Muhanga,House,1,3,456,Gravel,1,0,DSL,City Center,2,2005,0,753605
+Nyagatare,Villa,3,3,240,Gravel,1,0,None,Suburb,1,2020,0,600636
+Kicukiro,Apartment,6,5,48,Gravel,0,0,Fiber,City Center,2,2009,1,831767
+Rusizi,House,3,3,722,Paved,1,1,Fiber,Rural,2,2007,0,976841
+Huye,House,4,5,510,Gravel,1,0,DSL,Rural,2,2013,1,737111
+Nyarugenge,Villa,4,4,1031,Unpaved,0,1,DSL,City Center,1,1995,1,1965619
+Musanze,House,4,5,794,Gravel,0,1,DSL,Suburb,1,2012,1,1393450
+Musanze,Villa,1,1,981,Gravel,0,0,Fiber,Rural,1,2018,0,869573
+Kicukiro,Apartment,2,4,217,Gravel,1,0,None,City Center,3,2018,1,883325
+Huye,House,1,3,200,Unpaved,1,1,DSL,Rural,2,2005,0,348246
+Gasabo,Villa,2,3,942,Unpaved,0,1,DSL,Rural,1,2018,0,1118527
+Nyagatare,House,6,5,264,Paved,0,0,DSL,City Center,3,2018,0,1056641
+Huye,Villa,3,5,282,Unpaved,1,1,Fiber,Rural,1,2001,1,655182
+Rusizi,Apartment,1,1,435,Paved,0,1,Fiber,Suburb,3,2013,1,782626
+Rusizi,Apartment,5,5,63,Gravel,1,1,None,Suburb,2,1994,0,448928
+Huye,Villa,1,2,1104,Unpaved,1,0,None,Rural,1,2001,0,688596
+Muhanga,Villa,1,1,463,Gravel,0,0,DSL,Rural,1,2004,1,517587
+Rusizi,House,1,2,261,Unpaved,1,0,None,Suburb,3,2024,0,355165
+Rusizi,Villa,2,4,465,Paved,1,0,Fiber,City Center,1,1992,1,1062638
+Rubavu,Villa,4,5,212,Gravel,1,1,DSL,City Center,1,2015,1,1376093
+Nyamagabe,Apartment,6,5,110,Gravel,1,1,DSL,City Center,2,1999,1,659918
+Huye,Villa,3,4,417,Gravel,0,1,Fiber,Suburb,1,1997,1,915807
+Nyamagabe,Apartment,2,2,55,Gravel,1,1,Fiber,City Center,2,2010,0,399238
+Kicukiro,House,5,5,570,Gravel,1,0,Fiber,Suburb,3,2019,0,1472588
+Rubavu,Villa,3,3,253,Gravel,1,1,DSL,Rural,1,1990,0,672949
+Muhanga,Apartment,3,5,217,Gravel,1,0,DSL,City Center,3,2002,1,719385
+Rusizi,House,1,2,576,Gravel,1,0,Fiber,City Center,2,2013,1,855121
+Rusizi,House,2,2,676,Unpaved,1,0,Fiber,City Center,1,2011,1,894744
+Rusizi,House,2,4,587,Paved,1,1,Fiber,Suburb,3,2009,1,1115405
+Rusizi,Villa,5,5,763,Gravel,0,1,DSL,Rural,1,1997,1,980039
+Nyagatare,House,6,5,704,Paved,1,1,None,Rural,3,2004,0,1357306
+Nyagatare,House,2,4,704,Unpaved,1,0,None,City Center,1,1997,0,743528
+Gasabo,House,3,4,215,Gravel,0,1,None,Rural,2,1993,0,533664
+Rusizi,Apartment,5,5,369,Gravel,1,1,Fiber,Suburb,3,2011,1,1059643
+Musanze,Villa,4,4,654,Gravel,1,0,DSL,Suburb,1,2003,1,1394250
+Huye,House,3,5,798,Gravel,1,0,None,Rural,3,2014,1,932458
+Huye,Apartment,3,3,177,Unpaved,0,1,DSL,Rural,2,2020,0,482509
+Rubavu,Villa,3,5,706,Paved,0,0,Fiber,City Center,1,2023,0,1786844
+Rubavu,Apartment,1,2,199,Unpaved,1,0,None,City Center,1,2000,1,442324
+Nyamagabe,House,6,5,354,Gravel,1,0,Fiber,Rural,3,2004,0,631656
+Kicukiro,House,2,2,466,Gravel,0,1,Fiber,City Center,2,1996,1,1077815
+Musanze,House,6,5,596,Gravel,0,1,DSL,City Center,1,2011,0,1493701
+Nyamagabe,Villa,3,5,531,Paved,1,1,None,Rural,1,2002,0,906075
+Nyagatare,Villa,4,5,821,Paved,1,0,Fiber,City Center,1,2020,1,2245222
+Rubavu,Apartment,3,4,150,Gravel,1,1,DSL,Rural,3,1990,1,452793
+Huye,Villa,2,2,392,Gravel,1,0,DSL,Rural,1,2022,1,633699
+Nyarugenge,Villa,3,4,602,Paved,0,1,Fiber,Suburb,1,2013,1,1536434
+Rusizi,House,5,5,283,Paved,0,1,None,Rural,2,1994,0,548146
+Gasabo,Villa,5,5,456,Paved,1,1,Fiber,Rural,1,2003,1,1636640
+Nyarugenge,Villa,4,4,1078,Paved,1,1,None,City Center,1,2019,1,3619331
+Gasabo,House,3,3,283,Unpaved,0,0,DSL,Suburb,3,1994,0,458432
+Nyarugenge,House,1,2,478,Paved,0,1,DSL,Suburb,2,2014,1,1093722
+Nyarugenge,Villa,6,5,422,Unpaved,1,0,Fiber,Rural,1,2015,0,1002948
+Rubavu,Apartment,1,2,267,Unpaved,1,1,Fiber,City Center,2,2012,0,597264
+Musanze,Apartment,6,5,46,Unpaved,1,0,Fiber,City Center,1,1996,0,492392
+Nyamagabe,Villa,6,5,249,Paved,0,1,DSL,City Center,1,2024,0,1218373
+Gasabo,Apartment,5,5,149,Unpaved,1,1,Fiber,Suburb,1,2023,0,733231
+Muhanga,House,3,3,630,Unpaved,0,1,None,Suburb,1,2012,1,872036
+Rusizi,House,6,5,478,Paved,1,1,Fiber,Rural,2,2005,0,1189174
+Musanze,Villa,2,3,268,Unpaved,1,1,None,Rural,1,1998,1,529256
+Rubavu,House,2,3,722,Paved,1,1,Fiber,Rural,3,2002,0,1177371
+Musanze,House,6,5,677,Paved,0,0,None,Rural,3,2003,1,1021560
+Rubavu,House,3,3,276,Paved,0,1,Fiber,Rural,3,2003,1,676693
+Rubavu,Villa,3,4,929,Gravel,1,1,DSL,Suburb,1,2022,1,1966150
+Nyamagabe,Apartment,6,5,419,Gravel,0,1,DSL,Suburb,1,2004,0,918167
+Gasabo,House,5,5,653,Unpaved,1,1,Fiber,City Center,2,2004,1,2053729
+Nyagatare,Apartment,4,5,365,Unpaved,1,1,DSL,Rural,3,2021,1,914752
+Kicukiro,Villa,3,3,436,Unpaved,1,0,None,Rural,1,1993,0,600348
+Nyarugenge,Villa,1,1,994,Paved,0,0,None,City Center,1,1990,0,1493514
+Rusizi,House,3,3,692,Unpaved,1,1,Fiber,City Center,3,2016,0,1491347
+Gasabo,Villa,6,5,737,Paved,1,0,Fiber,City Center,1,2023,0,2811779
+Rubavu,Apartment,5,5,159,Gravel,1,1,Fiber,Suburb,2,2019,0,840613
+Rubavu,House,6,5,729,Unpaved,0,0,DSL,Suburb,2,2020,0,1283043
+Gasabo,Villa,2,2,1173,Gravel,1,0,None,City Center,1,2004,0,1712966
+Nyagatare,House,3,3,136,Unpaved,1,0,Fiber,Suburb,1,2003,0,355724
+Muhanga,Apartment,3,3,318,Paved,1,1,DSL,Rural,1,1995,1,546217
+Gasabo,Apartment,4,4,459,Paved,1,1,DSL,City Center,3,2007,1,1788936
+Nyamagabe,Apartment,3,5,222,Gravel,0,1,Fiber,Rural,2,2005,0,512919
+Nyarugenge,House,2,3,788,Unpaved,0,1,DSL,Suburb,1,1995,0,735483
+Musanze,House,3,4,164,Paved,0,0,DSL,Suburb,3,2022,1,711784
+Nyarugenge,Apartment,1,2,313,Paved,1,1,Fiber,Suburb,2,2014,0,775397
+Rusizi,Apartment,5,5,116,Unpaved,1,0,Fiber,Suburb,2,2007,1,490243
+Kicukiro,Apartment,2,3,171,Gravel,1,1,Fiber,Suburb,2,2005,1,784724
+Nyagatare,Villa,2,3,369,Paved,1,0,DSL,Suburb,1,2014,1,760598
+Nyamagabe,House,4,5,668,Paved,1,1,None,Rural,1,2020,1,1116839
+Kicukiro,House,3,4,771,Unpaved,1,0,DSL,Suburb,2,2015,1,1085016
+Nyarugenge,Villa,2,4,518,Unpaved,0,1,None,City Center,1,2018,1,1582907
+Nyarugenge,House,6,5,202,Unpaved,1,0,DSL,Rural,1,2017,1,702239
+Nyarugenge,House,5,5,656,Gravel,1,0,DSL,Rural,3,1995,0,943848
+Rubavu,Villa,6,5,490,Unpaved,0,1,DSL,Suburb,1,1996,0,939076
+Nyarugenge,House,2,4,591,Unpaved,0,1,DSL,Suburb,2,2022,0,978973
+Huye,Apartment,4,4,181,Gravel,0,0,None,City Center,2,2009,1,775360
+Nyamagabe,Apartment,5,5,208,Gravel,0,1,None,Rural,2,2010,0,496988
+Musanze,Apartment,6,5,41,Gravel,0,0,None,City Center,3,2001,0,467638
+Huye,Villa,4,5,624,Gravel,0,0,None,Rural,1,2017,1,939879
+Gasabo,Villa,5,5,1070,Unpaved,1,1,Fiber,Rural,1,2003,0,1534995
+Musanze,Villa,1,3,358,Unpaved,0,1,DSL,City Center,1,2019,0,888577
+Musanze,Villa,4,5,791,Unpaved,1,1,None,City Center,1,2012,1,1664926
+Nyamagabe,Villa,2,4,759,Unpaved,0,0,DSL,City Center,1,2005,1,954472
+Nyarugenge,Apartment,3,5,102,Unpaved,1,1,None,City Center,3,2014,1,883036
+Kicukiro,House,6,5,770,Unpaved,0,0,DSL,Suburb,1,2001,1,1338589
+Nyamagabe,Villa,1,2,169,Gravel,0,0,DSL,Rural,1,2022,1,283927
+Muhanga,Villa,4,5,1059,Gravel,0,0,None,City Center,1,2004,1,1709396
+Gasabo,House,2,4,355,Paved,1,1,None,Rural,1,1997,1,704635
+Rusizi,House,5,5,796,Gravel,0,1,Fiber,Rural,3,2005,1,1170013
+Gasabo,House,3,4,149,Gravel,0,0,Fiber,Rural,3,2012,1,620976
+Kicukiro,Villa,2,2,573,Paved,1,1,None,Rural,1,2000,1,1204298
+Musanze,House,5,5,586,Unpaved,0,0,DSL,City Center,2,1998,0,835920
+Rubavu,Apartment,6,5,454,Paved,1,1,Fiber,Rural,3,2007,1,1383709
+Muhanga,House,1,3,155,Gravel,1,1,DSL,Suburb,2,1990,0,448948
+Nyamagabe,Villa,6,5,883,Paved,1,0,DSL,City Center,1,2021,1,2720430
+Huye,House,3,5,651,Paved,1,1,None,City Center,1,1996,1,1266641
+Gasabo,Apartment,2,3,263,Paved,1,0,None,City Center,3,2009,0,842698
+Musanze,Apartment,6,5,158,Paved,1,0,Fiber,Suburb,3,2009,0,868401
+Muhanga,Villa,1,3,344,Paved,0,1,Fiber,City Center,1,2004,1,957221
+Gasabo,Apartment,6,5,448,Paved,1,0,DSL,City Center,1,2014,0,1569570
+Nyarugenge,Apartment,3,4,481,Gravel,0,1,Fiber,Rural,3,1999,0,744967
+Rusizi,Villa,1,3,486,Gravel,1,0,None,Rural,1,1999,1,426506
+Nyagatare,Villa,4,4,327,Paved,0,0,None,Rural,1,2014,1,612506
+Muhanga,House,2,2,343,Unpaved,0,0,None,Rural,3,2008,0,253164
+Musanze,Apartment,5,5,290,Paved,1,1,None,City Center,1,2021,1,1310541
+Nyarugenge,Apartment,4,5,334,Paved,0,1,DSL,City Center,2,2016,1,1585231
+Rusizi,Villa,2,3,299,Paved,0,0,DSL,City Center,1,1992,0,555506
+Muhanga,Villa,3,5,1176,Gravel,1,1,Fiber,Rural,1,2024,0,1781120
+Musanze,Apartment,3,3,291,Paved,0,1,DSL,Rural,3,1994,1,481552
+Muhanga,Villa,2,2,650,Paved,1,0,DSL,Rural,1,1993,1,711343
+Kicukiro,Apartment,1,3,100,Unpaved,0,0,DSL,Suburb,3,2023,1,416578
+Kicukiro,House,2,4,335,Unpaved,0,0,DSL,Suburb,2,2023,0,708850
+Musanze,Villa,5,5,307,Gravel,1,1,Fiber,Suburb,1,2000,1,1062154
+Kicukiro,House,1,3,750,Unpaved,0,0,None,Rural,1,1992,0,510838
+Rubavu,Apartment,4,5,226,Paved,0,0,None,Rural,3,2016,0,574614
+Huye,Apartment,4,5,193,Gravel,0,1,Fiber,Rural,3,1993,0,405200
+Rubavu,Villa,1,2,291,Gravel,1,1,DSL,City Center,1,2019,0,1063191
+Huye,Apartment,3,5,431,Gravel,0,1,DSL,Rural,2,2002,0,641960
+Kicukiro,Apartment,4,4,149,Unpaved,1,0,DSL,City Center,3,2014,1,714630
+Nyarugenge,Apartment,5,5,244,Gravel,0,0,None,Suburb,1,1992,0,597980
+Rusizi,House,6,5,529,Unpaved,0,0,None,City Center,3,2015,0,979942
+Nyagatare,Villa,1,2,417,Paved,1,1,DSL,Suburb,1,2010,1,828599
+Nyamagabe,House,2,2,267,Paved,0,0,Fiber,City Center,2,2019,1,756460
+Muhanga,Apartment,5,5,424,Paved,1,1,DSL,Suburb,1,1995,0,1067009
+Musanze,Villa,6,5,232,Paved,1,0,Fiber,Rural,1,2005,1,816540
+Muhanga,Villa,1,3,762,Gravel,0,0,DSL,Suburb,1,2005,0,899450
+Nyamagabe,Apartment,2,2,36,Paved,0,0,Fiber,Suburb,2,1995,1,199362
+Nyarugenge,Apartment,1,1,492,Unpaved,1,0,Fiber,Suburb,1,1992,1,595173
+Gasabo,Apartment,5,5,450,Unpaved,1,1,Fiber,Suburb,3,2017,0,1298758
+Huye,Apartment,2,3,173,Gravel,0,0,None,Rural,3,2005,1,339342
+Nyamagabe,House,5,5,122,Paved,1,1,Fiber,Suburb,1,2023,0,716787
+Rusizi,Apartment,4,5,213,Gravel,1,1,None,Rural,2,2014,1,551971
+Kicukiro,Apartment,3,5,142,Paved,1,0,DSL,Rural,2,2004,0,519242
+Nyarugenge,Apartment,6,5,166,Unpaved,0,0,None,Suburb,2,2001,0,587848
+Rubavu,Villa,3,5,884,Unpaved,0,1,None,Rural,1,1999,0,850751
+Nyamagabe,Villa,3,3,1154,Paved,0,0,Fiber,Rural,1,2004,0,1160926
+Rusizi,House,1,2,688,Paved,0,1,None,City Center,2,1993,0,838027
+Kicukiro,Villa,6,5,377,Unpaved,1,0,DSL,Rural,1,2015,0,877947
+Huye,House,3,3,221,Unpaved,1,1,None,Suburb,1,2012,0,552353
+Nyagatare,Apartment,4,5,405,Unpaved,1,0,Fiber,Rural,1,2015,0,550599
+Kicukiro,Villa,3,5,602,Unpaved,0,1,Fiber,Suburb,1,1994,0,1010758
+Huye,House,2,4,150,Unpaved,1,1,Fiber,Suburb,1,2005,0,456198
+Huye,House,1,3,61,Paved,1,1,None,Suburb,1,2016,1,501296
+Muhanga,House,5,5,163,Gravel,0,0,DSL,City Center,1,2008,0,685919
+Huye,House,1,1,410,Paved,1,0,None,City Center,3,1995,1,758940
+Nyagatare,Villa,4,5,213,Gravel,0,1,Fiber,City Center,1,1996,1,787585
+Rubavu,Apartment,4,5,313,Unpaved,1,1,DSL,City Center,1,1993,1,864388
+Nyagatare,Villa,4,4,261,Gravel,0,1,Fiber,Suburb,1,2020,0,856031
+Nyarugenge,Apartment,2,2,356,Gravel,0,1,Fiber,Suburb,2,2020,1,917725
+Musanze,Apartment,6,5,228,Paved,1,1,DSL,City Center,2,1992,1,1220022
+Nyamagabe,House,3,3,335,Unpaved,0,0,None,Rural,1,1995,1,308189
+Rusizi,House,5,5,626,Paved,1,1,None,Rural,2,2005,1,1235541
+Musanze,Apartment,4,5,47,Unpaved,0,0,DSL,City Center,1,2003,0,460422
+Kicukiro,Apartment,4,4,379,Gravel,0,0,None,Suburb,2,1994,0,666746
+Muhanga,Villa,4,5,817,Gravel,1,0,None,Rural,1,2023,1,1245871
+Nyarugenge,House,2,2,640,Unpaved,0,0,None,City Center,2,2024,1,1294076
+Muhanga,House,4,5,557,Unpaved,1,0,Fiber,Suburb,2,1999,1,824588
+Gasabo,House,3,5,303,Paved,1,1,DSL,City Center,2,2009,1,1606935
+Musanze,House,6,5,160,Paved,0,1,None,Suburb,2,2007,1,877014
+Nyagatare,Villa,1,1,1054,Paved,1,1,None,Suburb,1,1993,0,1101803
+Nyarugenge,House,6,5,473,Paved,0,0,Fiber,City Center,1,2005,0,1574037
+Nyamagabe,Apartment,3,5,131,Gravel,1,1,None,Suburb,3,1997,0,400514
+Rubavu,House,4,5,516,Paved,1,1,DSL,City Center,2,1995,1,1638457
+Gasabo,House,1,1,645,Paved,0,0,None,City Center,2,2016,0,1108020
+Gasabo,House,2,4,237,Unpaved,0,0,DSL,Rural,2,2007,1,553792
+Muhanga,House,4,5,283,Gravel,1,1,None,City Center,1,2022,1,1034929
+Rusizi,Villa,5,5,728,Gravel,0,1,Fiber,Suburb,1,2007,1,1333005
+Musanze,House,6,5,727,Gravel,0,0,None,City Center,1,2015,1,1696891
+Kicukiro,Villa,1,3,1168,Gravel,1,1,DSL,Suburb,1,1992,0,1428967
+Huye,Villa,6,5,1124,Unpaved,1,1,Fiber,Rural,1,2001,1,1852779
+Nyarugenge,House,2,4,324,Unpaved,0,1,None,City Center,1,2012,0,899525
+Musanze,House,3,4,326,Unpaved,1,1,Fiber,Suburb,1,1994,1,666690
+Rubavu,Villa,1,3,931,Unpaved,1,1,Fiber,City Center,1,1998,0,1156974
+Huye,House,5,5,206,Gravel,0,0,DSL,Suburb,3,2001,1,676707
+Gasabo,Apartment,4,5,137,Paved,0,1,Fiber,City Center,3,2017,1,1182903
+Muhanga,House,4,5,64,Paved,0,1,Fiber,Suburb,3,2002,0,636148
+Gasabo,Villa,6,5,613,Unpaved,1,1,Fiber,City Center,1,2014,1,2177367
+Kicukiro,Apartment,1,2,178,Gravel,1,1,None,City Center,2,2021,1,761050
+Rubavu,Apartment,4,4,146,Paved,0,0,None,City Center,3,2022,0,743654
+Nyarugenge,House,6,5,98,Gravel,1,0,None,City Center,3,1996,0,848091
+Gasabo,Villa,1,2,1059,Gravel,0,1,DSL,Rural,1,1999,0,883288
+Gasabo,House,4,5,163,Unpaved,1,0,DSL,City Center,3,1997,1,708392
+Nyarugenge,Apartment,4,4,341,Paved,1,0,DSL,Rural,2,2008,0,817561
+Gasabo,Villa,4,4,1134,Gravel,0,0,Fiber,Rural,1,1995,0,1153050
+Nyagatare,Villa,4,4,334,Unpaved,0,0,DSL,Rural,1,2004,1,469792
+Musanze,House,4,4,162,Paved,0,1,DSL,Rural,2,2017,0,602567
+Nyarugenge,Apartment,1,1,369,Unpaved,0,1,DSL,Suburb,3,2007,0,610853
+Huye,House,2,2,470,Gravel,1,1,DSL,Rural,2,2016,0,634109
+Nyarugenge,Apartment,6,5,60,Paved,0,1,None,Suburb,3,2018,0,784165
+Nyagatare,House,3,5,89,Unpaved,0,1,DSL,City Center,2,2018,0,488815
+Nyarugenge,House,6,5,72,Unpaved,0,1,None,Rural,3,1996,1,506279
+Rubavu,House,3,5,752,Unpaved,1,0,None,Rural,1,1990,0,633631
+Rusizi,House,4,4,136,Gravel,1,0,DSL,Suburb,1,2022,0,572487
+Rusizi,Villa,4,5,631,Paved,1,1,None,Suburb,1,1995,1,1352149
+Nyamagabe,House,1,2,729,Paved,0,1,DSL,City Center,3,1990,0,901792
+Nyagatare,Villa,6,5,1191,Unpaved,0,1,DSL,Suburb,1,1993,0,1427124
+Nyamagabe,House,5,5,674,Gravel,1,1,Fiber,City Center,3,2004,0,1575965
+Huye,House,6,5,620,Unpaved,1,0,Fiber,City Center,2,1998,1,1320777
+Nyarugenge,House,5,5,252,Paved,1,0,DSL,City Center,3,2011,0,1297527
+Muhanga,Apartment,6,5,331,Paved,1,1,None,Rural,3,1998,1,831900
+Gasabo,Villa,6,5,1036,Unpaved,1,0,None,Rural,1,2001,0,1244552
+Nyarugenge,House,6,5,680,Gravel,1,1,None,Rural,1,2007,1,1486784
+Huye,House,4,4,201,Gravel,1,1,None,Rural,3,2003,0,629141
+Rubavu,Villa,6,5,857,Unpaved,0,0,None,Rural,1,2010,0,969250
+Huye,Villa,4,5,1004,Unpaved,1,1,Fiber,Rural,1,1996,0,1118067
+Muhanga,Apartment,1,3,58,Paved,1,0,DSL,Rural,2,1999,0,233527
+Musanze,Apartment,5,5,213,Gravel,0,0,None,Rural,3,2014,0,448553
+Rusizi,Villa,3,5,246,Gravel,1,1,None,Suburb,1,1993,0,606100
+Musanze,Apartment,5,5,454,Paved,1,0,None,City Center,2,2018,0,1430689
+Nyarugenge,Apartment,2,4,293,Paved,1,0,DSL,Suburb,3,2006,0,818981
+Kicukiro,Villa,3,3,826,Gravel,0,0,Fiber,Suburb,1,1993,1,1084946
+Nyamagabe,Villa,5,5,299,Unpaved,1,0,Fiber,Rural,1,1994,0,457701
+Muhanga,Villa,5,5,338,Gravel,0,0,None,Suburb,1,2011,1,844370
+Musanze,Apartment,5,5,273,Unpaved,0,0,None,Suburb,2,2005,0,624639
+Gasabo,Villa,3,4,382,Gravel,1,1,Fiber,Rural,1,2013,1,1173485
+Nyamagabe,Apartment,3,5,128,Gravel,0,0,Fiber,Rural,3,1990,0,302569
+Rubavu,Villa,6,5,1018,Paved,0,1,None,City Center,1,1999,0,2093072
+Nyamagabe,Villa,3,3,329,Paved,0,0,DSL,Rural,1,1994,0,452772
+Musanze,House,4,5,705,Gravel,1,1,Fiber,Suburb,3,1997,0,1221612
+Nyagatare,Apartment,6,5,53,Unpaved,0,1,None,City Center,2,2009,0,603729
+Musanze,House,4,5,736,Paved,1,0,None,City Center,1,2015,1,1607647
+Kicukiro,House,6,5,723,Gravel,0,0,Fiber,City Center,1,2015,0,1523185
+Musanze,Apartment,6,5,492,Unpaved,1,0,DSL,Rural,3,1999,0,598403
+Kicukiro,Apartment,5,5,129,Paved,0,0,None,Suburb,3,1994,1,511794
+Nyarugenge,House,1,1,654,Gravel,1,1,Fiber,Rural,3,2005,0,867505
+Musanze,Villa,1,1,800,Gravel,1,1,None,Rural,1,2009,0,786512
+Nyagatare,Villa,3,4,1027,Paved,0,1,Fiber,City Center,1,2017,1,2411534
+Huye,Apartment,6,5,199,Gravel,1,1,DSL,Suburb,2,1996,0,711459
+Nyagatare,Apartment,3,3,486,Unpaved,0,1,None,Rural,1,1994,0,470722
+Rusizi,Villa,1,3,979,Unpaved,0,0,None,Suburb,1,2024,1,957649
+Kicukiro,House,4,4,663,Unpaved,1,0,DSL,Rural,3,1995,1,745046
+Huye,Villa,1,3,639,Unpaved,0,0,DSL,City Center,1,2001,0,747265
+Nyamagabe,House,1,1,559,Paved,0,1,DSL,City Center,1,2003,1,943251
+Muhanga,House,4,4,100,Unpaved,1,0,None,Rural,3,2007,1,324174
+Nyagatare,Villa,5,5,921,Unpaved,1,1,None,Rural,1,1994,1,1205743
+Muhanga,Apartment,5,5,210,Gravel,1,1,None,City Center,3,1998,1,921163
+Kicukiro,Apartment,1,3,359,Gravel,0,0,Fiber,City Center,2,1997,0,589357
+Muhanga,House,6,5,553,Unpaved,1,1,Fiber,Rural,1,2016,0,880334
+Rubavu,Apartment,2,4,333,Paved,0,0,None,City Center,1,2000,1,893397
+Kicukiro,Villa,4,5,188,Unpaved,1,0,Fiber,Suburb,1,2020,1,948405
+Kicukiro,Apartment,4,5,103,Unpaved,0,1,Fiber,Rural,3,2011,1,557423
+Nyagatare,Villa,1,1,924,Gravel,0,0,Fiber,City Center,1,2023,1,1077291
+Kicukiro,Villa,1,1,1124,Unpaved,0,0,Fiber,Suburb,1,1998,0,850567
+Muhanga,Villa,4,5,238,Unpaved,1,0,DSL,Suburb,1,2012,0,613581
+Muhanga,Apartment,3,4,422,Paved,0,1,None,Rural,2,2006,0,660503
+Gasabo,Villa,6,5,391,Unpaved,0,1,None,City Center,1,2010,1,1456470
+Huye,Apartment,2,3,363,Unpaved,1,1,None,Suburb,3,2013,1,683358
+Muhanga,Apartment,4,5,431,Unpaved,1,0,DSL,Rural,3,2020,1,621344
+Musanze,Villa,3,5,965,Unpaved,0,0,None,City Center,1,2018,0,1378162
+Nyarugenge,Apartment,5,5,432,Gravel,0,0,DSL,Rural,1,1995,0,614363
+Nyamagabe,Villa,4,4,281,Gravel,0,1,Fiber,Rural,1,1992,1,548267
+Muhanga,Villa,6,5,736,Unpaved,0,0,None,Suburb,1,2018,0,1207553
+Rubavu,Villa,5,5,548,Paved,0,0,None,City Center,1,2013,0,1330666
+Gasabo,Apartment,1,2,429,Gravel,1,1,DSL,Rural,1,2023,0,581999
+Nyarugenge,Apartment,5,5,401,Unpaved,1,1,DSL,City Center,3,2002,1,1602958
+Muhanga,Villa,1,2,508,Gravel,0,0,None,Suburb,1,2011,0,599156
+Rusizi,House,5,5,316,Unpaved,1,1,None,Suburb,1,2011,1,741347
+Nyamagabe,Villa,1,2,388,Gravel,0,1,None,City Center,1,2004,1,806210
+Muhanga,House,5,5,69,Unpaved,1,0,DSL,City Center,2,2011,0,562234
+Rusizi,Apartment,4,5,211,Paved,1,0,None,Rural,1,2021,0,568115
+Rubavu,Villa,2,3,573,Paved,0,0,None,Suburb,1,1999,0,783452
+Nyarugenge,Apartment,6,5,282,Unpaved,0,0,DSL,Suburb,3,2010,1,952854
+Nyagatare,House,4,4,583,Gravel,1,0,None,City Center,1,2023,1,1464483
+Nyamagabe,Villa,1,3,861,Gravel,0,1,Fiber,Rural,1,2023,1,884274
+Huye,Villa,1,1,581,Gravel,0,1,DSL,Rural,1,2006,0,677966
+Rusizi,House,2,3,542,Unpaved,1,1,Fiber,Suburb,2,2003,1,892070
+Huye,House,4,5,521,Paved,0,0,Fiber,Rural,2,2005,1,995969
+Muhanga,Apartment,2,4,106,Gravel,0,0,DSL,Suburb,1,2023,1,356482
+Nyamagabe,House,3,5,641,Paved,1,0,None,City Center,1,2003,1,1368157
+Nyamagabe,Villa,1,2,835,Gravel,1,1,None,Rural,1,2006,1,884679
+Gasabo,House,1,2,755,Unpaved,0,0,DSL,Suburb,2,2022,1,784617
+Nyamagabe,Apartment,4,5,176,Gravel,0,0,None,Suburb,2,2015,0,389102
+Nyarugenge,Apartment,3,3,190,Gravel,1,1,None,Rural,2,2007,1,552460
+Huye,Villa,5,5,1072,Gravel,0,0,Fiber,City Center,1,2005,1,2084756
+Nyarugenge,Apartment,2,3,82,Paved,0,1,None,City Center,1,2015,0,769678
+Nyarugenge,House,5,5,146,Unpaved,1,1,Fiber,City Center,3,2008,1,1355738
+Kicukiro,Apartment,5,5,44,Paved,1,1,DSL,Suburb,3,2007,1,854106
+Kicukiro,Villa,5,5,1085,Unpaved,1,1,DSL,Suburb,1,2024,0,2368840
+Nyarugenge,House,3,4,482,Gravel,0,1,Fiber,City Center,3,1998,1,1151515
+Musanze,House,5,5,764,Gravel,1,1,Fiber,Suburb,2,2004,0,1397505
+Rusizi,House,2,3,634,Gravel,1,0,Fiber,Rural,3,2014,1,718183
+Rubavu,House,1,2,700,Paved,1,1,None,Rural,3,2007,1,979944
+Rubavu,Apartment,2,2,178,Paved,1,1,DSL,Rural,3,2021,0,544582
+Huye,Apartment,2,2,303,Paved,0,0,DSL,Suburb,1,2018,0,467580
+Rubavu,Apartment,2,2,282,Paved,1,1,DSL,Suburb,2,2019,0,800868
+Huye,Apartment,2,2,166,Gravel,0,1,Fiber,City Center,2,2014,0,508693
+Nyarugenge,Villa,2,3,1057,Paved,0,0,DSL,Rural,1,1996,0,1100326
+Nyamagabe,House,6,5,390,Paved,0,0,DSL,Suburb,3,2009,0,915599
+Huye,Apartment,6,5,87,Paved,1,1,Fiber,City Center,2,1997,1,857409
+Rubavu,Apartment,1,3,431,Unpaved,1,0,DSL,City Center,1,2000,1,669209
+Nyarugenge,Villa,5,5,272,Paved,1,0,None,Rural,1,1996,0,760580
+Nyamagabe,Apartment,3,5,433,Unpaved,1,1,None,City Center,1,2014,1,891694
+Kicukiro,House,1,2,783,Gravel,1,1,Fiber,Rural,1,2024,1,1167681
+Huye,Villa,4,5,478,Paved,0,1,DSL,Suburb,1,2024,1,1303868
+Nyamagabe,Apartment,6,5,224,Unpaved,0,0,None,Suburb,3,2005,1,565193
+Nyarugenge,Villa,5,5,538,Unpaved,1,0,None,Suburb,1,2010,1,1233552
+Huye,Apartment,1,3,367,Paved,0,0,Fiber,City Center,1,1996,1,588479
+Rubavu,Apartment,1,3,358,Gravel,1,1,Fiber,Suburb,1,1994,0,550467
+Rubavu,Villa,4,4,1108,Unpaved,0,1,None,Rural,1,2016,1,1283833
+Gasabo,Villa,3,5,233,Unpaved,0,1,Fiber,City Center,1,2023,0,1138334
+Nyarugenge,Villa,2,4,939,Paved,0,0,None,Rural,1,2001,1,1128896
+Nyarugenge,Villa,5,5,1089,Unpaved,1,0,Fiber,City Center,1,2015,1,2852299
+Kicukiro,Villa,5,5,871,Gravel,1,1,DSL,Rural,1,2017,1,1847192
+Nyagatare,Apartment,5,5,139,Gravel,1,1,DSL,Suburb,2,1990,0,487549
+Musanze,Villa,1,3,426,Gravel,0,1,Fiber,City Center,1,2010,0,980392
+Musanze,Villa,5,5,466,Paved,0,1,DSL,City Center,1,1998,1,1468984
+Huye,Villa,2,2,674,Gravel,0,1,None,City Center,1,1994,1,1076805
+Nyamagabe,Apartment,4,5,389,Unpaved,0,1,Fiber,Rural,3,2014,0,577160
+Gasabo,House,3,4,486,Paved,0,0,None,Rural,2,1993,1,761221
+Rusizi,Apartment,3,5,319,Paved,1,0,Fiber,City Center,3,2015,1,953963
+Nyagatare,Villa,5,5,604,Gravel,1,1,Fiber,City Center,1,2011,0,1571941
+Nyamagabe,Villa,6,5,967,Gravel,0,1,None,Suburb,1,1998,0,1309207
+Nyamagabe,Villa,2,3,959,Unpaved,0,0,Fiber,City Center,1,2007,1,948807
+Huye,Villa,5,5,380,Unpaved,1,1,DSL,Suburb,1,2002,1,940266
+Huye,Villa,6,5,774,Paved,1,1,None,City Center,1,2018,0,2906032
+Rubavu,Apartment,6,5,109,Unpaved,0,0,None,City Center,1,1999,1,595680
+Gasabo,House,6,5,372,Gravel,1,0,DSL,City Center,3,2024,0,1452053
+Rubavu,Villa,5,5,1139,Unpaved,0,0,DSL,Rural,1,2023,0,1292603
+Musanze,Apartment,1,2,132,Unpaved,1,0,DSL,Rural,1,1994,1,226907
+Musanze,Villa,6,5,370,Paved,1,1,Fiber,Suburb,1,2022,0,1970363
+Huye,House,5,5,150,Paved,0,1,None,Rural,1,1992,0,517785
+Rusizi,House,3,4,462,Unpaved,0,0,DSL,Rural,2,2012,1,504726
+Rubavu,Villa,3,3,677,Gravel,0,1,Fiber,City Center,1,2011,1,1529306
+Kicukiro,Apartment,6,5,296,Unpaved,0,1,Fiber,Rural,1,2017,1,704897
+Nyagatare,House,4,5,194,Paved,0,0,Fiber,Suburb,3,2023,0,661984
+Muhanga,Apartment,6,5,499,Paved,1,0,None,Rural,3,1997,0,729222
+Huye,Apartment,6,5,421,Gravel,1,1,DSL,Suburb,3,2007,0,997614
+Rubavu,Apartment,2,2,43,Unpaved,1,0,None,City Center,1,1991,1,315007
+Nyarugenge,Villa,4,4,1178,Unpaved,1,1,Fiber,Suburb,1,2021,1,2262903
+Kicukiro,Apartment,2,2,46,Gravel,0,1,DSL,City Center,3,2002,0,616228
+Nyarugenge,Apartment,4,5,280,Unpaved,1,1,Fiber,Suburb,2,1992,1,903740
+Huye,House,5,5,645,Unpaved,0,0,DSL,Suburb,1,2005,1,957046
+Gasabo,Villa,4,5,250,Paved,1,1,DSL,Suburb,1,2008,1,1598458
+Kicukiro,House,3,5,115,Unpaved,0,1,None,Suburb,1,2022,0,587412
+Kicukiro,Villa,6,5,427,Gravel,1,1,DSL,City Center,1,2001,1,1842888
+Nyagatare,Villa,2,3,334,Gravel,1,0,None,Rural,1,1997,0,423304
+Nyarugenge,Villa,4,5,893,Paved,1,0,DSL,Rural,1,2014,0,1562360
+Kicukiro,House,5,5,213,Paved,0,0,None,City Center,2,2009,1,1016600
+Nyamagabe,House,6,5,180,Paved,0,0,None,Suburb,1,2019,1,698036
+Nyamagabe,Villa,1,3,1160,Paved,0,1,DSL,Suburb,1,2018,0,1293666
+Nyagatare,Villa,1,1,719,Unpaved,0,0,Fiber,City Center,1,1993,1,629312
+Gasabo,Apartment,1,3,325,Unpaved,1,1,Fiber,City Center,1,2016,0,943284
+Kicukiro,Villa,3,5,513,Gravel,1,0,Fiber,Suburb,1,2010,1,1447331
+Muhanga,Apartment,4,5,63,Gravel,1,0,Fiber,Rural,2,2011,1,354027
+Rusizi,Apartment,6,5,343,Paved,0,0,DSL,Rural,3,2008,1,767630
+Nyagatare,House,3,5,648,Unpaved,1,0,None,Rural,2,2023,1,711759
+Nyamagabe,Apartment,5,5,392,Gravel,0,0,Fiber,City Center,2,1997,0,744311
+Nyagatare,House,4,4,401,Gravel,0,0,None,City Center,3,2008,1,837327
+Nyarugenge,House,3,5,623,Gravel,0,0,None,Suburb,2,2015,0,925640
+Kicukiro,Apartment,3,4,374,Gravel,1,0,None,City Center,2,1999,1,885490
+Rusizi,House,4,5,117,Unpaved,1,1,None,Rural,1,2003,1,384973
+Huye,Apartment,2,3,460,Paved,1,1,None,Rural,1,2014,0,681459
+Nyagatare,Apartment,3,5,469,Gravel,0,1,DSL,City Center,2,2005,1,1043470
+Nyamagabe,House,2,4,369,Paved,0,1,Fiber,City Center,1,2018,0,912290
+Nyamagabe,Villa,2,2,846,Gravel,1,1,Fiber,City Center,1,2023,0,1456721
+Rubavu,Villa,1,2,943,Unpaved,0,0,DSL,City Center,1,1995,1,935638
+Nyamagabe,Apartment,1,3,422,Unpaved,1,0,None,Suburb,3,2003,1,488610
+Rubavu,Apartment,3,4,302,Gravel,1,0,DSL,City Center,1,2007,0,807604
+Gasabo,Villa,5,5,359,Paved,1,1,DSL,City Center,1,2008,0,1755242
+Kicukiro,Apartment,3,5,486,Gravel,1,0,Fiber,City Center,2,1993,0,1006046
+Muhanga,Apartment,1,2,230,Paved,1,1,DSL,Suburb,1,2024,0,581235
+Nyamagabe,Villa,2,2,1109,Paved,1,1,None,Rural,1,2019,1,1241502
+Rubavu,Apartment,2,4,162,Gravel,1,0,None,Rural,2,2010,1,428620
+Nyamagabe,Apartment,1,2,87,Gravel,1,1,Fiber,Suburb,2,1998,0,235795
+Muhanga,Villa,1,2,295,Gravel,1,1,None,Suburb,1,2005,0,635825
+Rusizi,Apartment,4,5,63,Gravel,0,1,DSL,Rural,2,2024,0,354993
+Kicukiro,Villa,6,5,1146,Paved,1,1,None,City Center,1,2018,0,3150661
+Musanze,House,1,3,171,Unpaved,1,1,DSL,Rural,3,1993,0,268694
+Rubavu,Apartment,5,5,444,Paved,0,0,DSL,Rural,2,2014,1,856537
+Rubavu,Apartment,6,5,183,Unpaved,1,1,None,Suburb,1,1990,1,648621
+Kicukiro,House,1,2,622,Paved,0,1,Fiber,Suburb,1,2005,1,1034518
+Nyagatare,House,6,5,788,Gravel,1,1,DSL,Rural,1,2001,1,1406712
+Kicukiro,Apartment,5,5,461,Gravel,1,0,DSL,Rural,1,1998,0,574682
+Nyarugenge,Villa,1,1,1146,Unpaved,1,0,Fiber,City Center,1,2016,1,1935660
+Nyagatare,House,5,5,525,Unpaved,1,1,DSL,Suburb,1,2001,1,943097
+Nyagatare,Apartment,5,5,463,Unpaved,0,1,DSL,Rural,3,2013,0,610322
+Gasabo,Villa,4,5,904,Paved,1,0,Fiber,Rural,1,2023,1,1846708
+Nyamagabe,Villa,1,3,331,Paved,1,0,None,Rural,1,2024,1,492225
+Nyagatare,Apartment,3,5,428,Paved,1,1,None,Suburb,3,2011,1,964223
+Huye,House,3,3,96,Unpaved,1,1,Fiber,Rural,2,2000,0,422992
+Musanze,Villa,5,5,737,Gravel,0,0,None,City Center,1,2007,1,1509978
+Kicukiro,Villa,3,4,676,Paved,0,0,None,Rural,1,1999,1,962896
+Huye,Apartment,3,5,150,Gravel,0,0,DSL,City Center,1,1999,1,450051
+Muhanga,House,2,4,510,Unpaved,0,0,None,Rural,2,1993,1,434140
+Nyarugenge,Apartment,2,3,234,Gravel,1,1,None,Rural,1,2014,1,686753
+Nyamagabe,House,2,4,505,Paved,1,1,DSL,Rural,2,2023,0,639756
+Nyarugenge,Villa,6,5,1034,Unpaved,1,1,DSL,Suburb,1,1996,1,1827050
+Nyagatare,House,4,5,307,Unpaved,0,1,None,Rural,1,2010,0,475155
+Gasabo,Apartment,1,2,80,Unpaved,0,1,DSL,City Center,3,2008,1,533805
+Rubavu,Apartment,1,3,77,Paved,0,0,None,City Center,1,1998,1,407800
+Nyagatare,Apartment,1,3,124,Gravel,1,1,None,City Center,3,2019,1,483223
+Muhanga,Villa,6,5,677,Paved,0,1,Fiber,Suburb,1,2014,1,1822070
+Gasabo,House,3,3,511,Paved,1,0,None,Suburb,1,2021,0,1116721
+Kicukiro,Villa,4,4,367,Gravel,1,0,Fiber,City Center,1,1994,1,1352476
+Nyamagabe,Apartment,4,4,364,Unpaved,0,0,None,Suburb,2,1999,1,483498
+Muhanga,Villa,1,3,1154,Gravel,1,1,None,City Center,1,2024,0,1816486
+Gasabo,House,6,5,184,Unpaved,1,1,None,Suburb,2,1993,0,707988
+Huye,Villa,3,3,1091,Gravel,0,0,None,City Center,1,2014,0,1438291
+Musanze,Villa,4,4,885,Gravel,0,1,None,City Center,1,1998,0,1420604
+Rubavu,Apartment,6,5,152,Gravel,1,0,None,Rural,2,2021,1,650509
+Gasabo,Apartment,3,3,202,Unpaved,0,1,Fiber,City Center,3,2023,1,894053
+Rusizi,Apartment,6,5,149,Paved,0,0,DSL,Rural,1,2020,0,513019
+Rubavu,Villa,6,5,179,Paved,0,1,Fiber,Suburb,1,2000,0,1237954
+Nyarugenge,Apartment,4,5,439,Unpaved,0,0,Fiber,Suburb,2,2015,1,956958
+Nyarugenge,Villa,5,5,431,Gravel,0,0,None,City Center,1,2011,0,1329276
+Nyarugenge,House,2,3,232,Unpaved,1,0,DSL,City Center,3,1992,0,725115
+Nyarugenge,Villa,5,5,473,Paved,1,0,Fiber,City Center,1,2001,0,1900195
+Nyagatare,House,4,5,547,Unpaved,0,0,Fiber,Rural,2,2023,1,601139
+Muhanga,Apartment,2,4,384,Paved,0,1,None,City Center,3,2009,1,888768
+Muhanga,Apartment,5,5,128,Paved,0,1,None,Rural,1,2019,0,452073
+Musanze,Apartment,2,2,437,Paved,1,1,Fiber,City Center,3,1992,0,940440
+Huye,House,2,3,317,Gravel,1,0,Fiber,Rural,1,2024,0,516186
+Kicukiro,Apartment,4,5,89,Paved,0,1,None,Rural,2,2016,0,679702
+Huye,Apartment,1,2,146,Paved,0,1,Fiber,Suburb,1,1994,1,407329
+Nyagatare,House,1,2,208,Paved,1,0,DSL,Suburb,1,2019,0,423866
+Huye,House,2,3,190,Paved,0,1,Fiber,City Center,2,2019,1,993763
+Kicukiro,House,2,3,678,Paved,0,0,Fiber,Suburb,3,2021,0,966427
+Nyagatare,House,4,5,74,Unpaved,1,0,Fiber,Suburb,2,2004,0,405026
+Nyagatare,Apartment,4,4,50,Gravel,0,1,None,Suburb,2,1996,1,370201
+Nyamagabe,Apartment,1,3,415,Paved,1,0,Fiber,Suburb,2,2005,0,516030
+Gasabo,House,6,5,225,Unpaved,1,0,DSL,Suburb,1,2015,0,826055
+Huye,Villa,4,5,152,Unpaved,0,1,None,Suburb,1,2023,0,668285
+Musanze,House,3,5,687,Unpaved,0,0,None,Suburb,3,1993,1,710269
+Gasabo,Apartment,4,5,268,Unpaved,0,1,DSL,City Center,3,1994,0,808285
+Kicukiro,House,2,4,176,Unpaved,1,0,None,City Center,2,2012,1,844356
+Rusizi,Villa,4,5,261,Paved,1,1,DSL,Suburb,1,2022,0,1025542
+Nyamagabe,Villa,5,5,748,Gravel,1,0,Fiber,Suburb,1,1995,0,1085486
+Muhanga,Apartment,3,3,85,Paved,1,0,None,City Center,2,1999,0,433091
+Rusizi,Villa,1,2,1003,Unpaved,0,1,DSL,Suburb,1,2018,0,915308
+Musanze,Apartment,1,1,476,Paved,1,1,None,Suburb,3,2010,1,891232
+Nyagatare,Villa,6,5,1061,Gravel,1,0,DSL,City Center,1,2006,0,1940689
+Nyamagabe,House,3,3,211,Gravel,1,1,Fiber,Rural,1,2024,1,533787
+Kicukiro,Apartment,6,5,493,Unpaved,0,0,Fiber,City Center,1,2010,0,1071921
+Nyamagabe,House,3,3,270,Unpaved,0,1,DSL,City Center,2,2018,0,685906
+Rusizi,House,1,1,474,Gravel,0,1,DSL,City Center,1,2024,1,843499
+Musanze,House,3,5,742,Paved,1,1,None,City Center,3,2020,0,2117562
+Kicukiro,Villa,5,5,780,Paved,1,0,DSL,Suburb,1,1995,1,1565774
+Gasabo,Villa,6,5,604,Gravel,0,0,Fiber,Rural,1,2018,0,1178084
+Rusizi,House,2,3,385,Unpaved,0,1,DSL,City Center,3,2017,1,753201
+Muhanga,House,1,2,413,Gravel,1,1,None,City Center,1,2018,1,868583
+Nyamagabe,House,2,4,494,Unpaved,1,0,None,Rural,1,1999,0,375625
+Musanze,House,5,5,127,Unpaved,1,0,Fiber,Suburb,3,2007,1,660160
+Kicukiro,Villa,4,5,430,Paved,0,1,DSL,Rural,1,2021,0,1072712
+Musanze,Villa,3,4,1099,Paved,0,0,Fiber,Suburb,1,2009,1,1806478
+Nyarugenge,Villa,6,5,1004,Paved,1,0,Fiber,City Center,1,2007,1,3631582
+Nyarugenge,Villa,6,5,1134,Unpaved,1,1,None,Rural,1,2020,0,1945765
+Huye,Villa,6,5,185,Gravel,0,0,Fiber,Suburb,1,2019,0,924076
+Huye,Apartment,1,2,214,Gravel,1,0,DSL,Suburb,3,1994,0,317881
+Kicukiro,Apartment,5,5,308,Gravel,1,1,DSL,Rural,3,2013,0,728127
+Rusizi,Villa,3,3,176,Paved,1,1,DSL,Suburb,1,2011,0,601841
+Nyarugenge,Apartment,2,4,143,Paved,0,1,DSL,City Center,1,1998,0,805429
+Nyamagabe,House,3,5,431,Paved,1,1,Fiber,Rural,2,1991,0,711558
+Rubavu,Apartment,6,5,382,Paved,1,0,Fiber,City Center,1,2017,0,1484037
+Nyarugenge,Apartment,4,5,51,Paved,0,0,None,Rural,3,1993,1,458783
+Nyarugenge,House,1,1,368,Unpaved,0,0,Fiber,Rural,1,2002,0,407810
+Huye,Apartment,1,1,463,Unpaved,1,1,DSL,City Center,3,2005,0,861993
+Nyarugenge,Villa,1,3,594,Unpaved,0,1,Fiber,Rural,1,1990,0,707705
+Rubavu,Villa,6,5,900,Unpaved,0,1,None,City Center,1,2001,1,2061062
+Muhanga,House,2,4,293,Gravel,0,1,Fiber,Suburb,1,2023,0,681367
+Nyamagabe,House,6,5,630,Unpaved,0,0,DSL,Suburb,1,2014,1,984050
+Nyamagabe,Villa,6,5,1059,Paved,1,1,DSL,City Center,1,1994,1,2653544
+Huye,Apartment,1,3,281,Unpaved,0,1,DSL,Rural,3,1995,0,273971
+Kicukiro,House,4,5,664,Paved,0,0,DSL,City Center,2,2002,1,1766602
+Nyarugenge,Apartment,4,5,285,Gravel,1,1,DSL,Suburb,3,2015,1,1245831
+Rusizi,House,2,3,170,Paved,1,1,DSL,City Center,3,1998,0,656153
+Nyarugenge,Villa,1,1,1170,Unpaved,0,0,DSL,Rural,1,2010,0,999524
+Musanze,Villa,5,5,306,Unpaved,1,1,Fiber,Suburb,1,2021,1,1112779
+Rusizi,House,5,5,613,Unpaved,0,0,DSL,City Center,2,2018,1,1171358
+Muhanga,House,4,4,93,Paved,1,0,DSL,Suburb,1,2009,1,566666
+Nyamagabe,Apartment,5,5,281,Unpaved,1,1,None,City Center,3,1993,1,778296
+Musanze,House,5,5,691,Unpaved,1,1,DSL,City Center,1,1992,0,1403419
+Huye,House,6,5,87,Unpaved,1,1,Fiber,Suburb,2,2012,1,614938
+Huye,Apartment,6,5,156,Paved,1,0,None,City Center,2,1997,1,936474
+Kicukiro,Apartment,5,5,49,Gravel,1,1,DSL,City Center,3,2020,0,919971
+Huye,House,5,5,390,Unpaved,0,1,Fiber,Rural,3,2003,1,731622
+Nyamagabe,Villa,6,5,491,Unpaved,1,1,DSL,City Center,1,2021,0,1314204
+Rusizi,Apartment,3,4,54,Gravel,1,0,None,Rural,1,1996,1,207123
+Musanze,Apartment,5,5,273,Gravel,0,1,Fiber,Rural,2,2022,1,836229
+Muhanga,Villa,5,5,559,Gravel,1,1,None,Rural,1,2019,0,1096247
+Gasabo,Villa,6,5,532,Unpaved,1,0,None,Rural,1,2019,1,1023611
+Rusizi,Villa,4,5,272,Unpaved,0,1,DSL,City Center,1,2005,0,714308
+Musanze,House,4,5,125,Unpaved,0,1,DSL,Suburb,3,2000,1,564408
+Nyagatare,Apartment,4,4,88,Paved,0,0,Fiber,Suburb,2,2021,1,594119
+Muhanga,Villa,1,1,476,Gravel,0,0,DSL,Suburb,1,2001,0,554816
+Nyamagabe,Apartment,1,1,190,Unpaved,1,0,DSL,Suburb,3,1995,1,210605
+Kicukiro,Apartment,1,3,406,Unpaved,0,1,DSL,City Center,1,1997,1,656211
+Huye,Villa,6,5,633,Gravel,0,0,Fiber,City Center,1,2003,1,1620143
+Nyamagabe,House,3,5,117,Gravel,1,0,DSL,Rural,2,2020,0,288052
+Musanze,Apartment,3,4,396,Gravel,1,0,None,Rural,1,1993,0,445905
+Musanze,Villa,4,5,893,Unpaved,0,0,DSL,Suburb,1,1990,1,994249
+Musanze,House,1,1,364,Paved,0,1,None,Suburb,3,2016,0,733199
+Musanze,Apartment,4,5,407,Gravel,1,1,Fiber,City Center,3,2006,0,1438105
+Huye,House,5,5,620,Unpaved,1,1,None,City Center,1,2001,1,1635176
+Kicukiro,Apartment,4,4,351,Gravel,1,0,Fiber,City Center,1,2023,0,1103099
+Nyagatare,Villa,4,5,1074,Gravel,0,1,Fiber,Rural,1,2010,1,1263108
+Rubavu,Apartment,4,5,123,Gravel,1,0,Fiber,City Center,3,2004,0,872715
+Nyamagabe,Apartment,3,5,466,Paved,0,1,None,Suburb,3,2006,0,837257
+Nyarugenge,House,2,4,180,Paved,1,1,None,Suburb,1,2004,0,859362
+Rubavu,House,3,5,566,Gravel,0,1,Fiber,Rural,1,2008,0,798615
+Muhanga,Apartment,4,4,44,Gravel,1,0,None,Suburb,1,2013,1,408096
+Nyarugenge,Apartment,4,4,476,Gravel,1,0,None,Suburb,3,2017,1,1167867
+Nyarugenge,Apartment,5,5,56,Gravel,0,1,DSL,Rural,3,1992,0,439155
+Musanze,Villa,5,5,769,Gravel,1,0,None,City Center,1,2001,1,1737847
+Kicukiro,Villa,4,5,1108,Paved,0,1,None,Rural,1,2017,0,1783640
+Musanze,Apartment,3,3,95,Gravel,1,1,DSL,Suburb,2,2006,1,526812
+Muhanga,Apartment,3,5,281,Paved,1,0,Fiber,City Center,1,2004,0,800046
+Gasabo,House,3,3,782,Gravel,1,0,DSL,City Center,2,2012,1,1677473
+Nyamagabe,House,1,3,211,Paved,1,0,Fiber,Suburb,1,2000,1,450249
+Nyagatare,Villa,5,5,158,Unpaved,0,1,Fiber,City Center,1,2021,0,902131
+Huye,Apartment,3,5,378,Paved,1,1,None,City Center,2,1999,0,774493
+Nyarugenge,House,6,5,551,Gravel,1,0,DSL,City Center,3,2018,1,2193193
+Nyagatare,Apartment,2,2,440,Unpaved,1,1,Fiber,Rural,1,2014,0,519795
+Muhanga,House,2,2,468,Paved,0,0,Fiber,Suburb,2,2008,0,592713
+Nyarugenge,House,4,5,377,Unpaved,0,1,None,City Center,2,2022,0,1195837
+Nyamagabe,House,4,5,334,Unpaved,1,0,DSL,Suburb,3,2001,1,633549
+Muhanga,Apartment,1,3,204,Gravel,0,0,DSL,Rural,3,2023,0,268838
+Musanze,House,4,4,549,Gravel,0,0,None,Suburb,1,2023,1,910239
+Musanze,Villa,1,3,306,Paved,0,1,DSL,City Center,1,2019,1,1031448
+Huye,House,5,5,575,Paved,0,1,Fiber,City Center,2,1992,0,1673132
+Muhanga,Villa,3,4,1081,Unpaved,1,1,DSL,City Center,1,2003,0,1881359
+Nyarugenge,Villa,5,5,367,Gravel,0,0,DSL,City Center,1,1990,0,1247055
+Nyamagabe,House,6,5,733,Unpaved,1,1,None,Rural,2,2015,1,1195017
+Nyarugenge,Apartment,2,2,127,Paved,0,0,Fiber,City Center,2,1999,0,559414
+Muhanga,Villa,5,5,326,Gravel,1,0,DSL,Suburb,1,1991,0,683329
+Kicukiro,Apartment,6,5,257,Gravel,1,0,DSL,Rural,1,2002,1,745674
+Nyagatare,House,1,2,68,Paved,1,1,DSL,Rural,3,2008,0,254411
+Nyamagabe,House,4,5,665,Unpaved,1,0,None,City Center,3,1991,1,1058987
+Nyagatare,House,5,5,334,Unpaved,1,1,Fiber,Suburb,3,2012,1,883017
+Muhanga,Apartment,2,3,401,Paved,1,1,DSL,City Center,3,2004,1,1073494
+Nyagatare,Villa,6,5,418,Gravel,1,1,None,Rural,1,2013,1,1001319
+Kicukiro,Villa,2,3,326,Unpaved,1,0,Fiber,City Center,1,2000,1,1097561
+Nyarugenge,House,4,5,300,Paved,0,0,DSL,Suburb,2,2000,0,914311
+Rusizi,Apartment,1,2,250,Paved,0,0,None,City Center,2,2006,1,562433
+Huye,Apartment,5,5,488,Paved,0,0,DSL,Suburb,1,1996,0,725866
+Rusizi,Apartment,5,5,115,Unpaved,0,0,DSL,City Center,3,2008,1,567775
+Rusizi,House,6,5,217,Unpaved,1,1,Fiber,City Center,1,2018,1,1133574
+Gasabo,Apartment,4,5,176,Unpaved,0,0,DSL,Suburb,3,2016,1,639382
+Rubavu,Apartment,5,5,433,Paved,0,1,DSL,Suburb,2,2023,1,1402487
+Gasabo,House,2,2,794,Unpaved,0,0,DSL,Suburb,2,2000,1,851704
+Gasabo,House,1,3,716,Paved,0,1,DSL,Suburb,3,2009,1,1361433
+Huye,Apartment,3,5,342,Paved,1,1,None,City Center,3,2018,1,1315219
+Muhanga,Apartment,3,3,48,Unpaved,1,1,None,Rural,3,1998,1,249895
+Rubavu,Apartment,5,5,189,Unpaved,1,0,Fiber,City Center,3,2006,0,833034
+Musanze,Villa,4,5,376,Unpaved,0,1,DSL,Rural,1,2022,1,753570
+Nyarugenge,Apartment,6,5,259,Gravel,0,1,DSL,City Center,3,2024,0,1181494
+Huye,House,3,5,792,Unpaved,0,1,None,Rural,1,1996,1,622932
+Rusizi,Villa,2,3,1080,Paved,0,1,DSL,City Center,1,1995,0,1566095
+Muhanga,Apartment,4,4,258,Paved,1,1,None,Rural,3,2015,1,632206
+Nyagatare,House,6,5,510,Unpaved,1,1,Fiber,City Center,3,1998,1,1484985
+Nyamagabe,Apartment,6,5,471,Unpaved,0,0,DSL,Suburb,1,2000,1,645321
+Nyarugenge,Villa,4,4,397,Gravel,1,0,None,City Center,1,1997,1,1471102
+Musanze,House,3,4,557,Paved,0,0,None,Suburb,1,2009,1,950847
+Rubavu,Apartment,6,5,31,Paved,1,0,Fiber,Suburb,2,2009,1,694091
+Huye,House,4,5,680,Paved,0,1,DSL,Rural,2,1999,1,958144
+Nyarugenge,Villa,6,5,988,Gravel,0,1,DSL,Rural,1,1992,1,1592262
+Musanze,Villa,1,1,200,Unpaved,1,0,None,Rural,1,1995,0,296676
+Nyagatare,Villa,5,5,537,Gravel,0,0,None,Rural,1,2001,0,751598
+Musanze,Apartment,2,4,459,Unpaved,1,0,None,Rural,2,2015,0,478673
+Nyamagabe,Apartment,3,4,122,Gravel,0,1,DSL,Suburb,1,1997,0,329629
+Rusizi,Apartment,3,3,123,Gravel,0,0,DSL,Suburb,3,2000,0,337083
+Nyagatare,House,2,2,790,Paved,1,1,Fiber,Suburb,1,2016,1,1426264
+Musanze,House,1,1,267,Paved,0,1,None,Rural,2,1997,1,422463
+Gasabo,House,4,5,476,Paved,1,0,DSL,Rural,1,1991,1,741201
+Rusizi,Villa,6,5,654,Unpaved,0,1,None,Suburb,1,2018,0,1084181
+Rusizi,Apartment,2,3,306,Paved,0,1,None,Suburb,1,1990,1,547051
+Nyagatare,House,6,5,60,Paved,1,1,None,Suburb,3,2014,1,718525
+Rubavu,Villa,5,5,243,Paved,0,1,Fiber,Suburb,1,1997,0,911582
+Rusizi,House,4,4,685,Unpaved,1,1,None,Suburb,3,2018,1,1263288
+Rubavu,Villa,3,4,581,Gravel,1,0,None,City Center,1,1990,1,1195978
+Gasabo,Apartment,6,5,241,Unpaved,1,1,None,City Center,3,1994,0,882897
+Nyamagabe,Villa,1,2,920,Unpaved,1,1,Fiber,Rural,1,1990,0,601179
+Nyamagabe,House,2,3,69,Paved,0,1,None,Rural,2,2002,0,287744
+Nyagatare,Villa,3,5,602,Paved,1,1,Fiber,Suburb,1,2021,0,1290591
+Gasabo,Apartment,6,5,86,Gravel,1,0,None,City Center,3,2001,0,848992
+Nyagatare,Apartment,6,5,95,Gravel,0,1,Fiber,Rural,1,2024,1,445524
+Rusizi,House,1,2,716,Unpaved,0,1,DSL,Suburb,2,1997,1,684481
+Nyamagabe,House,5,5,798,Paved,0,1,DSL,Rural,2,2010,0,1250389
+Muhanga,Apartment,3,3,480,Unpaved,0,0,None,Suburb,1,2005,0,543484
+Kicukiro,House,3,3,701,Unpaved,0,0,DSL,Suburb,1,2011,1,983732
+Rubavu,Apartment,4,4,204,Paved,1,0,Fiber,Rural,3,2018,0,738891
+Nyamagabe,Villa,1,1,274,Paved,1,1,None,City Center,1,1998,0,630120
+Nyamagabe,Apartment,3,5,350,Gravel,0,0,None,City Center,3,1993,1,522183
+Muhanga,House,1,3,480,Paved,0,1,DSL,Suburb,2,1996,1,621287
+Gasabo,House,5,5,661,Paved,0,0,Fiber,Rural,3,1994,0,922411
+Nyagatare,Apartment,6,5,161,Gravel,1,1,None,Rural,2,2001,0,537074
+Kicukiro,Apartment,1,1,189,Unpaved,1,1,DSL,Rural,3,1999,0,338134
+Nyamagabe,House,5,5,358,Gravel,0,0,Fiber,City Center,3,1993,1,786749
+Huye,Apartment,2,4,495,Paved,0,1,Fiber,Rural,2,2019,1,887003
+Nyagatare,Villa,3,5,763,Gravel,1,0,Fiber,Suburb,1,1992,1,950650
+Rubavu,Apartment,6,5,384,Paved,1,0,Fiber,Suburb,3,2011,1,1193897
+Rubavu,House,2,2,431,Paved,0,1,Fiber,Rural,1,1999,1,564715
+Nyamagabe,Apartment,6,5,497,Gravel,0,0,Fiber,City Center,2,2001,0,1052948
+Musanze,Villa,2,3,653,Paved,0,0,Fiber,Suburb,1,1996,0,766396
+Kicukiro,House,6,5,406,Paved,1,1,Fiber,Suburb,2,2000,1,1571098
+Nyarugenge,Apartment,2,2,436,Paved,0,1,None,Suburb,2,2017,0,1100834
+Gasabo,Villa,5,5,752,Paved,1,0,Fiber,Rural,1,2007,0,1364362
+Rusizi,Villa,4,4,316,Gravel,0,0,None,Suburb,1,2022,1,903966
+Nyamagabe,Villa,4,4,809,Unpaved,1,1,None,Suburb,1,2020,1,1441391
+Nyagatare,House,6,5,725,Paved,0,0,Fiber,Suburb,1,2015,0,1330315
+Musanze,House,4,5,220,Gravel,1,0,Fiber,City Center,2,2018,1,979344
+Rubavu,Villa,1,2,1199,Unpaved,1,1,DSL,Suburb,1,2017,1,1644574
+Huye,House,3,4,451,Paved,0,1,Fiber,Suburb,3,1994,1,890431
+Nyarugenge,House,5,5,619,Unpaved,0,1,Fiber,City Center,1,1994,1,1446733
+Gasabo,Villa,2,3,552,Unpaved,1,1,DSL,Rural,1,2007,0,1049890
+Nyagatare,Apartment,6,5,308,Gravel,0,1,DSL,Suburb,2,2015,0,793806
+Nyamagabe,Villa,5,5,964,Paved,0,0,DSL,City Center,1,2023,1,2405436
+Nyamagabe,House,1,2,252,Gravel,1,0,DSL,Suburb,3,1991,1,330441
+Kicukiro,Villa,2,3,169,Gravel,1,1,Fiber,Suburb,1,2017,1,1068714
+Rusizi,House,3,5,83,Unpaved,0,0,Fiber,Suburb,3,2015,1,430380
+Rubavu,House,1,3,455,Paved,1,0,DSL,Rural,2,2009,0,582059
+Kicukiro,Apartment,6,5,120,Paved,1,0,Fiber,City Center,1,2014,1,1254000
+Rubavu,Apartment,3,5,298,Paved,1,0,DSL,Rural,1,2000,1,679090
+Muhanga,House,2,2,192,Unpaved,1,1,None,City Center,2,2003,0,528759
+Rubavu,House,4,5,740,Gravel,0,1,None,City Center,3,2019,1,1964466
+Rubavu,Apartment,2,3,62,Gravel,0,1,None,Suburb,2,2019,0,464067
+Nyarugenge,House,6,5,415,Unpaved,1,1,None,City Center,2,2005,0,1550623
+Nyagatare,Villa,4,5,937,Unpaved,0,0,DSL,Rural,1,1992,0,605398
+Kicukiro,House,6,5,358,Unpaved,0,0,DSL,Suburb,3,1997,1,713922
+Nyarugenge,Apartment,5,5,239,Gravel,0,1,Fiber,Rural,1,2019,0,764099
+Nyarugenge,Villa,6,5,1095,Gravel,1,1,Fiber,Suburb,1,1992,0,2173340
+Musanze,Apartment,6,5,197,Unpaved,1,1,DSL,City Center,1,2005,1,999405
+Kicukiro,House,3,3,234,Paved,0,0,DSL,City Center,3,2015,0,897427
+Nyarugenge,Villa,1,3,709,Paved,1,1,Fiber,City Center,1,1992,0,1534684
+Nyamagabe,Villa,1,3,360,Gravel,1,1,Fiber,Rural,1,1990,0,440845
+Muhanga,Apartment,2,3,495,Paved,0,0,Fiber,Suburb,1,1990,1,671967
+Rubavu,Villa,6,5,601,Paved,0,0,Fiber,Suburb,1,2022,0,1624333
+Huye,House,5,5,254,Unpaved,0,1,DSL,City Center,1,2003,0,884012
+Huye,House,2,2,471,Unpaved,1,0,DSL,City Center,2,2004,0,811362
+Musanze,Villa,5,5,239,Paved,0,1,DSL,Rural,1,2021,0,896570
+Rusizi,Villa,2,3,344,Unpaved,1,1,None,Rural,1,1998,1,449858
+Kicukiro,Villa,6,5,1137,Paved,1,0,None,Rural,1,2018,1,1895476
+Rusizi,Villa,6,5,1181,Unpaved,0,0,Fiber,Rural,1,1997,1,1162104
+Rubavu,Villa,4,4,312,Paved,0,1,DSL,Suburb,1,2002,0,1051263
+Muhanga,Apartment,6,5,151,Unpaved,1,1,Fiber,Suburb,2,1992,1,633713
+Musanze,Apartment,2,4,199,Gravel,0,0,None,City Center,3,2005,0,472955
+Nyagatare,House,5,5,247,Gravel,0,0,DSL,City Center,1,1993,0,542152
+Rubavu,Apartment,1,1,333,Unpaved,0,0,None,City Center,2,2019,1,626029
+Kicukiro,Villa,2,2,1018,Paved,0,1,DSL,Rural,1,2018,0,1429476
+Musanze,House,1,2,467,Gravel,0,1,DSL,Suburb,3,2017,0,766599
+Nyamagabe,Apartment,4,5,467,Paved,1,0,None,Rural,1,2006,1,736064
+Nyamagabe,House,4,5,444,Unpaved,1,0,DSL,City Center,3,2020,0,950649
+Kicukiro,Apartment,1,1,471,Unpaved,1,1,DSL,Suburb,2,2013,1,807940
+Nyamagabe,House,6,5,132,Gravel,0,0,DSL,Rural,1,2002,1,401781
+Musanze,Villa,3,5,1150,Unpaved,1,0,None,Suburb,1,2017,0,1408228
+Rubavu,House,1,2,706,Unpaved,0,0,DSL,Rural,2,1999,1,466509
+Rubavu,Villa,5,5,480,Paved,0,0,None,Rural,1,2014,1,933842
+Nyagatare,Apartment,5,5,478,Gravel,0,1,DSL,Rural,2,2022,1,879728
+Nyagatare,House,6,5,151,Paved,1,0,DSL,Rural,1,2015,1,585753
+Gasabo,Apartment,4,4,79,Paved,1,1,None,Suburb,3,2017,0,801515
+Kicukiro,House,2,4,197,Paved,1,0,None,City Center,2,2003,0,959966
+Rubavu,Apartment,6,5,444,Paved,1,1,DSL,Rural,3,1996,0,871815
+Nyarugenge,House,1,2,187,Gravel,0,1,Fiber,Rural,1,2020,1,606932
+Nyarugenge,Apartment,1,2,414,Paved,0,0,Fiber,Rural,1,2014,1,606470
+Nyamagabe,House,3,5,499,Gravel,1,1,DSL,City Center,2,2015,1,1375456
+Nyagatare,Apartment,3,4,442,Paved,0,1,None,Suburb,3,1998,0,691452
+Nyagatare,Apartment,5,5,388,Paved,1,1,None,Rural,3,2020,1,1085645
+Rubavu,Apartment,6,5,38,Unpaved,1,0,None,Suburb,3,2018,0,443601
+Nyagatare,House,4,5,687,Paved,1,1,DSL,Rural,3,1996,1,1077868
+Musanze,Villa,2,4,443,Unpaved,0,0,DSL,City Center,1,2009,1,921657
+Kicukiro,House,1,2,738,Unpaved,0,0,Fiber,City Center,3,1995,0,810100
+Muhanga,Villa,1,1,818,Gravel,1,0,None,Suburb,1,2020,0,1000674
+Kicukiro,Villa,6,5,1157,Paved,1,0,None,Rural,1,1994,1,1637332
+Muhanga,Villa,6,5,931,Unpaved,1,0,Fiber,Suburb,1,1997,1,1518765
+Nyarugenge,Apartment,1,2,409,Unpaved,0,0,None,Suburb,1,2010,1,655779
+Nyagatare,Villa,1,2,276,Unpaved,0,1,DSL,Suburb,1,2013,0,410292
+Rusizi,Villa,5,5,604,Paved,1,0,None,Suburb,1,2010,0,1169557
+Musanze,Apartment,4,5,263,Paved,1,0,None,Rural,3,1992,1,621813
+Musanze,Villa,6,5,710,Unpaved,1,0,DSL,Suburb,1,2014,0,1382202
+Huye,Apartment,6,5,464,Unpaved,0,0,Fiber,Suburb,3,2015,1,872696
+Kicukiro,Apartment,5,5,202,Gravel,1,1,DSL,Suburb,1,2023,1,973828
+Musanze,Villa,2,4,956,Paved,0,1,None,City Center,1,2009,1,1876630
+Kicukiro,Villa,2,3,1138,Gravel,0,0,Fiber,Rural,1,2002,0,971611
+Huye,Villa,5,5,452,Gravel,1,0,Fiber,City Center,1,2012,1,1351120
+Kicukiro,Apartment,1,3,362,Gravel,1,0,None,Rural,2,2005,0,441229
+Nyarugenge,Apartment,4,5,184,Unpaved,0,1,None,Rural,3,1995,1,463779
+Muhanga,House,6,5,515,Gravel,0,0,Fiber,City Center,1,2021,0,1311614
+Gasabo,Villa,5,5,1132,Gravel,0,0,DSL,Suburb,1,2017,1,2118795
+Nyagatare,Apartment,1,2,62,Unpaved,0,1,None,City Center,2,2024,1,353975
+Nyarugenge,Villa,5,5,404,Paved,0,0,None,Rural,1,2001,0,903745
+Rusizi,House,3,3,100,Paved,0,0,Fiber,Rural,2,1992,0,311857
+Nyarugenge,Villa,3,4,501,Gravel,0,0,DSL,City Center,1,2023,1,1546119
+Rusizi,House,2,4,562,Unpaved,1,1,None,Rural,3,2003,0,596408
+Gasabo,Apartment,1,1,102,Gravel,0,0,None,Rural,1,2012,1,323848
+Kicukiro,Villa,5,5,302,Unpaved,1,1,DSL,Rural,1,2000,1,849897
+Nyamagabe,Apartment,3,5,247,Unpaved,0,0,Fiber,Rural,3,2007,0,347846
+Huye,Villa,6,5,1197,Unpaved,0,1,Fiber,Suburb,1,2017,1,2293667
+Gasabo,Villa,2,2,703,Paved,0,1,Fiber,Suburb,1,1995,1,1415708
+Huye,House,2,2,340,Paved,0,1,Fiber,Suburb,1,1997,0,617389
+Rusizi,Villa,3,5,1152,Paved,1,1,None,Suburb,1,1996,0,1855482
+Kicukiro,House,4,4,413,Unpaved,1,1,None,City Center,2,1990,0,953826
+Kicukiro,Apartment,4,5,406,Gravel,0,1,None,City Center,3,2016,1,1324109
+Kicukiro,House,3,4,574,Gravel,1,1,None,Rural,1,2009,0,839582
+Musanze,House,3,3,709,Paved,0,0,Fiber,City Center,3,1993,0,1107764
+Musanze,Villa,4,4,1018,Unpaved,0,1,DSL,Rural,1,2024,0,1145777
+Muhanga,Apartment,5,5,496,Unpaved,0,1,None,Rural,3,2012,0,741637
+Rusizi,Villa,5,5,1068,Paved,0,0,Fiber,Suburb,1,1998,1,1757767
+Gasabo,House,4,5,234,Gravel,0,1,None,City Center,3,1997,1,921603
+Musanze,House,3,4,278,Paved,1,0,DSL,Rural,3,1992,1,518103
+Nyagatare,House,1,2,66,Unpaved,1,1,DSL,Suburb,1,1990,1,247890
+Kicukiro,House,3,3,163,Gravel,1,0,Fiber,Rural,3,1999,1,469116
+Nyarugenge,House,1,1,732,Gravel,0,1,DSL,Suburb,2,2013,1,1180719
+Kicukiro,Villa,3,3,1048,Unpaved,1,0,Fiber,Suburb,1,2017,0,1558199
+Huye,Villa,2,2,538,Gravel,0,0,DSL,Suburb,1,2011,0,638169
+Kicukiro,Villa,2,3,694,Paved,1,1,None,Suburb,1,1998,1,1544340
+Muhanga,Villa,6,5,946,Paved,0,0,Fiber,City Center,1,1999,1,2301083
+Rusizi,Apartment,6,5,56,Unpaved,1,1,None,Rural,1,2017,1,417406
+Musanze,House,4,4,499,Paved,0,0,Fiber,Suburb,1,2006,0,916063
+Muhanga,Apartment,4,5,430,Paved,0,0,None,Rural,3,1999,0,552303
+Nyarugenge,Apartment,4,4,170,Paved,0,1,Fiber,Rural,1,1995,0,592868
+Muhanga,House,5,5,776,Unpaved,0,0,DSL,Suburb,2,1993,1,987697
+Gasabo,House,1,2,432,Gravel,1,1,Fiber,Suburb,1,2001,0,1003331
+Gasabo,Apartment,6,5,194,Paved,1,1,DSL,Rural,1,2017,0,903287
+Musanze,House,3,4,371,Paved,0,0,None,Rural,1,2011,1,569880
+Huye,Villa,5,5,911,Paved,1,0,None,Suburb,1,1995,0,1256354
+Kicukiro,Villa,6,5,396,Paved,0,0,None,Suburb,1,1996,0,945264
+Rusizi,Villa,3,4,1121,Paved,0,0,Fiber,City Center,1,2016,1,2178072
+Rusizi,House,3,4,704,Unpaved,0,1,Fiber,Suburb,2,2023,0,1167173
+Kicukiro,Villa,3,5,414,Gravel,0,0,None,City Center,1,2015,1,1147189
+Rusizi,Villa,1,1,1046,Unpaved,1,1,DSL,Rural,1,2007,0,823964
+Kicukiro,Apartment,2,4,141,Unpaved,0,1,None,Rural,3,2023,1,456463
+Musanze,Apartment,3,5,167,Unpaved,0,0,Fiber,City Center,3,2005,1,651493
+Gasabo,Villa,2,3,422,Gravel,0,0,Fiber,Rural,1,1997,0,727054
+Huye,Villa,5,5,814,Paved,1,0,DSL,Rural,1,2008,1,1344341
+Gasabo,Villa,1,2,599,Unpaved,1,0,DSL,City Center,1,2024,0,1143266
+Muhanga,Villa,3,5,572,Gravel,0,1,DSL,City Center,1,2015,0,1328909
+Nyamagabe,Apartment,6,5,252,Gravel,0,1,Fiber,Suburb,1,2019,0,830752
+Kicukiro,Apartment,5,5,403,Paved,1,0,DSL,City Center,1,2015,0,1508739
+Nyarugenge,Apartment,1,2,155,Gravel,1,0,None,Rural,1,1990,0,338720
+Muhanga,House,1,1,73,Unpaved,0,0,Fiber,City Center,2,1999,0,245445
+Gasabo,Apartment,5,5,448,Gravel,0,0,Fiber,Suburb,3,2018,0,1114571
+Musanze,House,4,4,309,Paved,1,0,Fiber,City Center,1,2024,1,1386659
+Nyarugenge,Villa,4,4,152,Paved,0,0,DSL,Suburb,1,1999,1,930755
+Musanze,Apartment,6,5,381,Unpaved,0,1,Fiber,City Center,1,1996,1,1034363
+Huye,Apartment,5,5,90,Gravel,0,0,None,City Center,1,2017,1,707515
+Nyagatare,Apartment,6,5,106,Unpaved,1,1,DSL,City Center,2,2021,1,892229
+Musanze,Villa,1,1,454,Unpaved,0,1,Fiber,Suburb,1,2018,1,891134
+Nyarugenge,Apartment,5,5,402,Gravel,0,0,DSL,City Center,1,2014,1,1254070
+Huye,House,4,5,770,Gravel,1,0,None,City Center,2,2016,1,1731052
+Rusizi,Villa,4,5,621,Gravel,0,1,None,Rural,1,2004,0,842590
+Rubavu,House,1,1,77,Gravel,1,0,Fiber,City Center,2,2013,0,523399
+Musanze,House,2,4,491,Paved,0,0,Fiber,Rural,1,1997,0,494189
+Muhanga,Villa,1,3,1019,Gravel,0,0,None,Rural,1,1994,1,689220
+Nyagatare,Apartment,1,1,217,Paved,0,0,Fiber,City Center,3,2016,0,461722
+Kicukiro,House,6,5,600,Unpaved,1,1,DSL,Rural,2,2018,0,1208140
+Musanze,Apartment,2,2,481,Unpaved,0,0,None,City Center,1,2015,1,743514
+Nyamagabe,Villa,6,5,1177,Gravel,0,1,Fiber,Suburb,1,1995,1,1863618
+Kicukiro,Villa,2,3,264,Paved,1,0,None,Rural,1,1994,1,660695
+Nyamagabe,House,6,5,474,Gravel,0,0,DSL,Rural,2,2002,1,676443
+Nyarugenge,Apartment,1,2,338,Gravel,0,0,DSL,City Center,3,1996,0,646644
+Rubavu,Villa,1,2,534,Unpaved,0,0,Fiber,Suburb,1,1995,0,585106
+Nyagatare,House,1,1,382,Paved,1,0,DSL,Suburb,2,2022,0,685832
+Huye,House,6,5,192,Unpaved,0,1,DSL,Rural,3,1996,0,441819
+Gasabo,Villa,4,5,226,Gravel,0,0,None,Suburb,1,1995,0,700847
+Rubavu,Apartment,6,5,102,Unpaved,0,1,DSL,City Center,2,2008,1,795298
+Nyagatare,House,1,3,759,Gravel,0,0,None,Rural,1,1999,1,530894
+Nyarugenge,Apartment,2,3,310,Paved,1,0,DSL,Suburb,1,2008,0,763058
+Nyarugenge,House,5,5,421,Paved,0,0,None,Suburb,2,2020,1,1366575
+Nyamagabe,Villa,2,2,1149,Paved,1,1,DSL,Suburb,1,1998,1,1535385
+Huye,Villa,5,5,915,Paved,1,1,DSL,Rural,1,1992,0,1397481
+Rubavu,Villa,5,5,466,Paved,1,1,Fiber,Rural,1,2015,0,1194573
+Rubavu,House,4,5,155,Gravel,1,1,None,Rural,2,1996,0,496481
+Kicukiro,Villa,1,2,1037,Paved,1,1,Fiber,Suburb,1,2011,1,2098798
+Rubavu,Villa,6,5,384,Gravel,1,0,None,City Center,1,2020,0,1307970
+Rubavu,House,5,5,675,Gravel,0,1,DSL,Suburb,1,1993,0,1068615
+Gasabo,Villa,4,5,666,Unpaved,0,0,Fiber,City Center,1,2007,1,1444701
+Nyarugenge,House,6,5,489,Unpaved,0,1,Fiber,City Center,1,2017,1,1933136
+Musanze,Apartment,2,3,244,Gravel,1,0,None,Suburb,2,2014,0,429643
+Rusizi,Villa,2,2,446,Gravel,1,0,Fiber,Suburb,1,1999,1,618381
+Huye,Apartment,6,5,164,Unpaved,0,1,Fiber,Rural,2,1996,0,441912
+Rubavu,Villa,2,3,490,Unpaved,1,0,DSL,City Center,1,2002,0,1060063
+Huye,House,1,2,374,Unpaved,0,1,None,Suburb,2,2016,1,593076
+Huye,Villa,4,5,837,Paved,0,1,DSL,Suburb,1,2001,0,1511050
+Rusizi,House,4,5,735,Unpaved,1,1,None,Rural,1,1995,0,827701
+Nyarugenge,Villa,1,3,992,Paved,1,0,None,Suburb,1,2022,0,1439776
+Musanze,House,2,2,525,Unpaved,1,0,Fiber,Suburb,1,2012,1,596807
+Muhanga,Villa,6,5,960,Paved,1,0,None,Suburb,1,2007,1,2053048
+Musanze,House,6,5,64,Gravel,0,0,Fiber,City Center,2,2023,1,789756
+Huye,Apartment,5,5,153,Unpaved,1,0,None,Rural,2,1993,1,346680
+Kicukiro,Villa,4,5,505,Gravel,1,0,DSL,City Center,1,1996,0,1299173
+Rusizi,Apartment,6,5,431,Gravel,1,0,DSL,City Center,1,1995,0,946426
+Muhanga,Apartment,6,5,108,Paved,0,1,Fiber,Rural,3,1998,1,506513
+Huye,Apartment,2,4,489,Paved,1,0,None,City Center,3,2014,1,972643
+Gasabo,House,1,1,702,Paved,0,0,DSL,Rural,1,1996,0,643811
+Musanze,House,2,2,139,Gravel,1,0,DSL,City Center,2,1991,1,541725
+Nyarugenge,House,6,5,275,Unpaved,1,1,DSL,Rural,2,2000,0,829047
+Musanze,Apartment,2,4,320,Unpaved,0,0,DSL,Suburb,2,2024,0,578186
+Kicukiro,Villa,6,5,399,Paved,0,0,None,Rural,1,1999,0,736521
+Huye,Apartment,2,2,197,Paved,0,0,None,Rural,1,2007,1,319875
+Nyamagabe,Apartment,1,2,392,Unpaved,1,1,None,Suburb,2,2022,1,519744
+Rubavu,House,2,2,763,Unpaved,1,1,Fiber,Rural,3,2009,0,840544
+Rubavu,Villa,4,5,1063,Gravel,1,1,None,City Center,1,2014,1,2539251
+Rubavu,Villa,3,4,281,Gravel,0,0,None,Suburb,1,2016,1,791423
+Nyagatare,Villa,5,5,965,Paved,0,0,DSL,Suburb,1,2001,1,1672549
+Rubavu,Apartment,2,4,220,Gravel,0,1,Fiber,City Center,2,1990,1,612475
+Rubavu,House,5,5,298,Unpaved,0,1,DSL,Rural,1,2023,0,718352
+Nyarugenge,Villa,3,5,303,Unpaved,1,1,DSL,Suburb,1,2002,0,1045104
+Gasabo,House,4,4,341,Gravel,0,0,DSL,City Center,3,2010,1,1198170
+Rubavu,Villa,1,2,186,Unpaved,0,1,DSL,City Center,1,2015,0,668776
+Rusizi,Villa,1,2,183,Paved,1,0,DSL,Rural,1,2009,1,434595
+Huye,House,4,4,629,Gravel,1,0,DSL,Suburb,3,2019,1,1311444
+Nyarugenge,House,5,5,89,Paved,0,0,Fiber,City Center,2,2017,0,1144320
+Kicukiro,Apartment,2,4,491,Gravel,0,0,DSL,City Center,1,1993,1,840507
+Nyarugenge,House,3,5,687,Gravel,1,0,Fiber,Rural,2,1997,0,950118
+Huye,Apartment,5,5,356,Gravel,0,0,None,Suburb,3,2021,1,865134
+Huye,Villa,4,4,338,Gravel,1,0,DSL,Rural,1,2005,0,689640
+Nyarugenge,Apartment,4,4,138,Paved,0,1,DSL,City Center,2,1996,1,941997
+Rubavu,Villa,5,5,791,Gravel,1,0,None,City Center,1,1998,0,1640161
+Huye,House,4,5,585,Paved,1,0,Fiber,Suburb,2,2000,1,1268504
+Nyagatare,Villa,1,1,1094,Paved,0,0,Fiber,Suburb,1,2001,1,1335645
+Gasabo,House,6,5,523,Gravel,1,0,None,City Center,2,2017,0,1672312
+Kicukiro,House,5,5,580,Gravel,0,1,DSL,Suburb,1,1993,1,1004311
+Muhanga,Apartment,3,3,236,Paved,1,1,None,Suburb,1,1993,0,554199
+Nyarugenge,Apartment,1,1,488,Paved,1,0,Fiber,Rural,1,2007,0,634518
+Nyagatare,Villa,6,5,952,Gravel,0,0,None,Rural,1,2007,1,1256587
+Rubavu,Apartment,2,3,356,Gravel,1,0,Fiber,City Center,3,2020,1,928484
+Rubavu,Apartment,3,5,65,Paved,0,1,DSL,City Center,1,2020,1,770785
+Huye,Apartment,2,3,481,Paved,0,0,None,Suburb,2,1990,1,539032
+Rubavu,House,1,1,77,Unpaved,1,0,None,Rural,1,1999,0,194213
+Nyarugenge,House,6,5,523,Gravel,1,1,None,Suburb,2,2013,1,1320941
+Gasabo,House,3,5,401,Unpaved,1,0,DSL,Rural,3,1991,0,472675
+Muhanga,Apartment,6,5,212,Gravel,0,0,None,Rural,3,2017,1,606785
+Rubavu,Villa,1,1,923,Unpaved,0,1,None,Rural,1,2024,1,960819
+Rusizi,Apartment,3,5,208,Gravel,1,1,DSL,Suburb,1,1992,1,544754
+Nyagatare,Apartment,4,5,320,Gravel,1,0,Fiber,Suburb,3,1999,1,588807
+Kicukiro,Villa,3,5,483,Gravel,1,1,Fiber,Suburb,1,1990,1,1224989
+Gasabo,Apartment,3,5,93,Paved,1,1,Fiber,Suburb,2,1990,0,686611
+Musanze,Apartment,3,4,432,Unpaved,0,0,None,Suburb,1,2002,1,539871
+Nyagatare,Apartment,3,3,46,Gravel,1,0,None,Rural,2,2017,1,323972
+Nyarugenge,House,3,5,378,Paved,1,1,None,City Center,3,2002,1,1798126
+Kicukiro,House,5,5,368,Gravel,0,1,None,Rural,2,2024,0,864548
+Muhanga,House,1,1,599,Gravel,1,1,DSL,Suburb,2,2019,1,941847
+Muhanga,House,1,3,87,Gravel,0,0,None,Suburb,1,2022,1,340093
+Kicukiro,Villa,5,5,750,Paved,1,0,DSL,Rural,1,1990,1,1070181
+Rusizi,House,1,1,116,Gravel,0,1,None,City Center,2,2020,1,439540
+Gasabo,Apartment,6,5,375,Unpaved,0,0,None,City Center,3,2021,0,1011996
+Rubavu,Villa,6,5,766,Unpaved,1,0,DSL,Rural,1,2002,0,970936
+Nyarugenge,Apartment,2,4,480,Paved,0,0,Fiber,City Center,2,1991,1,1053055
+Muhanga,Apartment,1,2,237,Gravel,0,0,None,Suburb,3,2018,0,426003
+Muhanga,Apartment,6,5,124,Paved,0,0,None,Rural,3,2024,0,532309
+Nyamagabe,House,3,4,743,Paved,1,1,None,Suburb,2,2014,0,1207394
+Nyamagabe,House,4,4,88,Gravel,1,0,None,Suburb,1,2009,0,398430
+Nyagatare,House,1,2,202,Gravel,1,1,Fiber,City Center,2,2022,0,669454
+Huye,Villa,5,5,1200,Paved,0,0,DSL,Rural,1,2011,1,1735169
+Kicukiro,House,6,5,463,Paved,1,1,DSL,Rural,3,2001,1,1387583
+Kicukiro,Villa,3,5,862,Unpaved,1,0,Fiber,City Center,1,2000,0,1516408
+Nyarugenge,Villa,1,2,1125,Gravel,0,0,Fiber,City Center,1,2014,1,1899570
+Nyarugenge,Apartment,5,5,88,Paved,0,1,DSL,Rural,3,1991,0,575629
+Huye,Apartment,6,5,223,Paved,0,0,DSL,Suburb,2,2008,0,791067
+Rubavu,Villa,2,3,543,Paved,0,0,Fiber,City Center,1,1998,0,1077977
+Huye,House,5,5,133,Gravel,0,1,Fiber,City Center,3,2020,1,1096262
+Huye,Villa,5,5,287,Gravel,1,1,Fiber,Rural,1,1995,0,676608
+Rusizi,House,1,1,570,Paved,0,1,Fiber,City Center,2,2006,1,1175531
+Huye,Apartment,2,3,68,Unpaved,0,1,DSL,Rural,1,2024,0,277149
+Nyagatare,House,3,5,90,Paved,1,1,DSL,City Center,2,1993,0,685446
+Rubavu,Villa,6,5,277,Paved,1,0,None,Rural,1,1992,1,746869
+Nyarugenge,House,5,5,687,Paved,1,0,DSL,Rural,1,1996,0,1185925
+Nyamagabe,Villa,2,4,867,Gravel,1,1,Fiber,City Center,1,1993,0,1300560
+Rubavu,Villa,5,5,187,Unpaved,1,0,DSL,Suburb,1,1998,1,622874
+Muhanga,Villa,2,2,1046,Paved,1,1,Fiber,Suburb,1,2017,0,1743242
+Rubavu,Apartment,1,3,35,Paved,1,0,Fiber,Rural,1,1993,0,249126
+Gasabo,Apartment,4,4,174,Paved,1,1,None,Rural,1,2008,0,694790
+Nyagatare,House,4,5,185,Unpaved,0,0,DSL,Rural,1,2021,1,408325
+Rubavu,House,6,5,435,Unpaved,1,0,None,Suburb,2,2024,0,941993
+Gasabo,House,4,5,696,Gravel,1,0,Fiber,City Center,3,2004,1,1822645
+Rusizi,Apartment,1,2,401,Paved,0,0,None,Suburb,3,2019,0,618589
+Gasabo,House,1,2,344,Unpaved,1,1,Fiber,City Center,2,2014,1,1144552
+Gasabo,House,4,5,105,Paved,0,1,Fiber,Rural,2,2024,0,786351
+Musanze,Apartment,5,5,43,Unpaved,1,1,None,City Center,1,2011,1,639513
+Muhanga,Villa,6,5,373,Unpaved,1,1,None,Suburb,1,2017,1,1171467
+Kicukiro,House,4,5,303,Paved,0,1,None,Suburb,1,2005,1,1095329
+Huye,Villa,4,4,711,Gravel,1,1,None,Rural,1,1990,0,835897
+Musanze,Villa,6,5,691,Paved,1,1,Fiber,Suburb,1,1990,1,1789000
+Gasabo,House,4,5,629,Paved,1,0,None,City Center,2,2010,0,1451334
+Nyamagabe,Apartment,3,4,162,Gravel,0,0,None,City Center,1,1993,0,378138
+Nyarugenge,Villa,1,1,1187,Gravel,1,0,None,Rural,1,2004,0,1161459
+Musanze,House,1,3,421,Unpaved,0,0,DSL,City Center,1,2022,1,667113
+Nyarugenge,Villa,1,1,567,Gravel,1,1,Fiber,Rural,1,2017,1,1357847
+Kicukiro,Apartment,3,5,433,Gravel,1,1,None,Suburb,2,2008,0,876647
+Kicukiro,House,1,2,213,Unpaved,0,0,None,City Center,2,2022,1,560823
+Rubavu,House,5,5,732,Unpaved,0,1,None,City Center,1,2004,1,1562154
+Rusizi,Villa,1,3,255,Unpaved,1,1,DSL,Suburb,1,2002,1,593933
+Rubavu,House,2,3,296,Gravel,1,0,None,City Center,2,2016,1,1021994
+Nyarugenge,House,5,5,138,Gravel,1,0,DSL,Suburb,1,1998,0,623600
+Muhanga,Villa,5,5,432,Unpaved,1,1,DSL,Suburb,1,1997,0,910082
+Muhanga,House,5,5,649,Gravel,0,0,DSL,City Center,1,1997,1,1128217
+Musanze,Villa,6,5,356,Paved,0,1,Fiber,Rural,1,2000,0,996554
+Kicukiro,Villa,5,5,1014,Gravel,0,1,None,Rural,1,2005,1,1697285
+Nyarugenge,House,3,5,683,Unpaved,0,0,Fiber,Rural,2,2018,1,1007676
+Nyamagabe,Villa,4,5,1127,Unpaved,0,0,None,Rural,1,2022,0,853463
+Kicukiro,Apartment,5,5,219,Unpaved,1,1,DSL,Suburb,1,2022,1,1016323
+Nyarugenge,Apartment,3,4,204,Paved,1,1,DSL,Suburb,2,2001,0,1032981
+Gasabo,Villa,6,5,1031,Unpaved,1,1,Fiber,Suburb,1,2008,0,2010977
+Nyarugenge,House,3,4,509,Paved,0,1,DSL,Rural,1,2004,1,1075622
+Kicukiro,Apartment,2,4,459,Unpaved,0,0,None,City Center,3,2024,0,849139
+Gasabo,House,1,2,268,Gravel,1,1,None,City Center,2,2008,0,903873
+Nyarugenge,House,4,5,329,Paved,0,1,None,Rural,1,2012,0,810299
+Rubavu,Villa,1,2,470,Unpaved,1,1,DSL,Rural,1,2022,0,649978
+Huye,Apartment,4,4,391,Unpaved,1,0,None,Rural,3,1992,0,442871
+Rubavu,Apartment,5,5,476,Paved,0,1,DSL,City Center,2,2001,1,1784352
+Musanze,Apartment,2,4,478,Paved,0,0,DSL,City Center,2,2003,0,949803
+Gasabo,House,6,5,688,Gravel,0,1,DSL,Rural,3,2001,1,1306851
+Rubavu,House,6,5,561,Unpaved,1,1,None,Suburb,2,1996,0,1091904
+Nyarugenge,House,4,5,393,Paved,1,0,Fiber,Suburb,2,1997,1,878625
+Muhanga,Villa,2,3,1151,Unpaved,1,0,Fiber,Suburb,1,2007,0,1265319
+Muhanga,Apartment,5,5,163,Unpaved,1,1,DSL,Suburb,2,2015,1,567754
+Gasabo,House,4,5,284,Gravel,0,1,DSL,Suburb,1,2000,0,835411
+Nyarugenge,Villa,5,5,414,Unpaved,0,0,DSL,City Center,1,2011,1,1221579
+Rusizi,Apartment,6,5,295,Paved,1,0,Fiber,Rural,2,2004,1,719084
+Kicukiro,House,3,4,280,Unpaved,0,0,Fiber,City Center,3,1996,1,787976
+Nyamagabe,Apartment,2,3,184,Paved,0,0,Fiber,Suburb,3,1997,1,359671
+Muhanga,Apartment,6,5,471,Paved,0,0,None,Rural,3,2016,0,891750
+Gasabo,Villa,5,5,460,Paved,1,0,None,Suburb,1,2010,1,1501816
+Rusizi,Villa,1,2,711,Gravel,0,0,DSL,Rural,1,2020,1,688728
+Musanze,House,1,1,476,Unpaved,1,1,DSL,Rural,3,2022,0,565828
+Muhanga,Apartment,4,5,231,Gravel,0,1,Fiber,Rural,1,2015,0,452333
+Nyamagabe,House,4,5,171,Unpaved,1,1,Fiber,Rural,1,1996,0,390287
+Rubavu,House,5,5,145,Paved,1,1,None,Rural,3,2004,0,670138
+Nyamagabe,House,4,5,405,Paved,0,1,None,Rural,3,2016,0,675212
+Musanze,Villa,2,4,1150,Unpaved,1,1,None,City Center,1,2010,1,1786832
+Nyamagabe,Villa,5,5,316,Paved,1,0,DSL,City Center,1,1990,0,1020528
+Rusizi,Villa,1,1,554,Gravel,0,0,DSL,Suburb,1,2000,1,676813
+Kicukiro,Villa,5,5,967,Paved,1,0,DSL,Suburb,1,2007,1,2105629
+Nyagatare,House,5,5,229,Paved,1,0,None,Rural,2,2023,1,669486
+Nyamagabe,House,2,3,797,Paved,0,1,Fiber,Suburb,2,2001,0,1092977
+Nyamagabe,Apartment,1,2,389,Paved,0,0,None,Suburb,2,1996,0,443593
+Nyagatare,House,5,5,128,Gravel,0,1,None,City Center,1,2007,1,727687
+Muhanga,Villa,6,5,902,Unpaved,1,1,None,Rural,1,2002,0,1292485
+Nyagatare,Apartment,1,3,140,Gravel,0,1,None,City Center,1,2023,1,485281
+Huye,Villa,5,5,717,Unpaved,1,0,Fiber,City Center,1,2004,0,1512322
+Nyarugenge,Villa,2,2,487,Gravel,0,1,Fiber,City Center,1,1998,1,1320635
+Muhanga,Villa,4,5,769,Unpaved,0,0,None,Suburb,1,2014,1,990506
+Nyamagabe,House,3,5,384,Unpaved,0,0,Fiber,Rural,2,1999,1,402374
+Rusizi,House,4,5,316,Unpaved,0,1,None,Suburb,1,1991,1,548011
+Nyamagabe,Villa,3,5,1018,Paved,0,1,DSL,City Center,1,1990,0,1674164
+Nyamagabe,House,5,5,65,Unpaved,1,1,Fiber,Suburb,2,2022,0,533904
+Nyagatare,House,1,3,341,Unpaved,1,1,Fiber,Rural,3,2006,1,476431
+Gasabo,Villa,1,3,1114,Unpaved,1,1,Fiber,Suburb,1,2024,0,1600769
+Gasabo,House,1,3,790,Paved,0,0,Fiber,Suburb,1,1993,1,967814
+Gasabo,House,1,3,344,Paved,0,1,None,Suburb,3,2000,1,749936
+Rusizi,Apartment,6,5,243,Unpaved,0,0,Fiber,Rural,1,2007,0,467714
+Kicukiro,House,1,2,683,Paved,1,0,None,Rural,1,2009,1,847014
+Rusizi,House,1,2,537,Unpaved,0,1,Fiber,City Center,1,2001,0,754550
+Kicukiro,House,5,5,80,Paved,0,0,None,Suburb,2,1995,0,432132
+Musanze,Villa,6,5,421,Gravel,0,1,None,Suburb,1,2001,1,1402121
+Kicukiro,Villa,3,4,612,Paved,1,0,Fiber,Suburb,1,2006,1,1515901
+Musanze,Apartment,4,5,326,Gravel,1,1,None,Rural,1,1992,1,648214
+Kicukiro,Villa,5,5,1038,Gravel,1,0,DSL,Rural,1,2022,1,1585023
+Nyarugenge,Villa,2,3,596,Gravel,1,0,Fiber,Rural,1,2001,1,1108098
+Kicukiro,House,5,5,441,Unpaved,1,0,DSL,Rural,1,2012,0,649169
+Kicukiro,House,4,5,404,Unpaved,0,0,DSL,Suburb,1,2019,0,741043
+Gasabo,House,5,5,667,Unpaved,1,1,DSL,City Center,2,2013,1,2194312
+Nyamagabe,Villa,4,5,232,Paved,0,1,DSL,Suburb,1,2015,0,725687
+Kicukiro,Villa,2,3,556,Unpaved,0,0,None,Suburb,1,1993,0,666615
+Musanze,Apartment,3,4,232,Paved,1,0,None,City Center,1,2001,1,884018
+Musanze,Apartment,2,2,469,Paved,1,0,None,City Center,1,2013,0,919844
+Nyamagabe,Apartment,3,3,271,Unpaved,1,0,DSL,Rural,2,2019,0,389726
+Nyarugenge,House,2,3,196,Gravel,1,1,None,Rural,2,2015,0,640243
+Huye,House,6,5,660,Paved,0,0,Fiber,Suburb,2,2011,0,1635384
+Nyagatare,Villa,4,4,621,Paved,1,0,Fiber,City Center,1,2009,1,1616798
+Nyarugenge,House,4,5,244,Gravel,0,1,DSL,Suburb,3,2020,0,1014263
+Musanze,House,2,2,467,Unpaved,0,1,Fiber,Suburb,3,1996,1,692519
+Gasabo,Apartment,3,3,324,Unpaved,1,1,Fiber,Suburb,3,2015,1,962836
+Gasabo,House,4,5,709,Paved,1,1,DSL,Rural,2,2024,1,1840429
+Nyarugenge,Apartment,4,5,418,Gravel,0,0,Fiber,Suburb,3,2006,0,950886
+Rusizi,Villa,6,5,1040,Paved,1,1,Fiber,City Center,1,2021,1,3253088
+Huye,Apartment,5,5,219,Gravel,1,1,None,Suburb,1,2024,1,989212
+Kicukiro,House,3,4,77,Gravel,1,1,None,City Center,3,1997,1,689388
+Gasabo,Villa,6,5,659,Paved,0,0,Fiber,Rural,1,1999,1,1256771
+Muhanga,House,3,4,765,Unpaved,0,1,Fiber,City Center,2,2013,0,1185465
+Kicukiro,Villa,6,5,357,Gravel,0,1,None,Rural,1,2009,1,1021563
+Muhanga,Apartment,2,4,161,Unpaved,0,1,Fiber,City Center,3,2006,1,575383
+Nyagatare,Villa,5,5,250,Gravel,1,0,DSL,Suburb,1,2001,1,787457
+Rusizi,Villa,1,3,966,Paved,1,1,Fiber,Suburb,1,2003,0,1405451
+Muhanga,Villa,2,3,696,Gravel,1,0,Fiber,City Center,1,1991,1,1258401
+Rubavu,Apartment,5,5,402,Unpaved,1,1,None,Rural,2,2024,1,908683
+Nyamagabe,Villa,1,2,847,Gravel,1,1,Fiber,Suburb,1,2021,0,1090290
+Rusizi,Villa,2,4,948,Gravel,1,0,None,Rural,1,1995,1,842528
+Rusizi,House,1,1,602,Gravel,1,1,DSL,Suburb,3,2019,0,897360
+Kicukiro,Villa,5,5,870,Unpaved,1,1,Fiber,Suburb,1,2021,0,1740610
+Muhanga,Villa,2,3,402,Paved,1,0,Fiber,City Center,1,2008,0,1082792
+Kicukiro,Villa,4,5,986,Gravel,0,1,None,Suburb,1,2010,1,1915734
+Nyarugenge,Villa,6,5,800,Unpaved,1,0,DSL,Suburb,1,2019,1,1814256
+Nyamagabe,Apartment,2,3,177,Paved,1,1,None,City Center,3,1996,1,624887
+Nyagatare,Villa,4,5,990,Paved,0,0,Fiber,Rural,1,2022,0,1259956
+Nyagatare,Villa,6,5,196,Gravel,0,0,None,Rural,1,2020,0,530708
+Huye,Apartment,6,5,482,Unpaved,1,0,Fiber,Suburb,2,2005,0,933956
+Nyamagabe,Villa,2,3,421,Gravel,0,0,Fiber,Rural,1,2019,1,559860
+Rubavu,Villa,5,5,645,Paved,1,0,None,Suburb,1,2000,0,1297831
+Nyamagabe,Villa,1,1,216,Unpaved,1,1,DSL,City Center,1,2016,1,524659
+Rusizi,Apartment,6,5,361,Unpaved,0,1,DSL,Rural,1,2008,1,730979
+Gasabo,House,4,5,583,Unpaved,1,1,Fiber,City Center,1,2006,0,1394973
+Kicukiro,House,4,5,407,Paved,0,1,Fiber,Suburb,1,2011,0,1058868
+Nyamagabe,Villa,4,4,682,Gravel,1,1,DSL,Suburb,1,2006,1,1092225
+Nyagatare,Apartment,2,2,297,Gravel,0,0,DSL,Rural,2,2008,1,339572
+Kicukiro,Villa,6,5,1123,Unpaved,1,1,Fiber,Rural,1,1998,0,1328499
+Nyagatare,House,4,5,712,Paved,0,0,None,Suburb,1,1990,1,1069105
+Huye,Villa,5,5,981,Gravel,0,1,None,City Center,1,2022,1,2609651
+Rusizi,House,4,5,723,Paved,1,0,DSL,Suburb,1,1994,1,1054745
+Rubavu,House,2,2,213,Gravel,0,0,DSL,Suburb,2,1990,0,473655
+Rubavu,House,6,5,468,Unpaved,0,1,None,City Center,2,2024,0,1454662
+Gasabo,House,5,5,313,Paved,1,0,None,Rural,1,2004,1,862985
+Kicukiro,Apartment,5,5,312,Gravel,0,0,None,City Center,1,2023,1,860119
+Gasabo,Apartment,2,2,329,Unpaved,1,1,Fiber,Rural,1,2010,0,650550
+Rubavu,House,1,2,145,Gravel,0,0,None,Rural,1,2021,1,305525
+Nyagatare,Apartment,5,5,470,Paved,1,0,None,Rural,3,2019,0,747188
+Musanze,House,5,5,564,Unpaved,0,1,None,Suburb,3,2008,1,1167200
+Musanze,Villa,2,3,713,Unpaved,1,1,Fiber,City Center,1,2021,0,1761922
+Huye,Villa,4,5,484,Paved,0,1,None,Suburb,1,1996,1,1186464
+Huye,Villa,6,5,524,Paved,0,0,Fiber,Suburb,1,2022,1,1583997
+Huye,Villa,4,4,764,Unpaved,0,0,DSL,City Center,1,2002,1,1379339
+Kicukiro,Apartment,5,5,110,Gravel,1,1,None,Suburb,1,2006,1,821543
+Musanze,House,2,3,401,Unpaved,1,1,DSL,Suburb,2,2015,1,809602
+Gasabo,House,1,2,422,Unpaved,0,1,DSL,City Center,3,2002,0,860874
+Musanze,House,3,3,389,Gravel,1,1,None,Rural,3,2002,0,671482
+Nyagatare,Villa,4,5,368,Paved,0,0,DSL,Rural,1,2020,1,749267
+Gasabo,Villa,4,5,1147,Paved,1,1,Fiber,City Center,1,1993,1,2822206
+Musanze,Villa,3,4,732,Paved,1,0,None,City Center,1,2010,1,1670086
+Kicukiro,Apartment,5,5,323,Paved,0,1,Fiber,Suburb,3,2024,1,1160191
+Rusizi,Villa,3,5,194,Paved,0,1,DSL,Suburb,1,2003,0,681653
+Huye,House,2,3,430,Gravel,0,1,DSL,Rural,3,1991,0,446572
+Nyarugenge,Villa,4,5,961,Gravel,0,0,None,Suburb,1,1991,1,1250563
+Gasabo,Villa,3,5,1157,Gravel,1,0,None,City Center,1,1995,0,1757792
+Rusizi,Apartment,5,5,323,Gravel,0,0,None,Suburb,2,2019,1,848178
+Kicukiro,Villa,3,3,522,Unpaved,1,1,None,Rural,1,2017,0,1011051
+Muhanga,Villa,3,3,948,Paved,0,0,DSL,Suburb,1,1999,1,1022123
+Rubavu,Villa,6,5,1087,Unpaved,0,1,None,Rural,1,1999,0,1049606
+Kicukiro,Apartment,3,3,81,Paved,0,0,None,Suburb,1,2010,1,557602
+Rubavu,Villa,2,2,770,Paved,1,1,Fiber,City Center,1,2012,0,1724528
+Kicukiro,House,1,2,86,Gravel,0,1,Fiber,Suburb,2,2015,0,500504
+Rubavu,House,5,5,155,Paved,0,0,Fiber,City Center,2,2012,1,1039919
+Muhanga,Apartment,2,2,439,Unpaved,1,1,DSL,Rural,1,2019,0,485991
+Gasabo,House,4,5,162,Gravel,1,1,Fiber,Suburb,3,2009,0,918645
+Nyarugenge,Villa,6,5,1115,Paved,1,1,Fiber,City Center,1,2005,0,3338836
+Nyagatare,Apartment,2,4,109,Paved,1,0,Fiber,Rural,1,2008,1,328523
+Nyagatare,House,2,3,236,Paved,0,0,DSL,City Center,1,1991,1,526405
+Rubavu,House,4,5,442,Gravel,1,0,Fiber,Suburb,1,2020,0,874739
+Kicukiro,House,1,3,446,Unpaved,0,0,Fiber,City Center,2,2004,0,780857
+Muhanga,Apartment,1,2,267,Gravel,1,0,None,Rural,1,2009,1,334439
+Nyamagabe,House,2,3,732,Unpaved,1,0,DSL,Suburb,3,2002,0,763678
+Rubavu,Villa,2,2,611,Unpaved,0,0,None,Suburb,1,2008,0,723114
+Rubavu,Apartment,3,3,403,Unpaved,1,1,None,Suburb,3,2023,1,980395
+Kicukiro,House,4,5,737,Paved,0,1,None,City Center,1,2001,0,1808053
+Kicukiro,Villa,1,1,481,Gravel,1,0,None,Suburb,1,2020,1,959211
+Rubavu,Villa,5,5,1075,Paved,1,1,None,Suburb,1,1997,1,2140233
+Rusizi,House,3,3,321,Gravel,1,1,None,City Center,3,2011,1,974670
+Nyarugenge,House,4,5,86,Unpaved,0,0,Fiber,Suburb,1,1997,1,518772
+Kicukiro,House,3,4,506,Unpaved,0,0,DSL,Rural,1,1999,0,485679
+Gasabo,Apartment,6,5,211,Unpaved,0,0,None,Suburb,3,2004,0,594586
+Huye,Apartment,1,3,114,Unpaved,0,0,None,Rural,2,2002,1,220311
+Gasabo,House,3,4,594,Gravel,1,1,DSL,City Center,3,2009,0,1387193
+Nyarugenge,House,6,5,744,Gravel,0,0,Fiber,Suburb,1,1999,1,1485105
+Kicukiro,Apartment,4,4,360,Gravel,1,0,Fiber,Suburb,1,2004,1,820977
+Kicukiro,House,1,3,659,Unpaved,0,0,DSL,City Center,3,2007,1,900134
+Gasabo,Villa,1,3,787,Unpaved,0,1,Fiber,Rural,1,2018,1,999107
+Nyarugenge,Villa,6,5,1080,Paved,0,1,DSL,City Center,1,2014,1,3681050
+Nyarugenge,Villa,4,5,494,Unpaved,1,1,Fiber,Rural,1,1996,0,904078
+Nyagatare,Villa,3,3,1162,Unpaved,1,1,Fiber,Rural,1,1996,1,1198512
+Musanze,House,6,5,396,Gravel,1,1,Fiber,City Center,1,2021,0,1494899
+Nyagatare,House,2,4,504,Unpaved,1,0,None,Suburb,3,2014,1,654786
+Gasabo,Villa,1,3,351,Unpaved,0,0,Fiber,Suburb,1,2016,1,776497
+Gasabo,House,6,5,531,Unpaved,0,1,None,Rural,2,1991,0,908073
+Nyagatare,Apartment,1,3,198,Paved,1,1,Fiber,Rural,2,2006,1,390966
+Huye,House,2,3,516,Paved,1,1,None,Rural,2,2000,0,805342
+Rusizi,Villa,6,5,971,Gravel,0,1,Fiber,Suburb,1,2012,0,1840582
+Huye,House,1,3,152,Unpaved,1,1,None,Suburb,3,2001,1,469278
+Rubavu,House,6,5,419,Gravel,1,1,Fiber,City Center,2,1991,0,1335986
+Rubavu,Villa,3,5,756,Unpaved,0,1,None,Rural,1,1994,0,722145
+Nyarugenge,Apartment,6,5,498,Unpaved,1,1,Fiber,Rural,2,2024,1,1272205
+Muhanga,Apartment,4,4,462,Unpaved,1,0,DSL,City Center,2,1992,0,748584
+Rusizi,Apartment,6,5,43,Gravel,0,0,Fiber,City Center,2,2003,0,575818
+Gasabo,House,2,2,686,Gravel,1,1,None,Rural,3,2002,1,1196767
+Kicukiro,Villa,5,5,942,Unpaved,1,1,DSL,Suburb,1,2013,1,1840289
+Rubavu,House,5,5,138,Unpaved,0,1,None,City Center,3,1998,0,557224
+Rusizi,Villa,4,5,792,Paved,0,1,None,Rural,1,2004,1,1212333
+Musanze,Villa,1,2,1046,Gravel,1,0,Fiber,City Center,1,2018,0,1905481
+Huye,House,6,5,125,Unpaved,1,0,None,Suburb,3,2006,0,510801
+Nyagatare,House,4,5,196,Gravel,0,1,DSL,Rural,3,2009,1,578897
+Rubavu,Villa,5,5,445,Unpaved,1,0,None,City Center,1,2012,0,1291853
+Nyarugenge,Villa,1,3,997,Unpaved,0,0,Fiber,Rural,1,2001,0,837287
+Gasabo,Villa,4,5,394,Gravel,0,0,DSL,Rural,1,2014,1,898455
+Muhanga,Villa,4,4,853,Paved,0,1,DSL,City Center,1,2017,1,2612752
+Nyamagabe,Apartment,2,3,235,Paved,0,1,None,Rural,1,2011,1,393815
+Nyarugenge,Villa,3,3,274,Unpaved,0,1,Fiber,City Center,1,1990,0,969093
+Gasabo,House,4,5,88,Unpaved,1,0,Fiber,City Center,3,2021,0,801744
+Rusizi,Apartment,3,3,476,Unpaved,0,1,None,City Center,2,2001,0,729115
+Nyamagabe,Apartment,5,5,305,Paved,1,1,Fiber,Suburb,3,2001,0,922379
+Nyarugenge,House,2,4,218,Unpaved,1,1,None,Rural,2,2018,0,571828
+Rusizi,Apartment,3,3,217,Paved,0,1,Fiber,Suburb,1,2012,0,573979
+Nyamagabe,Villa,6,5,352,Unpaved,0,1,None,Rural,1,2024,1,690424
+Rusizi,Villa,2,3,806,Paved,1,0,DSL,Rural,1,2017,1,1079217
+Muhanga,House,1,2,84,Gravel,0,1,None,Suburb,3,2014,1,309912
+Nyamagabe,House,6,5,116,Unpaved,0,0,Fiber,Suburb,3,2024,0,503305
+Huye,Villa,1,3,207,Paved,1,1,Fiber,Suburb,1,2024,0,886061
+Muhanga,Villa,5,5,515,Unpaved,1,0,Fiber,City Center,1,2019,0,1104078
+Rubavu,Villa,3,3,566,Gravel,0,0,Fiber,Suburb,1,2003,0,959752
+Musanze,Apartment,2,4,446,Gravel,0,1,Fiber,Suburb,2,1992,0,704947
+Kicukiro,Villa,2,4,678,Gravel,1,0,None,Rural,1,2007,1,864833
+Gasabo,House,4,5,344,Paved,1,1,None,City Center,3,2015,0,1712291
+Nyamagabe,Apartment,6,5,144,Paved,0,0,Fiber,Suburb,1,2001,1,644040
+Kicukiro,Villa,3,5,965,Gravel,1,1,None,Suburb,1,1996,0,1354787
+Muhanga,Apartment,1,3,463,Gravel,0,0,None,City Center,2,2020,0,673436
+Nyarugenge,Apartment,1,2,124,Paved,0,0,DSL,Rural,2,2018,0,465257
+Nyamagabe,Villa,1,3,1181,Paved,0,1,Fiber,Rural,1,1990,0,919401
+Huye,House,2,3,533,Paved,0,1,DSL,City Center,2,2022,0,1319320
+Rubavu,Apartment,6,5,201,Unpaved,1,0,DSL,City Center,1,2023,1,856226
+Rusizi,Apartment,2,4,192,Paved,0,0,DSL,Rural,3,1991,0,297205
+Huye,House,1,1,166,Unpaved,0,0,DSL,City Center,3,1993,1,312017
+Nyagatare,Apartment,2,4,48,Unpaved,0,0,None,Suburb,3,2014,1,243457
+Nyagatare,House,4,5,303,Unpaved,1,1,DSL,Rural,2,2020,0,558034
+Nyamagabe,Villa,3,3,445,Gravel,0,1,DSL,City Center,1,2013,0,874069
+Muhanga,House,2,2,530,Gravel,0,1,Fiber,Rural,2,2003,1,758019
+Muhanga,House,4,5,523,Gravel,1,1,DSL,Suburb,2,2015,0,1180895
+Rusizi,Apartment,2,2,394,Paved,0,1,DSL,Rural,2,2013,1,609542
+Rubavu,House,2,3,171,Unpaved,1,1,None,Suburb,1,2002,0,449875
+Huye,Villa,2,4,937,Unpaved,1,0,DSL,City Center,1,2003,1,1358373
+Nyagatare,Villa,2,3,469,Unpaved,1,0,Fiber,Suburb,1,2010,1,750856
+Rubavu,Villa,2,3,797,Unpaved,0,0,Fiber,City Center,1,1991,0,965100
+Gasabo,House,1,2,425,Paved,0,0,DSL,City Center,2,2010,1,1219498
+Nyamagabe,House,6,5,356,Gravel,0,0,Fiber,City Center,2,1997,1,932174
+Kicukiro,Villa,5,5,1111,Unpaved,1,0,Fiber,Rural,1,1999,1,1304741
+Nyarugenge,Apartment,2,3,272,Gravel,1,0,Fiber,Rural,3,2013,1,604444
+Nyagatare,Villa,2,3,190,Gravel,1,1,Fiber,Suburb,1,1994,0,490966
+Kicukiro,Villa,3,5,956,Paved,0,0,None,Suburb,1,2008,0,1444321
+Huye,Villa,4,4,1005,Paved,1,1,Fiber,Rural,1,2007,0,1740100
+Nyamagabe,House,2,2,724,Paved,1,1,DSL,Suburb,2,1992,1,1101626
+Nyamagabe,Villa,1,2,214,Paved,0,0,DSL,Suburb,1,2002,1,416514
+Muhanga,House,1,3,748,Gravel,1,1,DSL,Rural,2,2016,1,815709
+Kicukiro,House,6,5,625,Paved,1,1,DSL,City Center,2,1995,1,1824895
+Rusizi,Apartment,1,1,442,Paved,0,0,Fiber,Suburb,1,1999,0,446428
+Nyarugenge,Apartment,1,3,36,Unpaved,1,0,Fiber,Rural,3,2019,1,365838
+Nyarugenge,Villa,1,1,434,Paved,0,0,Fiber,Rural,1,1995,0,556288
+Muhanga,Villa,2,2,252,Unpaved,0,1,DSL,Rural,1,2023,0,466133
+Nyamagabe,Apartment,6,5,339,Unpaved,0,1,DSL,Rural,3,1993,1,652113
+Kicukiro,Villa,1,1,510,Paved,1,0,None,Rural,1,2002,0,772218
+Nyarugenge,Apartment,2,3,417,Paved,0,1,None,Rural,2,2016,1,956977
+Rubavu,House,3,4,306,Unpaved,0,1,DSL,City Center,1,1993,0,660497
+Nyamagabe,House,6,5,694,Gravel,0,1,Fiber,Rural,3,1995,1,1006023
+Nyagatare,House,6,5,680,Unpaved,0,1,None,Suburb,2,2012,1,1302213
+Huye,House,3,4,380,Unpaved,0,0,None,City Center,1,2012,1,704649
+Nyamagabe,House,3,4,534,Gravel,1,0,Fiber,Rural,2,2016,0,728510
+Kicukiro,House,4,5,212,Gravel,1,0,DSL,Rural,1,1999,0,502769
+Rubavu,Apartment,1,2,271,Paved,1,1,Fiber,City Center,2,2015,0,799744
+Musanze,Villa,3,3,539,Gravel,1,1,DSL,City Center,1,2021,0,1630068
+Huye,Apartment,1,2,391,Gravel,1,0,Fiber,Rural,2,2003,1,475833
+Nyamagabe,Apartment,3,5,111,Gravel,1,1,None,City Center,3,1998,1,490875
+Huye,Villa,3,5,412,Gravel,1,0,Fiber,Suburb,1,2013,1,1005893
+Rubavu,Apartment,3,5,149,Gravel,1,1,None,Suburb,3,2011,0,567027
+Kicukiro,House,6,5,294,Unpaved,0,0,DSL,Rural,2,1991,1,563030
+Rusizi,Apartment,4,4,349,Gravel,0,1,DSL,Rural,3,2007,0,567409
+Nyamagabe,House,2,3,788,Paved,1,0,DSL,City Center,1,1990,1,1218538
+Huye,Villa,4,5,449,Gravel,1,1,DSL,Rural,1,2024,0,1011099
+Rubavu,Villa,5,5,755,Unpaved,0,0,None,Rural,1,2008,0,845567
+Muhanga,House,6,5,365,Gravel,0,0,DSL,City Center,1,2016,0,1114626
+Huye,House,2,3,700,Gravel,0,1,DSL,City Center,2,2019,1,1580775
+Rubavu,Villa,5,5,733,Paved,0,1,Fiber,City Center,1,1993,1,2118006
+Rusizi,House,3,3,382,Unpaved,1,0,None,Suburb,3,2010,1,609166
+Kicukiro,House,5,5,719,Gravel,1,0,None,City Center,3,1998,1,1381644
+Nyarugenge,Apartment,2,2,82,Unpaved,0,0,Fiber,Suburb,2,2011,0,378045
+Muhanga,House,1,2,470,Unpaved,0,1,None,Suburb,3,1999,0,437243
+Rubavu,House,2,2,327,Paved,0,0,None,Rural,3,1991,0,399763
+Rubavu,House,1,1,284,Paved,0,0,None,Suburb,2,2014,1,550462
+Gasabo,Villa,3,4,198,Unpaved,1,0,Fiber,City Center,1,1992,0,831081
+Rubavu,Villa,4,4,865,Unpaved,0,1,None,City Center,1,2015,0,1614538
+Kicukiro,Villa,1,3,726,Gravel,1,1,Fiber,City Center,1,2006,1,1766270
+Rubavu,House,3,4,182,Unpaved,1,1,Fiber,Suburb,3,2022,1,805218
+Rubavu,Apartment,1,1,228,Paved,0,0,None,Rural,3,2009,0,342018
+Nyagatare,House,3,4,115,Unpaved,0,1,Fiber,Rural,1,2009,0,256908
+Rubavu,Apartment,3,3,285,Unpaved,1,1,DSL,Suburb,3,2000,1,653748
+Nyamagabe,Villa,5,5,658,Paved,0,0,Fiber,Rural,1,1993,0,796589
+Musanze,Apartment,3,4,225,Unpaved,0,0,Fiber,Suburb,1,2002,1,435779
+Huye,Apartment,3,4,364,Paved,1,0,Fiber,Suburb,1,2006,1,888961
+Rubavu,Apartment,6,5,379,Paved,1,0,Fiber,City Center,1,2005,1,1666901
+Nyagatare,Villa,5,5,703,Paved,1,0,None,Rural,1,1999,0,973442
+Nyarugenge,House,6,5,90,Paved,1,1,DSL,Suburb,1,1990,0,849088
+Nyarugenge,House,6,5,796,Gravel,0,1,Fiber,Rural,2,2002,0,1606830
+Nyamagabe,Apartment,6,5,477,Unpaved,1,1,Fiber,Rural,3,1993,1,781077
+Huye,Apartment,5,5,263,Gravel,0,1,None,Suburb,3,2024,0,778050
+Huye,Villa,6,5,983,Paved,1,1,DSL,Suburb,1,2008,0,2170908
+Nyamagabe,Villa,5,5,887,Gravel,0,1,Fiber,Suburb,1,2012,1,1587196
+Nyamagabe,Villa,6,5,237,Gravel,0,1,None,Rural,1,2000,0,566427
+Rubavu,Villa,4,4,1008,Paved,0,0,None,City Center,1,2006,0,1909614
+Rubavu,Villa,6,5,1151,Paved,1,1,None,Suburb,1,2023,1,3123593
+Rubavu,Villa,3,5,985,Unpaved,0,0,None,Rural,1,2019,0,931752
+Rubavu,Villa,1,3,370,Gravel,0,0,None,Suburb,1,2005,1,692861
+Musanze,Apartment,5,5,79,Paved,0,0,Fiber,Suburb,1,2003,0,586426
+Nyarugenge,Apartment,3,4,90,Gravel,1,1,Fiber,Rural,3,2009,1,683408
+Muhanga,House,2,3,498,Unpaved,1,0,None,Suburb,1,2021,1,609190
+Huye,Apartment,3,5,272,Gravel,0,1,None,Rural,3,2012,1,434886
+Gasabo,House,1,2,148,Gravel,1,0,Fiber,City Center,3,1996,1,703297
+Muhanga,Villa,3,3,1111,Paved,1,1,None,Rural,1,2018,0,1401026
+Nyagatare,House,1,1,760,Paved,0,1,Fiber,Rural,1,2019,1,837006
+Nyagatare,House,5,5,109,Gravel,0,1,Fiber,Suburb,2,2000,0,507096
+Musanze,Villa,3,4,374,Unpaved,0,0,Fiber,Suburb,1,2021,0,626096
+Gasabo,House,6,5,240,Gravel,0,1,Fiber,City Center,2,2021,0,1459291
+Nyamagabe,Villa,1,1,486,Paved,0,0,DSL,Suburb,1,2013,1,668761
+Gasabo,Villa,5,5,904,Unpaved,0,1,DSL,City Center,1,2007,1,2053148
+Rusizi,Villa,4,4,283,Paved,1,1,DSL,Suburb,1,2022,0,805456
+Kicukiro,Apartment,1,1,74,Unpaved,0,0,DSL,Rural,3,2013,1,250622
+Nyamagabe,Apartment,6,5,328,Gravel,0,0,Fiber,City Center,1,2009,0,886124
+Muhanga,Apartment,3,3,291,Paved,0,1,None,Rural,1,2009,0,445404
+Huye,Apartment,4,4,126,Unpaved,1,1,DSL,City Center,1,2001,1,690769
+Rusizi,Villa,6,5,295,Paved,0,0,Fiber,Suburb,1,2022,0,971679
+Nyagatare,Apartment,2,4,415,Gravel,1,0,DSL,Suburb,1,2017,0,642506
+Huye,House,1,1,747,Unpaved,1,1,DSL,Rural,1,1998,1,590938
+Nyagatare,Villa,4,5,472,Paved,1,1,Fiber,Suburb,1,1991,1,1050181
+Nyarugenge,Villa,1,3,448,Unpaved,0,1,DSL,Suburb,1,2007,1,1074927
+Huye,House,5,5,394,Gravel,1,1,DSL,Rural,3,1998,1,775418
+Huye,Apartment,6,5,205,Unpaved,0,1,None,Suburb,2,2008,0,626543
+Huye,House,2,4,255,Gravel,1,0,DSL,Rural,3,2016,1,497244
+Musanze,Villa,4,5,535,Unpaved,0,1,Fiber,Rural,1,2013,1,858325
+Rubavu,House,5,5,237,Paved,1,0,Fiber,Rural,3,2011,0,683271
+Nyamagabe,House,2,3,555,Unpaved,1,1,None,Suburb,1,2006,0,652939
+Musanze,Apartment,4,5,231,Paved,0,0,DSL,Suburb,2,2007,1,815703
+Rubavu,House,1,2,703,Gravel,0,1,DSL,Suburb,2,1997,0,655453
+Kicukiro,Apartment,3,3,51,Paved,1,0,None,Rural,2,1998,0,310549
+Muhanga,Apartment,1,3,320,Paved,0,0,DSL,Rural,3,2007,1,471701
+Muhanga,Apartment,2,2,346,Unpaved,1,1,Fiber,City Center,1,2010,0,676726
+Kicukiro,House,2,4,691,Paved,0,0,None,Rural,3,2007,1,846879
+Nyarugenge,Apartment,2,3,143,Paved,1,0,Fiber,City Center,2,1996,0,789020
+Rubavu,Villa,3,4,941,Gravel,0,0,Fiber,City Center,1,2016,1,1795812
+Nyamagabe,Apartment,6,5,465,Unpaved,1,0,None,Suburb,1,2021,1,1053383
+Rusizi,House,3,3,571,Unpaved,1,1,None,City Center,2,1999,0,922668
+Nyagatare,Villa,6,5,494,Gravel,0,0,DSL,Suburb,1,2015,1,968052
+Rubavu,Villa,3,3,927,Unpaved,1,0,None,Rural,1,2005,0,1044733
+Nyamagabe,Villa,1,2,856,Gravel,1,0,DSL,Suburb,1,2018,1,947656
+Nyarugenge,House,3,4,294,Gravel,1,1,DSL,City Center,1,2004,0,1241182
+Gasabo,House,3,3,294,Paved,0,0,None,Rural,3,1993,1,589638
+Nyarugenge,Villa,3,4,455,Gravel,0,1,DSL,City Center,1,2004,1,1800371
+Musanze,Apartment,5,5,148,Paved,0,0,DSL,Rural,2,2017,0,607228
+Rubavu,Apartment,2,4,394,Paved,0,0,DSL,City Center,3,1997,1,801587
+Rusizi,House,6,5,216,Unpaved,0,0,Fiber,Suburb,1,2007,0,507897
+Rusizi,Villa,1,2,426,Paved,0,1,Fiber,City Center,1,2005,1,1044816
+Nyagatare,House,4,4,525,Paved,0,0,Fiber,Rural,3,1992,0,595902
+Muhanga,Apartment,1,2,265,Unpaved,1,1,None,Rural,3,2015,1,422599
+Rusizi,House,5,5,795,Unpaved,1,1,None,Suburb,1,2022,1,1490184
+Kicukiro,Apartment,2,2,337,Gravel,1,0,None,Suburb,2,2014,1,668609
+Huye,Apartment,3,4,131,Paved,0,1,None,City Center,2,1998,1,645439
+Muhanga,Apartment,2,2,491,Paved,1,1,DSL,Suburb,2,2019,1,947712
+Rubavu,House,2,3,112,Paved,0,0,DSL,Suburb,1,2012,1,462547
+Muhanga,Villa,4,4,752,Gravel,1,0,DSL,City Center,1,2012,1,1757025
+Rubavu,House,5,5,71,Paved,0,1,Fiber,City Center,3,2003,1,962059
+Gasabo,House,4,5,687,Gravel,1,1,DSL,Suburb,1,2023,0,1424564
+Nyamagabe,House,4,5,97,Unpaved,0,0,DSL,Suburb,3,2018,1,435418
+Kicukiro,Apartment,2,2,345,Gravel,1,1,Fiber,City Center,1,2009,0,1050342
+Kicukiro,Apartment,4,5,129,Gravel,0,1,None,Rural,2,2003,0,535404
+Nyarugenge,Apartment,1,2,402,Gravel,0,0,DSL,City Center,3,2021,0,912213
+Nyarugenge,Villa,4,5,912,Gravel,1,1,None,Rural,1,2010,0,1417235
+Nyagatare,Villa,6,5,652,Paved,0,1,DSL,Suburb,1,2011,1,1422500
+Nyamagabe,Villa,4,4,765,Gravel,0,0,None,City Center,1,2004,0,1329146
+Nyamagabe,Apartment,1,3,307,Unpaved,1,1,None,Suburb,2,2011,1,442384
+Nyarugenge,Apartment,2,4,276,Unpaved,0,1,Fiber,Suburb,2,2017,0,726247
+Muhanga,House,1,2,439,Paved,1,0,DSL,Suburb,2,2003,1,789263
+Muhanga,Apartment,3,3,342,Paved,1,0,None,Suburb,3,2014,0,710640
+Nyarugenge,Apartment,1,3,34,Paved,1,1,Fiber,Rural,3,1999,0,449107
+Gasabo,House,2,2,196,Gravel,1,1,None,Rural,1,1992,0,537039
+Musanze,House,1,1,656,Paved,0,0,Fiber,City Center,2,2021,0,1041720
+Musanze,Villa,3,5,296,Unpaved,1,0,Fiber,Suburb,1,2006,0,751298
+Rusizi,Apartment,4,5,144,Unpaved,1,0,DSL,Suburb,3,2000,1,474774
+Nyamagabe,House,5,5,360,Unpaved,1,1,Fiber,Suburb,3,2010,0,851423
+Rubavu,House,2,4,218,Paved,0,0,None,City Center,1,1996,1,708772
+Kicukiro,Apartment,6,5,174,Gravel,1,0,None,Suburb,2,2016,0,842046
+Rusizi,Villa,5,5,579,Gravel,0,1,Fiber,Suburb,1,2002,1,1343915
+Nyarugenge,Apartment,1,2,229,Paved,1,1,None,Suburb,3,2010,1,891679
+Kicukiro,House,6,5,492,Unpaved,1,0,Fiber,City Center,2,2016,0,1466804
+Nyamagabe,House,2,2,203,Paved,1,1,Fiber,Rural,1,2016,0,433861
+Gasabo,Villa,3,5,852,Unpaved,1,1,Fiber,City Center,1,2020,0,1947493
+Rubavu,Apartment,3,5,367,Unpaved,1,1,None,Rural,3,2002,1,544774
+Gasabo,House,6,5,620,Gravel,1,0,DSL,Suburb,1,2016,0,1673642
+Nyamagabe,House,4,5,645,Paved,1,0,DSL,Suburb,2,1992,0,876468
+Nyagatare,House,4,5,64,Unpaved,0,0,Fiber,Suburb,1,2015,0,324399
+Muhanga,Apartment,1,2,304,Unpaved,1,0,None,Rural,3,2009,0,292513
+Nyamagabe,Villa,2,4,738,Paved,0,1,None,Rural,1,2011,0,844322
+Rusizi,Villa,2,2,1029,Paved,1,0,DSL,City Center,1,1996,0,1437185
+Musanze,Apartment,6,5,373,Gravel,1,0,DSL,City Center,3,2000,1,1336081
+Nyarugenge,House,3,5,768,Unpaved,0,0,Fiber,City Center,1,2005,0,1194106
+Musanze,Apartment,1,2,202,Paved,1,0,DSL,Rural,3,2007,0,365202
+Huye,Apartment,3,3,228,Paved,1,0,None,City Center,1,2000,0,722306
+Huye,Apartment,5,5,303,Paved,1,1,Fiber,Suburb,2,2017,0,1157057
+Rusizi,House,2,2,254,Unpaved,1,0,None,City Center,3,2021,1,670644
+Muhanga,House,6,5,263,Paved,0,1,Fiber,City Center,3,2012,0,1276905
+Huye,Villa,3,4,165,Gravel,1,0,Fiber,City Center,1,2023,0,928212
+Nyagatare,Apartment,4,5,313,Unpaved,1,0,None,City Center,3,2010,0,724227
+Musanze,Villa,4,5,229,Paved,0,1,None,City Center,1,2006,1,1328267
+Kicukiro,House,3,4,136,Unpaved,1,0,DSL,Suburb,3,2009,1,608595
+Gasabo,Apartment,3,4,124,Unpaved,0,0,None,Rural,3,1996,1,295327
+Nyarugenge,Apartment,3,4,192,Paved,0,0,None,City Center,1,1993,1,772691
+Musanze,Villa,5,5,758,Unpaved,1,0,DSL,City Center,1,2009,1,1548314
+Nyarugenge,Villa,3,4,256,Paved,0,0,None,City Center,1,1996,1,1066387
+Gasabo,House,3,4,614,Paved,1,0,None,Rural,1,1995,1,897023
+Kicukiro,Apartment,6,5,388,Paved,0,1,Fiber,Rural,3,1998,0,960584
+Rusizi,Apartment,4,4,378,Unpaved,1,0,DSL,Rural,1,1993,1,441139
+Rubavu,Villa,6,5,544,Unpaved,1,1,Fiber,Suburb,1,2016,1,1685259
+Musanze,Apartment,5,5,391,Gravel,1,1,Fiber,City Center,2,2002,1,1666789
+Kicukiro,Villa,2,4,395,Unpaved,0,0,None,City Center,1,2004,0,879794
+Gasabo,Villa,1,3,958,Paved,0,1,Fiber,Rural,1,1990,0,1295074
+Nyarugenge,Villa,1,2,369,Gravel,0,1,Fiber,City Center,1,1997,1,1203467
+Huye,House,4,5,591,Unpaved,1,1,None,City Center,3,1999,0,935938
+Muhanga,House,2,4,738,Paved,1,1,DSL,Suburb,1,2006,0,1249946
+Muhanga,House,2,2,121,Unpaved,1,1,Fiber,Suburb,1,2008,0,408833
+Musanze,House,2,3,74,Gravel,0,1,DSL,Suburb,3,2004,1,520091
+Rubavu,Villa,3,4,949,Gravel,0,1,Fiber,Suburb,1,1998,0,1325668
+Rubavu,Villa,4,5,598,Unpaved,0,0,DSL,Rural,1,2013,1,780404
+Nyarugenge,House,6,5,377,Unpaved,1,0,Fiber,Rural,1,2005,1,786209
+Musanze,Apartment,6,5,468,Unpaved,0,1,None,City Center,1,1991,1,1006745
+Rusizi,House,5,5,61,Gravel,0,0,Fiber,Rural,2,2017,1,395807
+Musanze,Villa,2,4,973,Unpaved,1,0,DSL,Suburb,1,2002,0,1006916
+Huye,Apartment,3,4,271,Paved,1,1,Fiber,Suburb,3,1991,0,744795
+Nyarugenge,Villa,2,2,991,Paved,0,1,DSL,Rural,1,1994,0,1333904
+Rusizi,House,6,5,286,Unpaved,0,0,DSL,City Center,1,2006,0,744835
+Nyagatare,House,1,2,718,Unpaved,1,0,Fiber,Suburb,1,1997,0,483927
+Musanze,Villa,5,5,643,Paved,1,1,None,City Center,1,1990,1,1962187
+Rubavu,House,3,3,150,Unpaved,0,1,Fiber,Suburb,3,2012,1,634427
+Nyamagabe,Villa,6,5,205,Unpaved,0,0,None,Suburb,1,2002,0,492114
+Kicukiro,Apartment,6,5,405,Paved,0,0,Fiber,City Center,2,2019,0,1511196
+Nyamagabe,Apartment,5,5,46,Paved,0,1,None,Suburb,3,2017,0,520025
+Nyarugenge,Apartment,4,5,33,Paved,1,0,None,City Center,3,2016,0,840127
+Nyarugenge,Apartment,2,2,108,Gravel,0,1,Fiber,Rural,1,2007,1,508752
+Nyamagabe,Apartment,5,5,368,Unpaved,0,1,DSL,City Center,3,2018,1,1044949
+Huye,House,5,5,80,Paved,1,1,DSL,Rural,2,1995,0,522165
+Kicukiro,Apartment,2,4,388,Unpaved,0,1,DSL,Rural,3,1998,0,422883
+Rusizi,Apartment,5,5,439,Paved,0,0,None,Rural,3,1994,0,558696
+Rusizi,Villa,1,2,341,Gravel,1,1,None,City Center,1,2001,0,787724
+Muhanga,House,2,2,285,Unpaved,0,0,None,Suburb,1,2017,0,398284
+Huye,House,2,4,342,Gravel,0,0,Fiber,City Center,3,1991,0,707225
+Nyarugenge,House,2,4,712,Unpaved,0,0,None,City Center,2,1996,1,957501
+Rusizi,Villa,3,3,202,Unpaved,0,1,DSL,Suburb,1,1997,1,475897
+Musanze,House,2,2,618,Paved,1,1,DSL,Rural,1,1999,0,777724
+Musanze,Villa,5,5,793,Gravel,1,0,None,Suburb,1,2019,0,1312503
+Gasabo,Villa,1,1,685,Paved,1,1,None,Suburb,1,1995,1,1083281
+Rusizi,House,5,5,474,Gravel,0,0,DSL,City Center,2,2022,0,990399
+Huye,House,6,5,434,Gravel,0,1,None,City Center,3,1992,1,1323818
+Gasabo,House,2,2,480,Unpaved,1,1,Fiber,Rural,3,2023,0,772995
+Kicukiro,Apartment,1,2,440,Paved,0,1,DSL,Rural,1,2023,0,800418
+Musanze,Villa,6,5,513,Unpaved,1,1,Fiber,Rural,1,2002,1,1072041
+Rubavu,Villa,6,5,968,Gravel,0,0,None,City Center,1,1999,1,1776209
+Nyagatare,Villa,3,5,499,Unpaved,1,1,DSL,City Center,1,1991,0,999792
+Muhanga,Villa,2,3,1032,Paved,0,1,DSL,City Center,1,2019,0,2252854
+Muhanga,House,6,5,220,Gravel,1,1,Fiber,City Center,2,2004,1,1432172
+Huye,Villa,6,5,751,Paved,0,0,DSL,Suburb,1,2009,1,1758953
+Musanze,House,5,5,603,Unpaved,0,0,None,City Center,2,2005,0,1168022
+Musanze,House,6,5,536,Unpaved,0,1,Fiber,Suburb,3,1993,1,1086632
+Rubavu,Apartment,2,2,421,Gravel,0,1,None,Suburb,3,1997,1,661891
+Rubavu,Apartment,1,1,78,Unpaved,1,1,None,City Center,3,1993,0,328968
+Rubavu,Villa,1,3,555,Gravel,0,0,DSL,Rural,1,2010,0,551289
+Gasabo,House,1,3,138,Paved,1,1,DSL,City Center,2,2022,1,1118545
+Rusizi,Villa,5,5,171,Paved,0,0,Fiber,Rural,1,1996,1,505743
+Muhanga,Apartment,5,5,458,Unpaved,0,0,None,Suburb,2,2020,1,799721
+Musanze,Villa,3,5,395,Unpaved,1,0,None,Rural,1,2003,1,668697
+Huye,Villa,3,3,268,Paved,1,0,Fiber,Rural,1,2008,0,704736
+Rusizi,House,2,2,466,Unpaved,1,1,Fiber,Rural,1,2016,0,578343
+Kicukiro,Villa,2,2,1185,Paved,0,0,DSL,Suburb,1,2011,1,1859228
+Muhanga,Apartment,1,2,48,Unpaved,1,0,None,Rural,2,1992,1,149709
+Gasabo,House,2,3,464,Gravel,1,0,None,Rural,1,1997,0,525790
+Muhanga,Apartment,1,1,477,Paved,0,1,DSL,Suburb,3,1995,0,525236
+Muhanga,Apartment,6,5,67,Gravel,0,0,Fiber,City Center,2,2011,1,557971
+Gasabo,House,5,5,247,Gravel,0,1,None,Suburb,2,1999,0,755658
+Rusizi,House,3,5,101,Paved,0,1,None,City Center,3,2018,0,692106
+Huye,House,2,3,743,Unpaved,0,1,Fiber,City Center,1,2013,0,1202847
+Gasabo,Apartment,6,5,261,Unpaved,0,0,None,Suburb,3,1994,1,663211
+Musanze,Villa,2,2,1077,Gravel,0,1,None,Rural,1,2016,1,1131305
+Musanze,Villa,6,5,1084,Paved,1,0,None,Suburb,1,2014,0,2329970
+Kicukiro,House,5,5,361,Paved,1,0,Fiber,City Center,1,2001,0,1528638
+Musanze,Apartment,4,5,318,Unpaved,0,1,None,Rural,1,2020,0,569752
+Muhanga,Villa,1,2,1005,Paved,1,0,None,City Center,1,2009,0,1378324
+Rusizi,Villa,2,3,890,Unpaved,0,0,None,Rural,1,1991,1,535033
+Gasabo,House,4,5,180,Paved,1,1,Fiber,Rural,1,2015,1,872539
+Rusizi,Villa,2,3,694,Paved,1,1,DSL,Suburb,1,1994,0,1086391
+Gasabo,Villa,4,5,351,Unpaved,0,0,None,Suburb,1,2011,0,924389
+Musanze,Apartment,3,4,307,Paved,0,1,None,Suburb,3,1992,0,710502
+Kicukiro,House,2,2,66,Unpaved,1,1,DSL,City Center,1,1997,1,537524
+Rusizi,Apartment,1,1,372,Paved,1,0,Fiber,City Center,2,2023,0,668766
+Nyagatare,Villa,3,3,750,Unpaved,0,1,Fiber,Suburb,1,2016,0,1066632
+Rusizi,Apartment,5,5,358,Gravel,0,0,None,Suburb,1,2007,1,597035
+Gasabo,House,4,5,673,Gravel,1,0,Fiber,Rural,2,1998,1,1000758
+Muhanga,Villa,2,4,430,Gravel,0,0,None,Suburb,1,2020,1,750668
+Gasabo,Apartment,5,5,338,Paved,1,0,DSL,Rural,3,2024,1,979045
+Nyarugenge,Apartment,2,2,262,Paved,0,0,DSL,Suburb,3,2000,0,578247
+Huye,House,1,2,617,Paved,1,0,Fiber,City Center,3,1996,0,957849
+Nyagatare,Apartment,1,2,87,Paved,1,0,None,Rural,2,1998,1,198984
+Nyamagabe,Villa,5,5,920,Paved,0,0,DSL,City Center,1,2024,1,1932415
+Musanze,House,5,5,232,Unpaved,1,0,Fiber,Suburb,2,2022,0,568919
+Nyarugenge,House,3,4,114,Paved,1,0,None,Suburb,1,2015,1,785102
+Rusizi,Apartment,2,3,409,Gravel,0,0,Fiber,City Center,1,1995,1,684489
+Nyagatare,Villa,2,2,546,Gravel,1,0,None,Rural,1,2011,1,692685
+Nyagatare,House,2,3,297,Unpaved,0,0,None,City Center,3,2010,1,503105
+Gasabo,House,2,4,520,Unpaved,0,1,None,Rural,3,2017,1,756651
+Nyarugenge,House,4,5,122,Gravel,1,0,DSL,Rural,1,1990,1,547035
+Gasabo,House,5,5,146,Unpaved,0,0,Fiber,Rural,2,2010,0,463808
+Nyarugenge,House,6,5,434,Paved,1,1,Fiber,Rural,2,2015,0,1392770
+Nyarugenge,Villa,6,5,298,Unpaved,0,1,None,Suburb,1,2019,0,1237749
+Rusizi,Villa,5,5,699,Paved,1,1,None,City Center,1,2000,0,2142812
+Gasabo,House,1,3,768,Unpaved,0,1,None,Rural,3,2006,1,776130
+Kicukiro,House,5,5,684,Unpaved,0,0,DSL,Suburb,2,2024,1,1236583
+Gasabo,Villa,6,5,337,Gravel,0,0,None,Suburb,1,2018,1,1130928
+Nyamagabe,Apartment,5,5,125,Paved,1,1,DSL,City Center,3,1994,1,722085
+Nyamagabe,Villa,5,5,937,Unpaved,0,1,None,Suburb,1,1999,0,1044570
+Huye,Villa,5,5,1161,Unpaved,0,1,None,Rural,1,1990,1,1211239
+Kicukiro,Villa,6,5,905,Paved,1,0,None,Suburb,1,2014,1,2319901
+Nyagatare,House,6,5,642,Paved,0,0,Fiber,Suburb,3,2001,1,1307650
+Huye,House,3,3,596,Gravel,1,1,Fiber,City Center,2,2008,0,1554017
+Rubavu,Villa,2,4,701,Gravel,0,0,None,Rural,1,1996,1,656154
+Muhanga,Apartment,3,3,380,Unpaved,1,0,None,Suburb,3,2020,0,603667
+Huye,House,2,4,235,Gravel,0,0,DSL,Rural,3,2013,0,362080
+Rubavu,Villa,1,3,951,Gravel,1,0,None,Suburb,1,2023,1,1032926
+Muhanga,Villa,3,3,806,Gravel,1,1,Fiber,City Center,1,2002,1,1997232
+Nyagatare,Apartment,6,5,452,Unpaved,0,0,DSL,Rural,2,2000,0,619173
+Rubavu,Villa,6,5,633,Gravel,0,0,DSL,City Center,1,2015,1,1618805
+Nyarugenge,House,3,4,170,Gravel,1,0,Fiber,City Center,3,2001,1,1047813
+Nyagatare,Apartment,4,5,402,Unpaved,0,0,DSL,Suburb,2,1992,0,509319
+Nyagatare,House,2,4,718,Paved,1,0,Fiber,Suburb,1,2019,1,1036644
+Nyagatare,Villa,1,3,1118,Unpaved,0,0,DSL,City Center,1,2007,1,1072334
+Kicukiro,Apartment,5,5,315,Gravel,1,0,Fiber,Suburb,3,2017,1,1166177
+Gasabo,House,5,5,485,Gravel,1,1,DSL,City Center,1,2021,1,1734671
+Rusizi,House,6,5,346,Unpaved,1,1,DSL,Suburb,3,2008,0,896086
+Rusizi,Apartment,3,5,496,Paved,0,1,DSL,City Center,1,1990,0,830136
+Gasabo,Apartment,3,4,357,Paved,0,0,Fiber,City Center,3,1997,1,1026379
+Huye,Apartment,2,2,195,Gravel,1,0,None,City Center,3,2017,0,578364
+Nyarugenge,House,3,4,592,Unpaved,1,1,None,Rural,3,2021,0,850687
+Nyamagabe,Villa,2,3,1069,Unpaved,1,1,None,Suburb,1,1999,0,1040187
+Kicukiro,House,5,5,780,Paved,1,1,Fiber,City Center,3,2003,0,2388708
+Rusizi,Apartment,6,5,127,Paved,0,0,None,City Center,3,1990,1,606389
+Nyagatare,Apartment,1,2,408,Paved,0,0,DSL,Suburb,2,2000,0,494908
+Rusizi,House,3,3,605,Paved,1,1,None,Rural,1,2019,0,1021813
+Kicukiro,House,4,5,388,Gravel,1,1,DSL,City Center,2,1999,0,1073154
+Huye,Apartment,5,5,291,Unpaved,1,1,None,Rural,1,1996,1,534936
+Gasabo,Villa,2,4,1050,Paved,1,0,Fiber,Suburb,1,2003,0,1802766
+Nyamagabe,Villa,6,5,531,Paved,1,0,Fiber,City Center,1,2003,1,1831759
+Kicukiro,Apartment,6,5,439,Gravel,0,1,Fiber,Rural,3,1999,0,816850
+Kicukiro,House,6,5,779,Paved,0,1,None,Suburb,2,2016,0,1923580
+Nyamagabe,Villa,6,5,1159,Paved,0,1,DSL,City Center,1,1991,1,2322938
+Musanze,House,5,5,685,Unpaved,0,0,DSL,Rural,3,2018,0,850453
+Kicukiro,Villa,2,3,293,Paved,0,1,Fiber,Rural,1,2019,1,910974
+Nyarugenge,Apartment,4,5,488,Gravel,0,0,Fiber,City Center,1,1996,0,751959
+Huye,House,6,5,115,Unpaved,0,0,Fiber,City Center,2,2021,1,808682
+Rusizi,Villa,5,5,1047,Gravel,0,1,None,Rural,1,2012,0,1356738
+Rubavu,Villa,5,5,274,Paved,0,0,DSL,Suburb,1,2005,1,814252
+Nyarugenge,Villa,5,5,374,Gravel,0,1,Fiber,City Center,1,1995,0,1295205
+Kicukiro,Villa,5,5,863,Unpaved,0,0,DSL,City Center,1,2020,1,2000988
+Rusizi,Apartment,1,3,451,Paved,0,1,DSL,City Center,1,2021,0,988338
+Nyagatare,Apartment,2,3,54,Unpaved,0,0,Fiber,City Center,1,1997,1,256616
+Muhanga,House,6,5,114,Paved,0,0,Fiber,Suburb,2,1996,0,514363
+Kicukiro,Apartment,1,3,399,Paved,1,0,None,Suburb,3,2023,1,856893
+Rubavu,Apartment,5,5,403,Paved,0,1,None,City Center,2,2014,1,1615118
+Rubavu,Villa,1,3,516,Gravel,1,0,Fiber,Suburb,1,2001,0,795255
+Nyarugenge,House,1,3,759,Gravel,0,1,Fiber,Rural,3,2010,0,847957
+Kicukiro,Villa,3,4,413,Paved,0,1,DSL,Rural,1,2014,0,918703
+Gasabo,Apartment,6,5,321,Unpaved,1,0,None,Rural,2,1991,0,513265
+Rubavu,House,1,1,342,Paved,1,1,None,Suburb,3,2013,1,805417
+Musanze,Apartment,2,2,162,Paved,0,0,Fiber,Suburb,1,2017,0,535564
+Huye,Villa,2,3,622,Unpaved,1,1,Fiber,City Center,1,1993,1,1167893
+Nyarugenge,House,4,5,82,Gravel,0,0,Fiber,Suburb,3,1996,1,600724
+Huye,House,2,4,706,Unpaved,0,0,None,Rural,2,1992,0,463896
+Gasabo,Apartment,1,3,215,Gravel,1,1,DSL,Suburb,2,1994,1,519979
+Nyamagabe,Villa,6,5,911,Gravel,1,0,Fiber,Suburb,1,2020,0,1823126
+Kicukiro,House,4,5,62,Paved,0,0,Fiber,Rural,1,1992,0,421194
+Gasabo,Villa,4,5,620,Paved,1,1,DSL,City Center,1,2021,0,2404389
+Muhanga,Villa,1,3,176,Unpaved,0,1,DSL,City Center,1,1999,0,579350
+Nyarugenge,House,6,5,534,Paved,0,0,DSL,Suburb,1,2005,0,1315073
+Nyamagabe,Villa,2,3,313,Paved,1,1,None,Suburb,1,2021,1,801252
+Rubavu,House,2,2,780,Paved,0,0,None,Suburb,1,2012,1,990678
+Nyamagabe,House,6,5,670,Gravel,1,0,Fiber,City Center,3,1990,1,1603930
+Rubavu,Villa,2,4,974,Paved,1,1,DSL,Suburb,1,2017,0,1871098
+Nyarugenge,House,5,5,597,Paved,0,1,Fiber,City Center,1,2007,1,1913992
+Muhanga,House,1,2,398,Unpaved,0,0,Fiber,City Center,2,2021,1,715935
+Nyarugenge,House,1,1,730,Gravel,0,0,None,Rural,3,2007,0,635603
+Huye,Apartment,6,5,63,Gravel,0,0,DSL,Rural,3,2022,0,477945
+Nyagatare,House,6,5,568,Gravel,1,0,None,City Center,1,2019,1,1659349
+Nyarugenge,House,4,5,629,Unpaved,1,0,DSL,Suburb,1,1999,0,854294
+Nyamagabe,House,1,2,551,Unpaved,1,0,Fiber,City Center,2,2017,0,817630
+Rubavu,Villa,6,5,742,Unpaved,0,1,Fiber,City Center,1,2006,0,1798683
+Muhanga,Villa,2,2,588,Gravel,0,1,None,City Center,1,1996,0,940283
+Muhanga,Apartment,2,4,370,Unpaved,0,1,Fiber,Rural,1,2005,1,496385
+Nyagatare,Villa,5,5,1183,Unpaved,1,0,Fiber,City Center,1,2018,0,1971317
+Rusizi,Villa,6,5,743,Unpaved,0,0,None,Suburb,1,2006,1,1056934
+Rusizi,Apartment,2,2,261,Gravel,0,1,None,Suburb,2,1990,0,412949
+Gasabo,Apartment,3,5,53,Gravel,1,1,DSL,Rural,1,2001,0,465499
+Muhanga,Villa,1,2,975,Paved,0,0,None,Suburb,1,2007,0,950942
+Nyagatare,Villa,4,5,1183,Paved,1,1,None,Rural,1,2020,0,1636799
+Musanze,Apartment,5,5,147,Unpaved,0,1,Fiber,Rural,2,1997,1,448314
+Muhanga,Apartment,4,5,358,Paved,0,1,DSL,Rural,3,2004,1,900582
+Muhanga,House,1,2,654,Unpaved,1,0,DSL,Rural,1,2016,1,530555
+Nyagatare,House,4,5,314,Unpaved,1,1,Fiber,Suburb,2,2022,1,883361
+Kicukiro,Apartment,4,4,108,Unpaved,1,0,DSL,City Center,1,2012,0,675881
+Muhanga,House,5,5,188,Paved,0,1,None,Suburb,3,2022,0,817919
+Nyagatare,Apartment,4,4,162,Gravel,1,0,None,Suburb,3,1994,1,447583
+Gasabo,Villa,1,1,764,Paved,0,0,None,Rural,1,2005,1,864058
+Nyagatare,Villa,2,2,984,Paved,0,0,DSL,Rural,1,2016,0,980445
+Huye,Apartment,2,2,500,Gravel,1,0,DSL,Suburb,3,1991,0,567937
+Huye,House,3,4,208,Gravel,0,0,DSL,Suburb,3,1992,0,465059
+Musanze,House,1,3,486,Gravel,0,1,None,Suburb,3,1994,0,627196
+Musanze,Villa,5,5,235,Unpaved,0,1,DSL,Rural,1,1999,0,614136
+Musanze,Apartment,4,5,241,Unpaved,0,0,DSL,Rural,1,2015,1,444534
+Musanze,Villa,4,5,659,Unpaved,1,1,DSL,Rural,1,2014,1,1085281
+Nyarugenge,House,3,5,327,Gravel,0,0,Fiber,Rural,1,2001,0,638755
+Nyamagabe,House,2,4,450,Unpaved,0,1,Fiber,City Center,2,1995,1,688746
+Gasabo,Apartment,5,5,415,Unpaved,1,0,DSL,Suburb,1,2016,0,944491
+Nyarugenge,Villa,5,5,821,Gravel,0,1,DSL,City Center,1,1993,0,1819273
+Nyagatare,Villa,6,5,766,Paved,1,1,Fiber,City Center,1,2008,1,2643478
+Muhanga,Villa,3,5,1040,Gravel,1,1,Fiber,Suburb,1,2017,1,2202352
+Kicukiro,Apartment,3,4,246,Gravel,1,1,DSL,Rural,1,2018,1,662784
+Huye,Apartment,2,4,442,Unpaved,0,1,Fiber,City Center,2,2006,1,974764
+Muhanga,Apartment,6,5,424,Gravel,1,1,Fiber,City Center,2,2011,1,1755120
+Rubavu,Apartment,1,3,375,Gravel,0,0,Fiber,City Center,1,2008,0,625163
+Nyamagabe,House,4,5,732,Gravel,1,1,Fiber,Suburb,3,1994,1,1027574
+Gasabo,Apartment,1,1,173,Unpaved,0,0,DSL,Rural,2,2024,1,342120
+Gasabo,Apartment,5,5,85,Gravel,1,1,None,Suburb,3,1998,0,685458
+Nyarugenge,Apartment,5,5,481,Gravel,1,0,DSL,Suburb,1,2016,1,1271945
+Kicukiro,Villa,4,4,451,Unpaved,0,0,Fiber,City Center,1,2023,1,1248260
+Rubavu,Villa,4,5,616,Gravel,1,1,None,City Center,1,2019,1,1926102
+Kicukiro,House,3,5,239,Gravel,0,0,None,Rural,3,2004,1,594503
+Musanze,House,3,3,92,Unpaved,1,1,DSL,Rural,2,2008,1,439095
+Huye,Villa,2,2,307,Paved,0,0,Fiber,Rural,1,2018,1,651691
+Rusizi,Villa,6,5,1156,Unpaved,0,1,DSL,Suburb,1,2003,0,1615260
+Musanze,Villa,6,5,490,Gravel,0,0,Fiber,Rural,1,2024,1,1005789
+Kicukiro,Apartment,4,5,395,Paved,0,0,None,Suburb,1,1992,1,725914
+Huye,Villa,6,5,217,Gravel,0,1,None,Rural,1,2022,0,829796
+Musanze,Villa,2,3,620,Gravel,0,0,None,Rural,1,1996,0,524805
+Muhanga,House,4,5,353,Unpaved,0,1,DSL,City Center,2,2006,1,1051385
+Huye,House,3,4,114,Unpaved,0,1,None,City Center,2,2003,1,671583
+Rusizi,Apartment,1,3,381,Unpaved,1,0,None,Rural,1,1999,1,319223
+Rusizi,Villa,6,5,940,Unpaved,1,0,None,Rural,1,1993,1,956764
+Huye,House,5,5,196,Gravel,0,1,DSL,Rural,1,2006,1,614319
+Rubavu,Apartment,1,3,336,Unpaved,1,1,Fiber,Suburb,1,2003,0,557709
+Nyagatare,House,2,4,301,Paved,0,0,Fiber,Rural,3,2021,0,456368
+Muhanga,Apartment,5,5,118,Unpaved,0,0,Fiber,City Center,1,1992,0,451904
+Gasabo,Apartment,2,2,485,Paved,0,0,None,Rural,2,2019,1,688201
+Muhanga,Apartment,1,1,290,Unpaved,1,1,Fiber,City Center,3,1995,1,570835
+Rubavu,House,4,4,355,Paved,0,1,DSL,Rural,1,1995,0,610473
+Nyamagabe,House,4,5,716,Paved,0,1,DSL,Suburb,3,2010,0,1297534
+Gasabo,Apartment,2,4,425,Paved,1,1,Fiber,City Center,2,2007,1,1552263
+Nyagatare,House,4,4,399,Paved,0,1,DSL,Rural,2,2017,1,844713
+Nyarugenge,Apartment,1,3,231,Gravel,1,0,None,City Center,3,2004,1,819327
+Gasabo,House,5,5,162,Gravel,1,1,Fiber,Rural,3,1990,1,696452
+Rusizi,Apartment,4,5,310,Paved,1,0,DSL,Rural,3,2015,0,642755
+Muhanga,Villa,4,4,629,Unpaved,1,0,DSL,Rural,1,2021,0,725234
+Huye,Apartment,3,5,249,Paved,1,1,Fiber,Rural,2,2014,0,674447
+Nyagatare,Apartment,2,2,74,Paved,1,1,DSL,Rural,3,2001,1,382352
+Gasabo,House,1,3,65,Unpaved,1,0,Fiber,Suburb,2,2011,1,461129
+Nyarugenge,House,4,5,357,Unpaved,0,0,DSL,Suburb,2,2001,0,723460
+Nyarugenge,Villa,6,5,446,Gravel,0,1,Fiber,Suburb,1,2007,0,1547147
+Kicukiro,Apartment,5,5,201,Unpaved,0,1,Fiber,Rural,2,2013,1,642133
+Kicukiro,Apartment,5,5,378,Gravel,1,1,Fiber,Suburb,2,2022,0,1305340
+Gasabo,Villa,2,2,901,Gravel,0,0,None,City Center,1,1994,1,1365887
+Rubavu,Villa,3,4,713,Paved,1,0,Fiber,City Center,1,2007,1,1982910
+Kicukiro,Villa,2,4,821,Unpaved,1,0,Fiber,City Center,1,2021,0,1698501
+Kicukiro,Villa,3,5,1076,Paved,0,0,DSL,City Center,1,2014,1,2288039
+Gasabo,House,1,1,419,Unpaved,0,0,Fiber,Rural,2,1990,0,387993
+Nyamagabe,Apartment,6,5,191,Paved,1,0,None,City Center,3,2013,0,894613
+Nyamagabe,Apartment,5,5,132,Paved,0,1,Fiber,Suburb,3,2010,0,724690
+Gasabo,House,3,5,729,Paved,1,1,None,Suburb,1,1999,1,1391153
+Muhanga,Villa,5,5,586,Gravel,1,0,None,Suburb,1,2007,1,1092102
+Nyarugenge,House,6,5,699,Unpaved,0,1,Fiber,Suburb,3,1995,0,1357614
+Nyarugenge,Apartment,3,4,53,Paved,1,1,Fiber,Rural,1,1994,1,552314
+Musanze,Apartment,6,5,254,Gravel,0,1,Fiber,Suburb,3,1993,1,655268
+Musanze,Villa,4,4,1029,Gravel,0,0,None,Suburb,1,2009,0,1379354
+Rusizi,House,2,3,293,Gravel,1,1,Fiber,Rural,1,2011,1,505404
+Gasabo,House,4,5,781,Paved,1,1,DSL,Rural,2,2012,0,1456115
+Huye,House,2,2,638,Paved,0,0,None,Suburb,2,1996,0,717608
+Nyamagabe,Villa,6,5,206,Unpaved,0,0,Fiber,City Center,1,1996,1,664084
+Rusizi,House,1,3,763,Paved,0,1,DSL,Rural,2,2014,0,799688
+Kicukiro,Apartment,6,5,237,Unpaved,1,0,DSL,Suburb,3,1995,0,600989
+Gasabo,Apartment,6,5,123,Gravel,1,1,Fiber,City Center,1,2016,0,1216769
+Nyarugenge,House,1,2,279,Unpaved,0,1,None,Rural,3,2006,1,519407
+Nyagatare,House,1,2,349,Paved,1,0,DSL,Rural,1,1998,1,396660
+Nyagatare,Villa,1,2,899,Unpaved,0,0,None,City Center,1,1993,0,742070
+Muhanga,House,6,5,281,Gravel,0,0,None,Rural,1,1990,1,454230
+Huye,Apartment,1,1,249,Paved,1,0,Fiber,Rural,2,1996,0,361003
+Huye,Villa,5,5,885,Gravel,0,1,None,Rural,1,2011,0,1144313
+Gasabo,House,4,4,94,Paved,1,1,None,Rural,1,1991,1,650044
+Nyagatare,House,5,5,135,Unpaved,1,1,DSL,Suburb,1,2005,1,598853
+Rusizi,House,6,5,188,Unpaved,0,0,None,Suburb,2,2013,0,573648
+Gasabo,Apartment,4,5,264,Gravel,0,1,DSL,City Center,1,2000,1,1052860
+Gasabo,Apartment,4,4,224,Gravel,1,0,DSL,City Center,2,1996,1,816975
+Rusizi,House,2,4,122,Unpaved,0,0,Fiber,City Center,2,2011,0,401686
+Nyarugenge,Apartment,6,5,322,Paved,1,0,DSL,City Center,1,2024,1,1606554
+Rusizi,House,2,2,215,Paved,0,1,DSL,Suburb,1,1998,0,447359
+Musanze,Villa,3,4,834,Unpaved,1,1,None,City Center,1,1995,0,1119123
+Nyagatare,Villa,5,5,788,Paved,1,0,Fiber,City Center,1,2016,0,1907680
+Gasabo,Villa,2,3,907,Gravel,0,0,DSL,Suburb,1,2019,0,1185035
+Nyagatare,Apartment,1,2,88,Paved,1,0,Fiber,Rural,3,1990,0,220197
+Rubavu,House,6,5,161,Unpaved,0,0,DSL,Rural,1,2023,1,597262
+Gasabo,Villa,3,5,343,Gravel,0,0,None,Suburb,1,2003,1,931354
+Huye,Villa,5,5,790,Unpaved,1,1,Fiber,Rural,1,1996,1,1094592
+Rusizi,Villa,1,3,253,Gravel,0,1,None,Rural,1,2003,0,393708
+Rusizi,House,5,5,580,Unpaved,1,0,None,Suburb,2,2009,0,965935
+Nyarugenge,Villa,2,2,1126,Paved,0,0,Fiber,Rural,1,2003,1,1342920
+Rusizi,Apartment,6,5,99,Unpaved,0,0,DSL,City Center,2,2007,1,576128
+Musanze,Villa,2,4,419,Unpaved,0,0,DSL,Suburb,1,2002,0,659102
+Kicukiro,Villa,6,5,176,Paved,0,0,Fiber,Suburb,1,1999,0,891021
+Kicukiro,Apartment,6,5,284,Gravel,0,0,Fiber,Suburb,3,2002,0,844197
+Kicukiro,Villa,1,2,837,Paved,1,1,DSL,City Center,1,1990,0,1714664
+Huye,Villa,5,5,1051,Gravel,1,1,DSL,Rural,1,1996,0,1027191
+Kicukiro,Apartment,6,5,363,Paved,0,1,None,Rural,3,1994,1,910935
+Musanze,House,5,5,222,Unpaved,0,0,Fiber,Suburb,1,2024,1,644949
+Nyarugenge,Villa,4,5,482,Paved,0,0,Fiber,Suburb,1,2021,0,1252691
+Rusizi,Apartment,3,4,315,Gravel,1,1,DSL,City Center,2,2004,1,978037
+Kicukiro,Apartment,5,5,441,Gravel,1,1,Fiber,Suburb,3,2008,1,1513002
+Musanze,Villa,1,2,1033,Gravel,0,1,None,City Center,1,2004,1,1511813
+Huye,Apartment,3,5,339,Gravel,0,1,Fiber,City Center,1,2014,0,944413
+Muhanga,Apartment,1,2,105,Gravel,0,1,None,City Center,3,2011,1,472954
+Musanze,Villa,2,2,230,Unpaved,1,0,None,Rural,1,2016,0,498262
+Rubavu,Villa,3,5,323,Unpaved,1,1,Fiber,City Center,1,2011,0,1266357
+Kicukiro,Villa,3,4,532,Gravel,0,1,None,City Center,1,2004,0,1473004
+Musanze,Apartment,1,3,153,Paved,0,1,None,Rural,2,2015,0,365517
+Huye,Villa,3,4,1106,Unpaved,1,1,DSL,Suburb,1,2019,1,1546059
+Nyagatare,Villa,6,5,837,Paved,1,0,DSL,Suburb,1,2020,1,1928112
+Muhanga,House,6,5,574,Gravel,0,1,Fiber,Suburb,1,1995,0,953110
+Huye,House,3,3,608,Unpaved,0,1,None,Suburb,3,1995,1,897281
+Kicukiro,House,5,5,390,Gravel,1,1,DSL,Suburb,1,1997,0,943425
+Gasabo,House,3,3,305,Gravel,0,1,Fiber,Suburb,1,2008,0,830990
+Musanze,Villa,5,5,550,Paved,0,1,Fiber,Suburb,1,2010,1,1654625
+Rubavu,Villa,1,2,995,Paved,1,0,Fiber,Rural,1,1991,0,907536
+Rusizi,Villa,6,5,399,Gravel,1,0,Fiber,City Center,1,1995,1,1306849
+Rusizi,House,1,3,347,Gravel,0,0,DSL,Rural,2,2001,1,364673
+Rusizi,House,3,4,756,Unpaved,1,0,Fiber,Suburb,1,2000,0,893398
+Rusizi,House,3,5,211,Paved,1,1,DSL,City Center,3,2017,1,1024563
+Huye,House,2,2,539,Paved,0,1,Fiber,Rural,1,2012,0,645686
+Nyamagabe,Villa,1,1,902,Gravel,0,0,Fiber,City Center,1,2020,0,1024159
+Kicukiro,Apartment,3,3,193,Gravel,0,0,DSL,City Center,3,2009,0,664257
+Nyagatare,Villa,1,1,965,Unpaved,0,1,Fiber,City Center,1,2002,0,1055475
+Rubavu,House,5,5,419,Unpaved,0,1,Fiber,Rural,1,2001,1,739349
+Rubavu,House,2,4,442,Unpaved,1,0,Fiber,City Center,1,1999,1,682029
+Rubavu,Villa,5,5,506,Paved,1,1,DSL,Rural,1,2004,1,1340234
+Rubavu,Apartment,2,3,248,Paved,1,0,DSL,Suburb,1,1993,1,478639
+Gasabo,Villa,2,3,1169,Paved,0,0,DSL,City Center,1,1996,0,1757654
+Nyamagabe,Apartment,2,3,81,Gravel,0,0,None,City Center,2,2017,1,381201
+Rusizi,House,4,5,265,Gravel,1,1,Fiber,City Center,1,2003,0,826359
+Kicukiro,Apartment,6,5,38,Unpaved,0,1,DSL,City Center,2,1999,0,572820
+Kicukiro,Villa,3,4,267,Gravel,0,1,Fiber,Suburb,1,1993,1,836068
+Rubavu,Villa,6,5,651,Paved,0,0,DSL,Suburb,1,2021,1,1744672
+Nyarugenge,Apartment,1,2,372,Gravel,0,1,Fiber,Rural,3,2010,0,652811
+Gasabo,Villa,1,1,939,Paved,1,0,None,Suburb,1,2015,0,1132683
+Nyagatare,Villa,4,5,898,Gravel,0,1,None,Suburb,1,2020,0,1429620
+Huye,House,3,5,134,Paved,0,1,Fiber,Suburb,3,2007,0,651947
+Nyarugenge,Villa,6,5,825,Gravel,1,0,None,Rural,1,1995,1,1357233
+Nyagatare,Apartment,5,5,260,Unpaved,1,1,Fiber,City Center,2,1990,0,761045
+Gasabo,House,2,3,222,Unpaved,0,0,None,Rural,2,1996,0,319779
+Nyarugenge,Apartment,3,3,133,Unpaved,0,1,None,Suburb,2,2024,1,640775
+Muhanga,Apartment,5,5,272,Paved,0,0,DSL,Suburb,2,2004,0,669367
+Nyagatare,Apartment,2,3,363,Gravel,0,1,DSL,Rural,3,2023,1,583063
+Rusizi,House,3,3,712,Paved,1,0,Fiber,Rural,1,2014,1,955064
+Musanze,Apartment,1,3,374,Unpaved,1,0,Fiber,City Center,1,1992,0,582333
+Nyarugenge,Villa,1,2,198,Gravel,1,1,DSL,Suburb,1,2019,1,1104502
+Nyamagabe,Apartment,6,5,30,Paved,1,1,DSL,Suburb,2,2024,1,646153
+Nyamagabe,House,3,5,518,Unpaved,1,1,Fiber,Suburb,1,2014,1,778780
+Muhanga,Villa,1,2,827,Paved,0,1,Fiber,Suburb,1,2010,0,964015
+Nyamagabe,Apartment,1,3,408,Gravel,1,1,None,City Center,2,2018,0,660901
+Nyarugenge,Villa,5,5,883,Paved,1,0,DSL,City Center,1,1993,1,2373408
+Nyagatare,House,6,5,243,Gravel,1,0,Fiber,Rural,1,2019,1,710582
+Rubavu,House,3,3,140,Gravel,1,1,None,Suburb,2,2008,1,586144
+Muhanga,Apartment,3,4,415,Gravel,1,0,DSL,Rural,2,1994,1,555459
+Nyagatare,Apartment,4,5,338,Unpaved,0,0,None,Suburb,2,2018,1,593480
+Rubavu,Villa,3,4,690,Paved,0,0,Fiber,City Center,1,2011,1,1675279
+Kicukiro,Villa,6,5,597,Unpaved,1,0,Fiber,City Center,1,1996,0,1562936
+Nyagatare,House,2,2,767,Paved,0,1,Fiber,Suburb,2,2009,1,1281202
+Rubavu,House,6,5,482,Gravel,1,1,None,City Center,1,1992,0,1254988
+Gasabo,Apartment,3,4,320,Gravel,1,1,Fiber,City Center,3,2004,0,1081811
+Gasabo,Apartment,6,5,84,Paved,0,0,None,Suburb,2,2015,1,612828
+Rusizi,Villa,5,5,539,Gravel,1,1,Fiber,Rural,1,2017,0,1045400
+Nyagatare,Villa,2,2,684,Unpaved,1,1,Fiber,Suburb,1,2010,1,966360
+Muhanga,Apartment,1,1,144,Unpaved,1,0,Fiber,Suburb,1,2002,1,273401
+Kicukiro,Villa,6,5,218,Paved,0,1,DSL,Suburb,1,2001,1,1297152
+Muhanga,Apartment,6,5,39,Gravel,0,1,None,Rural,2,2022,1,474508
+Rusizi,Apartment,1,3,435,Unpaved,1,0,None,Suburb,2,1993,0,373431
+Nyarugenge,Villa,6,5,1047,Gravel,0,1,DSL,City Center,1,1992,1,2363420
+Rubavu,House,1,1,293,Unpaved,1,0,Fiber,City Center,3,2007,1,663415
+Muhanga,House,2,3,404,Unpaved,0,0,Fiber,City Center,3,1999,0,568253
+Gasabo,Apartment,1,1,199,Gravel,0,0,Fiber,City Center,1,1991,0,424637
+Rubavu,House,4,5,511,Paved,0,1,DSL,Suburb,1,2018,1,1524559
+Kicukiro,House,5,5,415,Gravel,0,0,Fiber,Suburb,3,2013,0,955735
+Gasabo,Apartment,2,2,406,Unpaved,1,1,Fiber,City Center,1,2003,1,1034274
+Kicukiro,Apartment,2,4,181,Gravel,0,0,Fiber,Suburb,3,2000,0,550547
+Kicukiro,House,1,2,119,Gravel,1,1,None,Rural,2,1996,1,422961
+Nyamagabe,House,3,4,168,Unpaved,0,1,Fiber,Suburb,2,2024,0,512069
+Rusizi,House,2,4,540,Unpaved,0,1,None,City Center,1,1999,1,742917
+Nyagatare,Apartment,5,5,205,Gravel,1,1,None,Suburb,3,1999,0,543481
+Nyamagabe,Apartment,6,5,261,Unpaved,0,0,Fiber,City Center,1,1995,0,593042
+Nyarugenge,Villa,4,5,235,Paved,1,1,None,Rural,1,1993,0,818464
+Nyamagabe,Apartment,4,5,385,Paved,0,0,DSL,City Center,3,2006,1,1001692
+Kicukiro,Villa,3,5,374,Gravel,0,0,Fiber,City Center,1,2021,1,1369730
+Musanze,Apartment,2,4,262,Paved,0,0,DSL,Suburb,1,1999,0,438518
+Muhanga,Apartment,4,5,194,Unpaved,1,1,Fiber,City Center,3,1990,0,643618
+Rubavu,House,3,4,513,Paved,1,1,None,Rural,3,2011,0,792332
+Musanze,House,1,1,70,Gravel,1,1,Fiber,Rural,2,2002,1,343736
+Nyamagabe,House,5,5,246,Gravel,1,0,Fiber,Rural,3,2010,1,596089
+Rubavu,House,2,3,569,Gravel,1,0,Fiber,Suburb,3,1999,0,750645
+Muhanga,Apartment,4,5,307,Paved,0,0,Fiber,Rural,2,2000,0,533082
+Nyagatare,House,1,1,390,Gravel,0,0,Fiber,Rural,2,2010,1,424420
+Rubavu,House,2,3,744,Unpaved,0,1,Fiber,Rural,3,2008,0,703195
+Gasabo,House,4,4,403,Unpaved,1,0,None,Rural,3,2011,0,705179
+Rubavu,Apartment,6,5,144,Unpaved,0,0,DSL,Rural,3,2004,0,430012
+Nyarugenge,Villa,1,1,460,Paved,0,0,DSL,Rural,1,2008,0,728593
+Huye,Villa,2,3,1004,Unpaved,1,1,DSL,City Center,1,1996,0,1493707
+Rusizi,House,3,5,610,Paved,1,1,DSL,City Center,3,1990,0,1158529
+Muhanga,Apartment,5,5,498,Gravel,1,1,Fiber,Suburb,3,2010,1,1377247
+Muhanga,House,4,5,378,Unpaved,0,1,None,City Center,1,2008,0,898562
+Nyarugenge,Villa,2,4,1043,Paved,0,0,Fiber,City Center,1,1991,1,1789092
+Nyarugenge,Apartment,3,3,343,Gravel,0,0,DSL,Rural,2,2022,0,691570
+Nyarugenge,House,5,5,217,Gravel,1,0,None,City Center,3,2002,0,1053506
+Rusizi,Apartment,1,1,478,Gravel,1,1,Fiber,Rural,3,2000,0,524072
+Gasabo,Apartment,3,3,412,Paved,1,0,None,Suburb,1,1996,0,754245
+Huye,Villa,1,2,517,Gravel,0,0,None,Rural,1,1990,1,462373
+Rusizi,Villa,2,3,500,Unpaved,0,0,DSL,Suburb,1,2024,1,727591
+Kicukiro,House,4,4,292,Paved,0,1,None,City Center,1,2020,1,1474317
+Nyarugenge,Villa,3,5,383,Unpaved,1,0,DSL,Suburb,1,1996,0,695742
+Muhanga,Villa,3,3,151,Paved,0,0,None,Rural,1,2000,0,473191
+Rubavu,Villa,5,5,353,Unpaved,0,1,Fiber,Suburb,1,1994,1,765203
+Huye,Villa,6,5,190,Gravel,1,1,DSL,City Center,1,1992,1,1173283
+Huye,Villa,2,2,355,Unpaved,1,0,Fiber,Rural,1,1998,1,507157
+Nyagatare,House,4,4,531,Unpaved,0,1,None,Suburb,3,2024,0,783152
+Rusizi,Villa,3,4,1168,Paved,0,0,None,Suburb,1,2014,1,1464831
+Muhanga,Villa,4,4,874,Unpaved,0,0,DSL,Suburb,1,2003,1,1009436
+Nyagatare,Villa,5,5,482,Gravel,1,0,None,Suburb,1,2017,0,985363
+Nyamagabe,Villa,3,3,196,Gravel,1,1,Fiber,Rural,1,2016,1,575481
+Nyagatare,House,1,2,647,Unpaved,1,1,Fiber,Rural,1,2019,1,710766
+Nyamagabe,House,5,5,762,Unpaved,1,1,DSL,City Center,3,2002,1,1898909
+Nyarugenge,House,4,4,355,Gravel,1,0,DSL,Rural,3,2024,0,932667
+Muhanga,House,5,5,88,Gravel,1,1,Fiber,Rural,1,2022,1,574253
+Gasabo,House,2,2,92,Paved,1,0,DSL,City Center,2,2015,1,829998
+Rusizi,Villa,1,1,516,Gravel,1,1,None,City Center,1,2004,0,768050
+Rusizi,Villa,5,5,539,Unpaved,0,1,DSL,Suburb,1,2024,0,971991
+Nyagatare,Villa,6,5,686,Unpaved,0,1,DSL,City Center,1,1990,0,1318715
+Nyamagabe,House,1,1,60,Paved,0,1,None,Suburb,3,2015,0,294126
+Nyagatare,Villa,3,5,566,Paved,1,1,DSL,City Center,1,2006,0,1320627
+Nyamagabe,Villa,6,5,1034,Gravel,0,1,None,City Center,1,1997,1,1839682
+Kicukiro,House,6,5,91,Paved,0,1,DSL,Rural,1,1993,0,559747
+Musanze,House,3,4,194,Unpaved,0,1,DSL,Suburb,3,2011,1,594326
+Rusizi,House,3,3,368,Paved,1,0,Fiber,City Center,2,2012,1,984798
+Nyamagabe,Apartment,3,4,423,Paved,0,0,Fiber,Rural,1,2011,0,552712
+Rubavu,Villa,6,5,753,Gravel,0,1,DSL,Suburb,1,2020,1,1820873
+Musanze,Villa,3,5,816,Gravel,0,1,DSL,City Center,1,1996,0,1343837
+Rusizi,Apartment,3,3,280,Paved,0,1,DSL,Rural,2,2003,0,535739
+Kicukiro,Villa,5,5,156,Unpaved,0,1,Fiber,Rural,1,2001,0,677178
+Nyarugenge,Villa,4,4,443,Unpaved,1,1,Fiber,Suburb,1,2007,0,1245243
+Nyagatare,House,5,5,789,Unpaved,1,1,Fiber,City Center,3,2009,0,1683294
+Huye,Apartment,6,5,81,Gravel,0,1,DSL,Suburb,3,1995,1,538342
+Nyarugenge,Apartment,3,3,300,Unpaved,0,1,DSL,Rural,1,2006,1,568100
+Nyamagabe,House,3,4,295,Gravel,0,1,Fiber,Suburb,2,2023,1,731438
+Nyarugenge,House,1,2,654,Gravel,1,0,DSL,Suburb,3,2003,0,1052405
+Huye,Apartment,4,5,303,Paved,0,0,Fiber,Rural,1,2016,0,654894
+Nyarugenge,Villa,2,2,523,Gravel,0,1,None,Rural,1,2001,0,856411
+Huye,Apartment,4,5,273,Paved,0,1,None,Suburb,1,2010,0,786330
+Huye,Apartment,1,2,384,Gravel,1,1,None,City Center,2,2004,1,794320
+Rusizi,Apartment,1,3,319,Paved,1,1,None,Suburb,1,2008,1,667521
+Muhanga,House,1,3,550,Gravel,1,0,None,Suburb,3,1994,1,616981
+Rubavu,Apartment,4,4,330,Unpaved,1,1,None,Suburb,2,2011,0,739238
+Nyagatare,Villa,5,5,209,Unpaved,0,0,Fiber,Rural,1,2011,1,492149
+Rubavu,Villa,1,3,629,Unpaved,1,0,Fiber,Rural,1,1995,1,528250
+Rusizi,House,3,3,726,Gravel,1,1,None,Rural,3,2009,1,876909
+Nyagatare,House,4,4,634,Gravel,1,1,None,Rural,3,2012,0,803167
+Rusizi,Villa,1,3,255,Paved,0,0,DSL,Rural,1,2019,0,438474
+Kicukiro,House,5,5,252,Unpaved,1,0,DSL,City Center,2,2023,1,1290107
+Musanze,House,1,2,271,Gravel,1,0,None,Suburb,3,1996,0,476137
+Kicukiro,Villa,2,4,210,Paved,1,1,None,City Center,1,1995,0,1124602
+Nyagatare,House,5,5,341,Gravel,0,0,None,Rural,3,2000,0,547695
+Nyamagabe,House,5,5,439,Gravel,0,1,DSL,Rural,1,2004,1,643650
+Nyarugenge,Villa,6,5,1183,Unpaved,0,1,None,City Center,1,2010,0,2344655
+Kicukiro,Villa,4,4,398,Paved,0,0,Fiber,City Center,1,2024,0,1440686
+Nyagatare,House,3,3,721,Gravel,1,0,Fiber,Rural,2,1992,0,634889
+Rusizi,House,5,5,574,Unpaved,0,0,DSL,Suburb,1,1998,1,709500
+Rubavu,Villa,4,4,970,Paved,1,1,Fiber,Suburb,1,2015,0,2020729
+Nyamagabe,Apartment,2,4,208,Unpaved,1,0,Fiber,Suburb,1,1993,0,256843
+Huye,Villa,3,4,335,Gravel,1,1,None,City Center,1,1995,1,1068822
+Muhanga,House,2,4,559,Unpaved,0,1,DSL,City Center,1,2014,1,853629
+Rubavu,House,6,5,103,Unpaved,0,0,DSL,Suburb,1,2019,0,550677
+Kicukiro,Villa,5,5,924,Gravel,0,1,Fiber,Suburb,1,2001,0,2147954
+Muhanga,House,3,3,781,Unpaved,1,0,Fiber,City Center,3,2019,1,1337390
+Rubavu,House,5,5,366,Gravel,1,0,DSL,City Center,1,2002,0,857289
+Kicukiro,House,2,2,330,Paved,1,1,Fiber,Suburb,1,2022,0,1012331
+Musanze,Villa,3,5,704,Gravel,0,0,None,Suburb,1,2003,0,1043422
+Nyagatare,House,5,5,488,Gravel,1,1,None,Rural,3,1990,0,828634
+Kicukiro,Villa,5,5,1192,Gravel,1,1,DSL,City Center,1,2005,1,2846654
+Rusizi,Villa,4,4,1155,Paved,1,1,Fiber,City Center,1,2017,0,3062606
+Nyarugenge,House,3,5,95,Paved,1,0,None,Rural,3,1994,1,541802
+Rubavu,Villa,4,5,885,Unpaved,0,0,Fiber,Suburb,1,2008,1,1269498
+Nyamagabe,Apartment,3,3,149,Unpaved,0,0,None,City Center,2,2002,1,492966
+Gasabo,Apartment,5,5,232,Paved,1,1,Fiber,City Center,2,1994,0,1061350
+Rubavu,Apartment,5,5,400,Unpaved,1,1,DSL,City Center,1,2007,1,1243603
+Nyarugenge,Apartment,1,3,383,Gravel,1,0,None,City Center,1,2007,1,914062
+Rubavu,Villa,6,5,271,Unpaved,1,1,Fiber,Rural,1,1999,0,756177
+Musanze,Villa,4,4,1122,Paved,1,1,None,Suburb,1,2003,0,2095500
+Kicukiro,House,1,2,365,Paved,0,1,Fiber,Suburb,3,2003,0,855708
+Muhanga,Apartment,1,3,454,Unpaved,0,0,Fiber,Suburb,2,2023,1,541922
+Nyarugenge,Villa,4,4,252,Gravel,0,0,None,Suburb,1,2018,0,978323
+Gasabo,Apartment,1,1,334,Gravel,0,1,DSL,Rural,1,1994,1,427685
+Rubavu,House,5,5,91,Paved,1,1,DSL,Rural,2,1991,0,584186
+Nyarugenge,House,2,2,401,Unpaved,0,0,DSL,City Center,3,2019,0,864384
+Rubavu,Apartment,6,5,117,Paved,0,0,Fiber,Rural,2,1992,1,522203
+Nyarugenge,Villa,4,5,441,Paved,0,0,DSL,Suburb,1,2007,1,1352701
+Nyarugenge,House,1,3,231,Unpaved,0,1,Fiber,Suburb,2,2009,0,693131
+Muhanga,Apartment,2,2,418,Gravel,1,0,Fiber,Suburb,1,1995,1,547259
+Gasabo,Apartment,3,3,139,Unpaved,1,0,Fiber,Rural,3,1991,1,339246
+Musanze,Villa,4,5,519,Gravel,0,0,None,City Center,1,2016,1,1479656
+Huye,Apartment,2,2,270,Gravel,0,1,None,Suburb,3,1991,0,398746
+Musanze,House,6,5,658,Unpaved,1,0,DSL,City Center,1,1996,0,1085416
+Nyagatare,Villa,1,2,336,Paved,1,1,None,Suburb,1,2024,1,752879
+Musanze,House,5,5,586,Unpaved,1,0,Fiber,Suburb,2,1993,0,969488
+Rusizi,Villa,3,4,1084,Gravel,0,0,DSL,Rural,1,1995,0,659225
+Nyagatare,Apartment,4,5,347,Unpaved,0,0,DSL,Suburb,1,1993,1,593235
+Nyagatare,Villa,6,5,562,Gravel,0,0,DSL,City Center,1,2007,1,1467952
+Rusizi,House,3,4,100,Unpaved,0,0,Fiber,Rural,3,2016,1,335284
+Musanze,House,2,2,791,Paved,0,0,Fiber,City Center,3,2021,0,1417605
+Gasabo,House,3,3,273,Paved,0,0,Fiber,City Center,3,2023,1,1254931
+Rubavu,House,6,5,472,Gravel,0,0,None,City Center,1,2023,0,1294190
+Nyarugenge,House,1,2,62,Paved,0,1,None,Rural,3,1999,0,435033
+Kicukiro,Villa,4,4,1085,Unpaved,1,0,DSL,City Center,1,2024,1,2347320
+Musanze,Villa,1,3,1020,Gravel,1,1,Fiber,City Center,1,1993,0,1450423
+Nyagatare,Villa,5,5,598,Paved,1,0,Fiber,Rural,1,2005,1,1106238
+Nyarugenge,Apartment,5,5,192,Paved,1,1,DSL,Rural,1,2009,0,807639
+Gasabo,Apartment,6,5,442,Unpaved,0,0,DSL,City Center,2,2005,1,1169900
+Muhanga,House,1,2,389,Gravel,1,1,None,Rural,2,2015,1,581542
+Nyamagabe,Apartment,6,5,78,Paved,0,1,None,Rural,1,1998,0,378356
+Rusizi,Apartment,2,4,143,Unpaved,1,1,Fiber,City Center,2,1999,0,336906
+Rusizi,House,5,5,568,Gravel,1,0,DSL,City Center,2,2002,1,1478047
+Musanze,Apartment,2,3,262,Paved,0,1,Fiber,City Center,3,1996,0,710555
+Rusizi,Villa,3,3,387,Unpaved,1,0,None,City Center,1,2010,1,817829
+Nyagatare,Apartment,3,5,473,Gravel,0,0,Fiber,Suburb,3,2001,0,659274
+Gasabo,House,4,5,84,Paved,0,0,None,City Center,3,1999,1,836584
+Nyarugenge,Apartment,1,3,480,Unpaved,0,0,Fiber,Rural,3,2017,0,593672
+Huye,Apartment,2,2,365,Gravel,1,0,DSL,Rural,2,2017,1,518000
+Rubavu,Villa,3,4,931,Unpaved,0,1,None,City Center,1,1999,1,1438542
+Muhanga,Apartment,6,5,226,Paved,0,0,DSL,City Center,1,2013,1,865922
+Rubavu,Villa,3,4,454,Gravel,0,1,None,Suburb,1,1995,1,780276
+Muhanga,Villa,2,2,800,Paved,0,1,None,City Center,1,2015,1,1492297
+Gasabo,Villa,4,5,943,Gravel,1,0,Fiber,Suburb,1,1994,1,1690501
+Muhanga,Villa,4,5,702,Unpaved,1,1,DSL,City Center,1,2000,0,1586794
+Rubavu,House,1,1,482,Paved,1,1,DSL,City Center,1,2005,1,1200096
+Musanze,Apartment,3,3,187,Unpaved,1,1,None,City Center,1,1999,0,546979
+Huye,Villa,4,5,879,Paved,1,1,None,City Center,1,1991,1,2156301
+Musanze,House,6,5,186,Paved,1,0,None,Rural,1,2023,0,644389
+Nyamagabe,Apartment,1,3,249,Paved,1,0,DSL,Rural,3,2008,0,350960
+Nyarugenge,Villa,5,5,1009,Unpaved,0,1,DSL,Suburb,1,1991,1,1715380
+Nyarugenge,Apartment,1,1,76,Paved,1,1,Fiber,Rural,3,2007,0,532285
+Kicukiro,Apartment,1,1,392,Gravel,0,1,None,Rural,3,2017,0,593859
+Rubavu,House,2,2,790,Unpaved,1,0,Fiber,City Center,1,1993,0,976843
+Nyarugenge,Villa,4,5,251,Paved,0,1,Fiber,City Center,1,2003,1,1833172
+Nyamagabe,Apartment,2,2,414,Unpaved,1,0,None,Suburb,3,2016,0,547767
+Nyarugenge,Villa,4,4,876,Unpaved,0,1,Fiber,Rural,1,2008,1,1361310
+Rusizi,House,3,3,703,Paved,0,0,DSL,Suburb,1,2011,0,850162
+Nyarugenge,Apartment,4,4,315,Unpaved,1,0,DSL,City Center,2,1993,0,780540
+Nyamagabe,Apartment,4,4,248,Paved,0,1,Fiber,City Center,1,2014,1,859143

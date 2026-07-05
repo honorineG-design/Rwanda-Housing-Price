@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estimate - Rwanda Housing AI</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.plot.ly/plotly-2.29.1.min.js"></script>
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="brand">&#x1F3E0; Rwanda Housing AI</a>
+  <div id="navLinks" class="nav-links"></div>
+  <div id="userMenu"></div>
+</nav>
+<div class="container">
+  <div class="row">
+    <div class="col-6">
+      <div class="card">
+        <div class="card-header">&#x1F3E0; Property Details</div>
+        <form id="estimateForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>District</label>
+              <select name="district" class="form-select">
+                <option value="Gasabo">Gasabo</option>
+                <option value="Nyarugenge">Nyarugenge</option>
+                <option value="Kicukiro">Kicukiro</option>
+                <option value="Rubavu">Rubavu</option>
+                <option value="Musanze">Musanze</option>
+                <option value="Huye">Huye</option>
+                <option value="Muhanga">Muhanga</option>
+                <option value="Nyamagabe">Nyamagabe</option>
+                <option value="Rusizi">Rusizi</option>
+                <option value="Nyagatare">Nyagatare</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Property Type</label>
+              <select name="property_type" class="form-select">
+                <option value="Apartment">Apartment</option>
+                <option value="House">House</option>
+                <option value="Villa">Villa</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Proximity</label>
+              <select name="proximity" class="form-select">
+                <option value="City Center">City Center</option>
+                <option value="Suburb">Suburb</option>
+                <option value="Rural">Rural</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Bedrooms</label>
+              <select name="bedrooms" class="form-select">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Bathrooms</label>
+              <select name="bathrooms" class="form-select">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Area (sq m)</label>
+              <input type="number" name="area_sqm" class="form-control" required min="20" max="1500" value="100">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Floors</label>
+              <select name="floors" class="form-select">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Year Built</label>
+              <select name="year_built" class="form-select">
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2020">2020</option>
+                <option value="2015">2015</option>
+                <option value="2010">2010</option>
+                <option value="2000">2000</option>
+                <option value="1990">1990</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Road Access</label>
+              <select name="road_access" class="form-select">
+                <option value="Paved">Paved</option>
+                <option value="Gravel">Gravel</option>
+                <option value="Unpaved">Unpaved</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Parking</label>
+              <select name="parking" class="form-select">
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Solar Power</label>
+              <select name="solar" class="form-select">
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Internet</label>
+              <select name="internet" class="form-select">
+                <option value="Fiber">Fiber</option>
+                <option value="DSL">DSL</option>
+                <option value="None">None</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Furnished</label>
+              <select name="furnished" class="form-select">
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+              </select>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-end;">
+              <button type="submit" class="btn btn-success" style="width:100%;justify-content:center;padding:10px;">&#x1F4B0; Estimate Price</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="col-6">
+      <div id="resultArea">
+        <div class="card" style="text-align:center;padding:60px 20px;">
+          <div style="font-size:4rem;color:#8b949e;">&#x1F3E0;</div>
+          <h4 style="color:#f0f6fc;margin-top:16px;">Property Price Estimator</h4>
+          <p style="color:#8b949e;">Fill in the property details and click Estimate to get an AI-powered valuation</p>
+        </div>
+      </div>
+      <div id="examplesArea" style="margin-top:16px;">
+        <div class="card">
+          <div class="card-header">&#x1F4CB; Quick Fill Examples</div>
+          <button onclick="fillExample(0)" class="btn btn-outline btn-sm" style="display:block;width:100%;margin-bottom:4px;justify-content:flex-start;">&#x1F3E0; 3BR House, Gasabo, Paved road, Solar, Fiber</button>
+          <button onclick="fillExample(1)" class="btn btn-outline btn-sm" style="display:block;width:100%;margin-bottom:4px;justify-content:flex-start;">&#x1F3E1; 2BR Apartment, Nyarugenge, City Center</button>
+          <button onclick="fillExample(2)" class="btn btn-outline btn-sm" style="display:block;width:100%;justify-content:flex-start;">&#x1F3E1; 4BR Villa, Kicukiro, Suburb, All amenities</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="footer">Rwanda Housing Price Estimator &copy; 2026</div>
+<script src="js/app.js"></script>
+<script src="js/model_data.js"></script>
+<script src="js/model.js"></script>
+<script>
+if (!APP.requireAuth()) {}
+const examples = [
+  { district:'Gasabo', property_type:'House', bedrooms:3, bathrooms:2, area_sqm:180, floors:1, year_built:2022, road_access:'Paved', parking:1, solar:1, internet:'Fiber', proximity:'Suburb', furnished:1 },
+  { district:'Nyarugenge', property_type:'Apartment', bedrooms:2, bathrooms:1, area_sqm:85, floors:2, year_built:2020, road_access:'Paved', parking:0, solar:0, internet:'Fiber', proximity:'City Center', furnished:0 },
+  { district:'Kicukiro', property_type:'Villa', bedrooms:4, bathrooms:3, area_sqm:350, floors:2, year_built:2024, road_access:'Paved', parking:1, solar:1, internet:'Fiber', proximity:'Suburb', furnished:1 }
+];
+function fillExample(idx) {
+  const e = examples[idx];
+  const form = document.getElementById('estimateForm');
+  Object.keys(e).forEach(k => {
+    const el = form.elements[k];
+    if (el) el.value = e[k];
+  });
+  form.dispatchEvent(new Event('submit'));
+}
+document.getElementById('estimateForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const fd = new FormData(this);
+  const form = Object.fromEntries(fd.entries());
+  const result = PRICE_MODEL.predict(form);
+  const estimate = { id: APP.generateId(), ...form, price: result.price, formatted: result.formatted, date: new Date().toISOString() };
+  let ests = APP.getEstimates();
+  ests.push(estimate);
+  APP.setEstimates(ests);
+  const factorsHtml = result.factors.map(f => `<span class="badge ${f.impact==='increases'?'badge-warning':'badge-info'}">${f.name} (${f.impact})</span>`).join(' ');
+  document.getElementById('resultArea').innerHTML = `
+    <div class="card" style="border-color:#3fb950;">
+      <div class="card-header">&#x1F4B0; Estimated Price</div>
+      <div class="result-card">
+        <div class="icon">&#x1F3E0;</div>
+        <div class="price-tag">${result.formatted} <small>USD</small></div>
+        <div style="margin-top:8px;color:#8b949e;">Estimated Market Value</div>
+        <div class="result-breakdown">
+          <div class="item"><div class="val">${result.areaPrice}</div><div class="lbl">$/sqm</div></div>
+          <div class="item"><div class="val">${APP.formatPrice(result.downPayment)}</div><div class="lbl">Est. Down Payment (20%)</div></div>
+          <div class="item"><div class="val">${APP.formatPrice(result.monthlyEstimate)}</div><div class="lbl">Est. Monthly Payment</div></div>
+        </div>
+        <div style="margin-top:12px;text-align:left;">
+          <strong style="color:#f0f6fc;font-size:0.85rem;">&#x1F4CA; Top Price Drivers:</strong><br>
+          <div style="margin-top:4px;">${factorsHtml}</div>
+        </div>
+      </div>
+    </div>
+  `;
+});
+</script>
+</body>
+</html>
